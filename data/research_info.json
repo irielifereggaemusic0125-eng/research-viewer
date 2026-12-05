@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 07:36",
-  "count": 54,
+  "updated_at": "2026-12-06 07:36",
+  "count": 81,
   "items": {
     "A020-251102": {
       "recommend_min": 44800
@@ -155,9 +155,6 @@
       "go_reason": "落札(シート吸出 2026/11/11) 仕入¥57,200",
       "recommend_min": 69900
     },
-    "A195-261119": {
-      "recommend_min": 16600
-    },
     "A196-261125": {
       "recommend_min": 28500
     },
@@ -169,6 +166,90 @@
     },
     "O201-261126": {
       "recommend_min": 17500
+    },
+    "A203-261203": {
+      "recommend_min": 62500
+    },
+    "A204-261204": {
+      "recommend_min": 72800
+    },
+    "O205-261202": {
+      "recommend_min": 3300
+    },
+    "O206-261202": {
+      "recommend_min": 3300
+    },
+    "O207-261202": {
+      "recommend_min": 2800
+    },
+    "O208-261202": {
+      "recommend_min": 2800
+    },
+    "O209-261202": {
+      "recommend_min": 1900
+    },
+    "O210-261202": {
+      "recommend_min": 1900
+    },
+    "O211-261202": {
+      "recommend_min": 1900
+    },
+    "O212-261202": {
+      "recommend_min": 1900
+    },
+    "O213-261202": {
+      "recommend_min": 2200
+    },
+    "O214-261202": {
+      "recommend_min": 2200
+    },
+    "O215-261202": {
+      "recommend_min": 2200
+    },
+    "O216-261202": {
+      "recommend_min": 1800
+    },
+    "O217-261203": {
+      "recommend_min": 2300
+    },
+    "O218-261203": {
+      "recommend_min": 2300
+    },
+    "O219-261203": {
+      "recommend_min": 2200
+    },
+    "O220-261203": {
+      "recommend_min": 2500
+    },
+    "O221-261203": {
+      "recommend_min": 1900
+    },
+    "O222-261203": {
+      "recommend_min": 2500
+    },
+    "O223-261203": {
+      "recommend_min": 2100
+    },
+    "O224-261203": {
+      "recommend_min": 2000
+    },
+    "O225-261203": {
+      "recommend_min": 2000
+    },
+    "O226-261203": {
+      "recommend_min": 2000
+    },
+    "O227-261203": {
+      "recommend_min": 2000
+    },
+    "O228-261203": {
+      "recommend_min": 2200
+    },
+    "O229-261203": {
+      "recommend_min": 2100
+    },
+    "O230-261203": {
+      "recommend_min": 1700
     }
   }
 }
