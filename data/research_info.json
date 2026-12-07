@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 07:36",
-  "count": 81,
+  "updated_at": "2026-12-08 07:36",
+  "count": 82,
   "items": {
     "A020-251102": {
       "recommend_min": 44800
@@ -143,47 +143,50 @@
     "O174-260930": {
       "recommend_min": 6900
     },
-    "A187-261110": {
+    "A186-261110": {
       "bid": 37000,
       "won_price": 30000,
       "go_reason": "落札(シート吸出 2026/11/10) 仕入¥36,300",
       "recommend_min": 46700
     },
-    "A188-261111": {
+    "A187-261111": {
       "bid": 65000,
       "won_price": 50000,
       "go_reason": "落札(シート吸出 2026/11/11) 仕入¥57,200",
       "recommend_min": 69900
     },
-    "A196-261125": {
+    "A195-261125": {
       "recommend_min": 28500
     },
-    "A197-261125": {
+    "A196-261125": {
       "recommend_min": 34300
     },
-    "O200-261126": {
+    "O199-261126": {
       "recommend_min": 10600
     },
-    "O201-261126": {
+    "O200-261126": {
       "recommend_min": 17500
     },
-    "A203-261203": {
+    "A202-261203": {
       "recommend_min": 62500
     },
-    "A204-261204": {
+    "A203-261204": {
       "recommend_min": 72800
+    },
+    "O204-261202": {
+      "recommend_min": 3300
     },
     "O205-261202": {
       "recommend_min": 3300
     },
     "O206-261202": {
-      "recommend_min": 3300
+      "recommend_min": 2800
     },
     "O207-261202": {
       "recommend_min": 2800
     },
     "O208-261202": {
-      "recommend_min": 2800
+      "recommend_min": 1900
     },
     "O209-261202": {
       "recommend_min": 1900
@@ -195,7 +198,7 @@
       "recommend_min": 1900
     },
     "O212-261202": {
-      "recommend_min": 1900
+      "recommend_min": 2200
     },
     "O213-261202": {
       "recommend_min": 2200
@@ -204,31 +207,31 @@
       "recommend_min": 2200
     },
     "O215-261202": {
-      "recommend_min": 2200
-    },
-    "O216-261202": {
       "recommend_min": 1800
+    },
+    "O216-261203": {
+      "recommend_min": 2300
     },
     "O217-261203": {
       "recommend_min": 2300
     },
     "O218-261203": {
-      "recommend_min": 2300
-    },
-    "O219-261203": {
       "recommend_min": 2200
     },
-    "O220-261203": {
+    "O219-261203": {
       "recommend_min": 2500
     },
-    "O221-261203": {
+    "O220-261203": {
       "recommend_min": 1900
     },
-    "O222-261203": {
+    "O221-261203": {
       "recommend_min": 2500
     },
-    "O223-261203": {
+    "O222-261203": {
       "recommend_min": 2100
+    },
+    "O223-261203": {
+      "recommend_min": 2000
     },
     "O224-261203": {
       "recommend_min": 2000
@@ -240,16 +243,16 @@
       "recommend_min": 2000
     },
     "O227-261203": {
-      "recommend_min": 2000
-    },
-    "O228-261203": {
       "recommend_min": 2200
     },
-    "O229-261203": {
+    "O228-261203": {
       "recommend_min": 2100
     },
-    "O230-261203": {
+    "O229-261203": {
       "recommend_min": 1700
+    },
+    "O230-261204": {
+      "recommend_min": 12000
     }
   }
 }
