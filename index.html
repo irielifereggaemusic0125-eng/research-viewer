@@ -661,6 +661,79 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
   background:var(--amz);border-radius:4px;padding:2px 6px;vertical-align:2px}
 .wz-empty{text-align:center;color:var(--muted2);font-size:12px;padding:26px 10px}
 
+
+/* ===== 🔨 入札タブ（業者オークションの入札対象・結果 2026-12-10） ===== */
+.app[data-tab="bid"] .imgsearch-bar,.app[data-tab="bid"] #cand-status-bar,.app[data-tab="bid"] .sub{display:none !important}
+.bd-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.bd-title{font-size:15px;font-weight:800}
+.bd-meta{font-size:10px;color:var(--muted2)}
+.bd-seg{display:flex;background:var(--surface2);border-radius:12px;padding:3px;margin-bottom:10px}
+.bd-seg button{flex:1;border:none;background:none;color:var(--muted);font-size:13px;font-weight:700;padding:9px 4px;border-radius:9px;cursor:pointer}
+.bd-seg button.on{background:var(--surface);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.bd-plats{display:flex;gap:7px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px;-webkit-overflow-scrolling:touch}
+.bd-plat{flex-shrink:0;min-width:84px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:7px 10px;cursor:pointer;text-align:left}
+.bd-plat .n{font-size:12px;font-weight:800;color:var(--text)}
+.bd-plat .s{font-size:10px;color:var(--muted);margin-top:2px;white-space:nowrap}
+.bd-plat.on{border-color:var(--t1);background:rgba(46,212,122,.10)}
+.bd-plat.zero{opacity:.45}
+.bd-toggle{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);margin:0 2px 10px;cursor:pointer}
+.bd-toggle input{width:16px;height:16px}
+.bd-ev{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:14px 2px 7px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.bd-ev .t{font-size:13px;font-weight:800}
+.bd-ev .c{font-size:11px;font-weight:700;color:var(--t3);white-space:nowrap}
+.bd-ev .c.soon{color:var(--alert)}
+.bd-ev .c.done{color:var(--muted2)}
+.bd-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 11px;margin-bottom:9px}
+.bd-card.v-go{border-left:4px solid var(--t1)}
+.bd-card.v-maybe{border-left:4px solid var(--t3)}
+.bd-card.v-low{border-left:4px solid var(--muted2)}
+.bd-card.v-skip{border-left:4px solid var(--alert);opacity:.75}
+.bd-card.v-watch{border-left:4px solid var(--line)}
+.bd-top{display:flex;gap:9px}
+.bd-img{width:64px;height:64px;border-radius:9px;object-fit:cover;background:var(--surface2);flex-shrink:0}
+.bd-name{font-size:12.5px;font-weight:700;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bd-sub{font-size:10.5px;color:var(--muted);margin-top:3px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.bd-badge{font-size:10px;font-weight:800;padding:2px 7px;border-radius:8px;white-space:nowrap}
+.bd-badge.go{background:rgba(46,212,122,.18);color:var(--t1)}
+.bd-badge.maybe{background:rgba(255,181,71,.18);color:var(--t3)}
+.bd-badge.low{background:var(--surface2);color:var(--muted)}
+.bd-badge.skip{background:var(--alert-bg);color:var(--alert)}
+.bd-badge.watch{background:var(--surface2);color:var(--muted2)}
+.bd-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:9px}
+.bd-num{background:var(--surface2);border-radius:10px;padding:6px 7px}
+.bd-num .k{font-size:9.5px;color:var(--muted);font-weight:700}
+.bd-num .v{font-size:16px;font-weight:800;margin-top:1px;letter-spacing:-.02em}
+.bd-num.cap .v{color:var(--t2)}
+.bd-num.pf .v{color:var(--profit)}
+.bd-num.pf.neg .v{color:var(--alert)}
+.bd-now{margin-top:8px;font-size:12px;line-height:1.7}
+.bd-now b{font-weight:800}
+.bd-ok{color:var(--t1);font-weight:800}
+.bd-ng{color:var(--alert);font-weight:800}
+.bd-line{font-size:11px;color:var(--muted);line-height:1.7;margin-top:3px}
+.bd-line b{color:var(--text);font-weight:700}
+.bd-more{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:11.5px;line-height:1.75;color:var(--text)}
+.bd-card.open .bd-more{display:block}
+.bd-more .r{margin-bottom:4px}
+.bd-more .r .k{color:var(--muted);font-weight:700;margin-right:4px}
+.bd-exp{font-size:11px;color:var(--t2);margin-top:6px;cursor:pointer;font-weight:700}
+.bd-calc{display:flex;align-items:center;gap:7px;margin-top:8px;background:var(--surface2);border-radius:10px;padding:7px 9px;flex-wrap:wrap}
+.bd-calc input{width:96px;font-size:15px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+.bd-calc .o{font-size:11.5px;line-height:1.5}
+.bd-link{display:inline-block;margin-top:6px;font-size:11.5px;color:var(--t2);font-weight:700;text-decoration:none}
+.bd-res-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:10px}
+.bd-res-sum .bt-card{padding:8px}
+.bd-res{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin-bottom:8px}
+.bd-res .r1{display:flex;gap:7px;align-items:center}
+.bd-res .nm{font-size:12px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bd-res .r2{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;margin-top:5px}
+.bd-res .r2 b{font-weight:800}
+.bd-res .r3{font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
+.bd-out{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:8px;white-space:nowrap}
+.bd-out.won{background:rgba(46,212,122,.18);color:var(--t1)}
+.bd-out.lost{background:var(--alert-bg);color:var(--alert)}
+.bd-out.ryuusatsu,.bd-out.pending{background:var(--surface2);color:var(--muted)}
+.bd-note{font-size:10.5px;color:var(--muted2);line-height:1.6;margin:6px 2px 12px}
 </style>
 </head>
 <body>
@@ -777,16 +850,17 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 
 <!-- 底部ナビ（常時表示5＋その他） -->
 <div class="bottom-nav">
-  <div class="nav-btn active" data-tab="list" onclick="setTab('list')"><span class="nav-icon">📋</span>候補</div>
-  <div class="nav-btn" data-tab="lottery" onclick="setTab('lottery')"><span class="nav-icon">🎯</span>抽選</div>
-  <div class="nav-btn" data-tab="words" onclick="setTab('words')"><span class="nav-icon">🔍</span>ワード</div>
-  <div class="nav-btn" data-tab="inventory" onclick="setTab('inventory')"><span class="nav-icon">📦</span>在庫</div>
+  <div class="nav-btn active" data-tab="bid" onclick="setTab('bid')"><span class="nav-icon">🔨</span>入札</div>
+  <div class="nav-btn" data-tab="list" onclick="setTab('list')"><span class="nav-icon">📋</span>候補</div>
   <div class="nav-btn" data-tab="inspect" onclick="setTab('inspect')"><span class="nav-icon">🔭</span>下見</div>
+  <div class="nav-btn" data-tab="inventory" onclick="setTab('inventory')"><span class="nav-icon">📦</span>在庫</div>
+  <div class="nav-btn" data-tab="lottery" onclick="setTab('lottery')"><span class="nav-icon">🎯</span>抽選</div>
   <div class="nav-btn" id="nav-more" onclick="toggleMoreMenu(event)"><span class="nav-icon">⋯</span>その他</div>
 </div>
 <!-- 「その他」メニュー（たまに使うタブ・タップで展開） -->
 <div class="more-menu" id="more-menu">
   <div class="more-hd">その他のタブ</div>
+  <div class="more-item" onclick="pickMore('words')"><span>🔍</span> ワード</div>
   <div class="more-item" onclick="pickMore('kaitori')"><span>💴</span> 買取（ルデヤ巡回）</div>
   <div class="more-item" onclick="pickMore('receipts')"><span>🧾</span> 領収書</div>
   <div class="more-item" onclick="pickMore('artifacts')"><span>📄</span> 成果物</div>
@@ -846,8 +920,8 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 25;
-const APP_VER_DATE = '2026-11-17';
+const APP_VER = 26;
+const APP_VER_DATE = '2026-12-10';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
 function toHalfWidthNum(s){ return (s||'').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，､、]/g,','); }
@@ -1481,7 +1555,7 @@ function buildItemLinks(c){
 }
 
 // ② その他メニュー（たまに使うタブ）
-const MORE_TABS=['kaitori','receipts','artifacts','archive','help','skiplog','bidtrack'];
+const MORE_TABS=['words','kaitori','receipts','artifacts','archive','help','skiplog','bidtrack'];
 function toggleMoreMenu(e){ if(e)e.stopPropagation(); const m=document.getElementById('more-menu'),b=document.getElementById('more-backdrop'); const open=m.classList.toggle('open'); b.classList.toggle('open',open); }
 function closeMoreMenu(){ document.getElementById('more-menu').classList.remove('open'); document.getElementById('more-backdrop').classList.remove('open'); }
 function pickMore(tab){ closeMoreMenu(); setTab(tab); }
@@ -1496,7 +1570,8 @@ function setTab(tab) {
   if(!abtn && MORE_TABS.includes(tab)) abtn=document.getElementById('nav-more');
   if(abtn) abtn.classList.add('active');
 
-  if (tab==='list') { render(); }
+  if (tab==='bid') { showBid(); }
+  else if (tab==='list') { render(); }
   else if (tab==='lottery') { showLottery(); }
   else if (tab==='words') { showWords(); }
   else if (tab==='receipts') { showReceipts(); }
@@ -3108,8 +3183,174 @@ function renderArtifacts(){
   if(_latest){ allData[currentDate] = _latest; }
   buildDateBar();
   await loadDate(currentDate);
+  { const h=(location.hash||'').replace('#',''); setTab(h&&document.querySelector('.nav-btn[data-tab="'+h+'"]')||MORE_TABS.includes(h)?h:'bid'); }
   setTimeout(()=>{ predictFlushQueue(); decisionFlushQueue(); }, 1500);  // 起動時に未送信の学習データ・判断を再送
 })();
+
+
+// ===== 🔨 入札タブ（業者オークションごとの入札対象・指値・想定売値・利益・結果 2026-12-10） =====
+// データ: data/bid_board.json（~/.claude/scripts/bid_board.py build が作る）。入札はシンバさんが手で入れる。
+let bidBoard=null, bdView='targets', bdPlat='all', bdShowAll=false;
+const BD_V={go:['✅ 入れる','go'],maybe:['🟡 五分','maybe'],low:['⬜ 低い','low'],skip:['✕ 見送り','skip'],watch:['👀 見張り','watch']};
+const BD_PLAT_SHORT={ecoauc:'エコオク',starbuyers:'スタバイ',daikichi:'大吉',timeless:'タイムレス',hamaya:'浜屋',otakaraya:'おたからや',yahoo:'ヤフオク'};
+const bdEsc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bdYen=n=>(n==null||n===''||isNaN(+n))?'—':'¥'+Math.round(+n).toLocaleString('ja-JP');
+// 仕入総額（bid_board.py の total_cost と同じ式）
+function bdEcoFee(p){return p<=10000?500:p<=49999?1000:p<=99999?2000:p<=499999?4000:p<=999999?8000:10000;}
+function bdTotal(plat,h,genre){
+  h=+h; if(!(h>=0)) return null;
+  if(plat==='ecoauc') return Math.round(h*1.1)+Math.round(bdEcoFee(h)*1.1)+1500;
+  if(plat==='starbuyers'){const r=genre==='acc'?0.05:0.10; return Math.floor((h*(1+r)*1.1+1100)*1.028+1000);}
+  if(plat==='daikichi'){const r={jewelry:0.03,apparel:0.10}[genre]||0.05; return Math.floor(h*1.1+h*r*1.1+1500+1000);}
+  if(plat==='timeless'||plat==='otakaraya') return Math.floor(h*1.1+h*0.03*1.1+1000);
+  if(plat==='hamaya') return Math.floor(h*1.1+h*0.033*1.1+242+2000);
+  if(plat==='yahoo') return Math.floor(h+1200);
+  return Math.floor(h*1.1+1000);
+}
+function bdProfit(x,h){const t=bdTotal(x.platform,h,x.genre); if(t==null||!x.sale_price) return null; return Math.floor(x.sale_price*0.9-700-t-(x.repair||0));}
+function bdLeft(iso){
+  if(!iso) return ['',''];
+  const d=new Date(iso); if(isNaN(d)) return ['',''];
+  const ms=d-Date.now(); const md=`${d.getMonth()+1}/${d.getDate()}（${'日月火水木金土'[d.getDay()]}）${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+  if(ms<0) return [md+' 締切','終了・結果待ち','done'];
+  const h=Math.floor(ms/36e5), m=Math.floor(ms%36e5/6e4);
+  const left=h>=48?`あと${Math.floor(h/24)}日`:(h>0?`あと${h}時間${m}分`:`あと${m}分`);
+  return [md+' 締切',left,h<3?'soon':''];
+}
+async function loadBidBoard(force){
+  if(bidBoard&&!force) return bidBoard;
+  try{ const r=await fetch('data/bid_board.json?t='+Date.now(),{cache:'no-store'}); bidBoard=await r.json(); }
+  catch(e){ bidBoard={upcoming:[],results:[],platforms:{}}; }
+  return bidBoard;
+}
+async function showBid(force){
+  const main=document.getElementById('cards');
+  if(!bidBoard||force) main.innerHTML='<div class="empty">読み込み中…</div>';
+  const d=await loadBidBoard(force);
+  const P=d.platforms||{};
+  const seg=`<div class="bd-seg"><button class="${bdView==='targets'?'on':''}" onclick="bdView='targets';showBid()">入札対象</button><button class="${bdView==='results'?'on':''}" onclick="bdView='results';showBid()">入札の結果</button></div>`;
+  const hd=`<div class="bd-hd"><span class="bd-title">🔨 入札（業者オークション）</span><span class="bd-meta">${fresh(d.updated_at)}更新 ${bdEsc(d.updated_at||'')} <span style="color:var(--t2);cursor:pointer;font-weight:700" onclick="showBid(true)">↻</span></span></div>`;
+  const list=bdView==='targets'?(d.upcoming||[]):(d.results||[]);
+  const cnt=p=>list.filter(x=>x.platform===p&&(bdView!=='targets'||bdShowAll||['go','maybe','low'].includes(x.verdict))).length;
+  const chips=[`<div class="bd-plat ${bdPlat==='all'?'on':''}" onclick="bdPlat='all';showBid()"><div class="n">すべて</div><div class="s">${list.length}件</div></div>`]
+    .concat(Object.keys(BD_PLAT_SHORT).map(p=>{
+      const s=P[p]||{}; const n=cnt(p);
+      const sub=bdView==='targets'?(s.next_end?bdLeft(s.next_end)[0].replace(' 締切','').replace(/（.）/,' '):'予定なし'):(`${s.won||0}勝${s.lost||0}負`);
+      return `<div class="bd-plat ${bdPlat===p?'on':''} ${n?'':'zero'}" onclick="bdPlat='${p}';showBid()"><div class="n">${BD_PLAT_SHORT[p]} ${n||''}</div><div class="s">${bdEsc(sub)}</div></div>`;
+    })).join('');
+  main.innerHTML=hd+seg+`<div class="bd-plats">${chips}</div>`+(bdView==='targets'?bdTargetsHtml(d):bdResultsHtml(d));
+}
+function bdTargetsHtml(d){
+  let xs=(d.upcoming||[]).filter(x=>bdPlat==='all'||x.platform===bdPlat);
+  const hidden=xs.filter(x=>!['go','maybe','low'].includes(x.verdict)).length;
+  if(!bdShowAll) xs=xs.filter(x=>['go','maybe','low'].includes(x.verdict));
+  const tog=`<label class="bd-toggle"><input type="checkbox" ${bdShowAll?'checked':''} onchange="bdShowAll=this.checked;showBid()">見送り・見張りだけの品も出す（${hidden}件）</label>`;
+  if(!xs.length) return tog+`<div class="empty">この仕入れ先の入札対象はいまありません</div>`;
+  // 大会（仕入れ先＋締切日）ごとにまとめる
+  const groups={};
+  xs.forEach(x=>{const k=x.platform+'|'+String(x.end_time||'').slice(0,10); (groups[k]=groups[k]||[]).push(x);});
+  const order={go:0,maybe:1,low:2,watch:3,skip:4};
+  // これからの大会を締切の早い順に上へ。終わって結果待ちの大会は下へ
+  const gEnd=g=>g.reduce((m,x)=>String(x.end_time)<m?String(x.end_time):m,'9');
+  const gDone=g=>g.every(x=>x.ended);
+  return tog+Object.entries(groups).sort((a,b)=>(gDone(a[1])-gDone(b[1]))||gEnd(a[1]).localeCompare(gEnd(b[1]))).map(([k,g])=>{
+    g.sort((a,b)=>(order[a.verdict]??5)-(order[b.verdict]??5)||String(a.end_time).localeCompare(String(b.end_time)));
+    const first=g.reduce((m,x)=>(!m||String(x.end_time)<String(m.end_time))?x:m,null);
+    const [when,left,cls]=bdLeft(first.end_time);
+    const evs=[...new Set(g.map(x=>x.event).filter(Boolean))];
+    const ev=evs.length===1?evs[0]:((d.platforms[first.platform]||{}).label||first.platform);
+    const nGo=g.filter(x=>x.verdict==='go'||x.verdict==='maybe').length;
+    return `<div class="bd-ev"><span class="t">${bdEsc(BD_PLAT_SHORT[first.platform]||'')} ${bdEsc(when)}<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${bdEsc(ev)}・入れる候補 ${nGo}点</span></span><span class="c ${cls||''}">${bdEsc(left)}</span></div>`
+      +g.map(bdCard).join('');
+  }).join('')+`<div class="bd-note">指値＝利益¥${((d.rules||{}).profit_target||4000).toLocaleString()}が残る落札額の上限。利益＝想定売値×0.9−送料¥700−仕入総額（−修理代）。仕入総額¥50,000を超える品は現金の枠の外。入札はシンバさんが手で入れてください。</div>`;
+}
+function bdCard(x){
+  const v=BD_V[x.verdict]||BD_V.watch;
+  const key=bdEsc(x.platform+':'+x.lot);
+  const img=x.photo?x.photo:(x.platform==='ecoauc'&&x.lot?THUMB_BASE+'e_'+x.lot+'.jpg':'');
+  const pf=x.profit;
+  const cur=x.current_price!=null?x.current_price:null;
+  let now='';
+  if(cur!=null||x.my_bid!=null||x.start_price!=null){
+    const parts=[];
+    if(cur!=null){
+      let room='';
+      if(x.cap!=null){ const r=x.cap-cur; room=r>=0?` <span class="bd-ok">指値まであと${bdYen(r)}</span>`:` <span class="bd-ng">指値を${bdYen(-r)}超え</span>`; }
+      parts.push(`今の価格 <b>${bdYen(cur)}</b>${x.bids!=null?`（入札${x.bids}件）`:''}${room}`);
+    } else if(x.start_price!=null) parts.push(`開始 <b>${bdYen(x.start_price)}</b>`);
+    if(x.my_bid!=null) parts.push(`シンバさんの入札 <b>${bdYen(x.my_bid)}</b>${x.top===true?' <span class="bd-ok">最高額</span>':x.top===false?' <span class="bd-ng">負けている</span>':''}`);
+    else if(x.top===true) parts.push('<span class="bd-ok">シンバさんが最高額</span>');
+    now=`<div class="bd-now">${parts.join('<br>')}${x.current_at?`<span style="font-size:10px;color:var(--muted2)">（${bdEsc(x.current_at)} 時点）</span>`:''}</div>`;
+  }
+  const sold=x.sold_median!=null?`売切の中央 <b>${bdYen(x.sold_median)}</b>（${bdEsc(x.sold_window||'')}${x.sold_count!=null?x.sold_count+'件':''}${x.days_to_sell!=null?'・売れるまで'+x.days_to_sell+'日':''}）`:(x.sold_count===0?'売切 0件':'');
+  const uns=x.unsold_min!=null?`売れ残りの最安 <b>${bdYen(x.unsold_min)}</b>${x.unsold_note?'（'+bdEsc(x.unsold_note)+'）':''}`:(x.unsold_note?bdEsc(x.unsold_note):'');
+  const tc=x.total_cost!=null?`仕入総額 <b>${bdYen(x.total_cost)}</b>${x.total_cost>50000?' <span class="bd-ng">枠¥50,000超え</span>':''}`:'';
+  const line=[tc,x.bid_plan!=null?`入札の案 <b>${bdYen(x.bid_plan)}</b>`:''].filter(Boolean).join('・');
+  const more=[
+    x.verdict_text?['判定',x.verdict_text]:null,
+    x.sale_basis?['売値の決め方',x.sale_basis]:null,
+    x.cap_note?['指値のメモ',x.cap_note]:null,
+    (x.cond||x.cond_note)?['状態',(x.cond?'区分'+x.cond+' ':'')+(x.cond_note||'')]:null,
+    x.repair?['修理代',bdYen(x.repair)+'（推定）']:null,
+    x.private?['過去の落札','スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Discordとファイルにあります）']:(x.past_hammer?['過去の落札',x.past_hammer]:null),
+    (!x.private&&x.pred_hammer)?['予想落札',x.pred_hammer]:null,
+    x.onsale_count!=null?['販売中',x.onsale_count+'件']:null,
+    x.note?['メモ',x.note]:null,
+    x.researched_at?['調べた日',x.researched_at+(x.task?'（'+x.task+'）':'')]:null,
+  ].filter(Boolean).map(([k,v])=>`<div class="r"><span class="k">${bdEsc(k)}</span>${bdEsc(v)}</div>`).join('');
+  const calc=x.sale_price?`<div class="bd-calc"><span style="font-size:11px;color:var(--muted);font-weight:700">落札額で計算</span><input type="number" inputmode="numeric" placeholder="${x.cap||''}" oninput="bdCalc(this,'${key}')"><span class="o" id="bdc-${key}">仕入総額と利益が出ます</span></div>`:'';
+  const link=x.url?`<a class="bd-link" href="${bdEsc(x.url)}" target="_blank" rel="noopener">商品ページを開く ↗</a>`:'';
+  return `<div class="bd-card v-${v[1]}" id="bdk-${key}">
+    <div class="bd-top">${img?`<img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.style.display='none'">`:''}
+      <div style="min-width:0;flex:1"><div class="bd-name">${bdEsc(x.name)}</div>
+      <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span><span>${bdEsc(x.lot)}</span>${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div></div>
+    <div class="bd-nums">
+      <div class="bd-num cap"><div class="k">指値（上限）</div><div class="v">${bdYen(x.cap)}</div></div>
+      <div class="bd-num"><div class="k">想定売値</div><div class="v">${bdYen(x.sale_price)}</div></div>
+      <div class="bd-num pf ${pf!=null&&pf<0?'neg':''}"><div class="k">利益（指値で）</div><div class="v">${bdYen(pf)}</div></div>
+    </div>
+    ${now}
+    ${line?`<div class="bd-line">${line}</div>`:''}
+    ${sold?`<div class="bd-line">${sold}</div>`:''}
+    ${uns?`<div class="bd-line">${uns}</div>`:''}
+    <div class="bd-exp" onclick="this.closest('.bd-card').classList.toggle('open')">くわしく・計算 ▾</div>
+    <div class="bd-more">${more}${calc}${link}</div>
+  </div>`;
+}
+function bdCalc(inp,key){
+  const [p,...rest]=key.split(':'); const lot=rest.join(':');
+  const x=(bidBoard.upcoming||[]).find(y=>y.platform===p&&y.lot===lot); const o=document.getElementById('bdc-'+key);
+  const h=+inp.value; if(!x||!o) return; if(!h){o.textContent='仕入総額と利益が出ます';return;}
+  const t=bdTotal(p,h,x.genre), pf=bdProfit(x,h);
+  o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${pf<4000?'（¥4,000未満）':''}`;
+}
+function bdResultsHtml(d){
+  const xs=(d.results||[]).filter(x=>bdPlat==='all'||x.platform===bdPlat);
+  const won=xs.filter(x=>x.result.outcome==='won'), lost=xs.filter(x=>x.result.outcome==='lost');
+  const gaps=lost.filter(x=>x.result.final&&x.result.my_bid).map(x=>x.result.final-x.result.my_bid);
+  const near=gaps.filter(g=>g<=3000).length;
+  const avg=gaps.length?Math.round(gaps.reduce((a,b)=>a+b,0)/gaps.length):null;
+  const wonSave=won.filter(x=>x.result.final&&x.result.my_bid);
+  const sum=`<div class="bd-res-sum">
+    <div class="bt-card"><div class="bt-k">勝ち・負け</div><div class="bt-v">${won.length}勝${lost.length}負</div><div class="bt-sub">直近60日・流札${xs.filter(x=>x.result.outcome==='ryuusatsu').length}</div></div>
+    <div class="bt-card"><div class="bt-k">負けた額の平均</div><div class="bt-v">${avg==null?'—':bdYen(avg)}</div><div class="bt-sub">落札額−自分の入札</div></div>
+    <div class="bt-card hl"><div class="bt-k">あと¥3,000で勝てた</div><div class="bt-v">${near}件</div><div class="bt-sub">惜しい負け</div></div></div>`;
+  if(!xs.length) return sum+'<div class="empty">記録された入札の結果はまだありません</div>';
+  const OUT={won:'✅ 落札',lost:'❌ 競り負け',ryuusatsu:'🔁 流札',pending:'⏳ 結果待ち'};
+  return sum+xs.map(x=>{
+    const r=x.result, o=r.outcome||'pending';
+    let diff='';
+    if(o==='lost'&&r.final&&r.my_bid) diff=`<span class="bd-ng">¥${(r.final-r.my_bid).toLocaleString('ja-JP')} 負け</span>`;
+    if(o==='won'&&r.final&&r.my_bid&&r.my_bid>r.final) diff=`<span class="bd-ok">入札より¥${(r.my_bid-r.final).toLocaleString('ja-JP')}安く取れた</span>`;
+    const capTxt=x.cap!=null?`指値 ${bdYen(x.cap)}`:'';
+    const capVs=(o==='lost'&&r.final&&x.cap!=null)?(r.final>x.cap?`落札額は指値を${bdYen(r.final-x.cap)}上回った（指値で入れても負け）`:`指値まで入れていれば勝てた（指値−落札 ${bdYen(x.cap-r.final)}）`):'';
+    const fin=x.private?'<span style="color:var(--muted2)">落札額は社内用</span>':`落札 <b>${bdYen(r.final)}</b>`;
+    const dt=String(x.end_time||'').slice(5,10).replace('-','/');
+    return `<div class="bd-res"><div class="r1"><span class="bd-out ${o}">${OUT[o]||o}</span><span class="nm">${bdEsc(x.name)}</span></div>
+      <div class="r2"><span>自分 <b>${bdYen(r.my_bid)}</b></span><span>${fin}</span>${diff}</div>
+      <div class="r3">${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)} ${bdEsc(dt)}・${bdEsc(x.lot)}${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
+  }).join('');
+}
 
 // ===== 🔢 バージョン表示 ＋ 乖離警告（第1層: フッター表示 / 第3層: version.json照合） =====
 function renderVerFooter(){
