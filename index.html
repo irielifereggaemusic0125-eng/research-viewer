@@ -670,15 +670,20 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .bd-seg{display:flex;background:var(--surface2);border-radius:12px;padding:3px;margin-bottom:10px}
 .bd-seg button{flex:1;border:none;background:none;color:var(--muted);font-size:13px;font-weight:700;padding:9px 4px;border-radius:9px;cursor:pointer}
 .bd-seg button.on{background:var(--surface);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.4)}
-.bd-plats{display:flex;gap:7px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px;-webkit-overflow-scrolling:touch}
-.bd-plat{flex-shrink:0;min-width:84px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:7px 10px;cursor:pointer;text-align:left}
+.bd-plats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.bd-plat{min-width:0;border:1.5px solid var(--line);background:var(--surface);border-radius:11px;padding:6px 6px;cursor:pointer;text-align:left;overflow:hidden}
+.bd-plat .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bd-ph{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:18px 0 4px;padding:8px 11px;background:var(--surface2);border-radius:11px}
+.bd-ph .t{font-size:14.5px;font-weight:800}
+.bd-ph .c{font-size:11px;color:var(--muted);font-weight:700;text-align:right}
+.bd-ph .c b{color:var(--t3)}
 .bd-plat .n{font-size:12px;font-weight:800;color:var(--text)}
-.bd-plat .s{font-size:10px;color:var(--muted);margin-top:2px;white-space:nowrap}
+.bd-plat .s{font-size:9.5px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bd-plat.on{border-color:var(--t1);background:rgba(46,212,122,.10)}
 .bd-plat.zero{opacity:.45}
 .bd-toggle{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);margin:0 2px 10px;cursor:pointer}
 .bd-toggle input{width:16px;height:16px}
-.bd-ev{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:14px 2px 7px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.bd-ev{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:10px 2px 7px;padding-bottom:5px;border-bottom:1px solid var(--line)}
 .bd-ev .t{font-size:13px;font-weight:800}
 .bd-ev .c{font-size:11px;font-weight:700;color:var(--t3);white-space:nowrap}
 .bd-ev .c.soon{color:var(--alert)}
@@ -920,7 +925,7 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 26;
+const APP_VER = 27;
 const APP_VER_DATE = '2026-12-10';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3246,22 +3251,29 @@ function bdTargetsHtml(d){
   if(!bdShowAll) xs=xs.filter(x=>['go','maybe','low'].includes(x.verdict));
   const tog=`<label class="bd-toggle"><input type="checkbox" ${bdShowAll?'checked':''} onchange="bdShowAll=this.checked;showBid()">見送り・見張りだけの品も出す（${hidden}件）</label>`;
   if(!xs.length) return tog+`<div class="empty">この仕入れ先の入札対象はいまありません</div>`;
-  // 大会（仕入れ先＋締切日）ごとにまとめる
-  const groups={};
-  xs.forEach(x=>{const k=x.platform+'|'+String(x.end_time||'').slice(0,10); (groups[k]=groups[k]||[]).push(x);});
+  // オークションごとにまとめ、その中を締切日ごとに分ける。オークションは次の締切が近い順（終わって結果待ちだけの所は下）
   const order={go:0,maybe:1,low:2,watch:3,skip:4};
-  // これからの大会を締切の早い順に上へ。終わって結果待ちの大会は下へ
-  const gEnd=g=>g.reduce((m,x)=>String(x.end_time)<m?String(x.end_time):m,'9');
-  const gDone=g=>g.every(x=>x.ended);
-  return tog+Object.entries(groups).sort((a,b)=>(gDone(a[1])-gDone(b[1]))||gEnd(a[1]).localeCompare(gEnd(b[1]))).map(([k,g])=>{
-    g.sort((a,b)=>(order[a.verdict]??5)-(order[b.verdict]??5)||String(a.end_time).localeCompare(String(b.end_time)));
-    const first=g.reduce((m,x)=>(!m||String(x.end_time)<String(m.end_time))?x:m,null);
+  const byPlat={};
+  xs.forEach(x=>{(byPlat[x.platform]=byPlat[x.platform]||[]).push(x);});
+  const pNext=g=>{const a=g.filter(x=>!x.ended).map(x=>String(x.end_time||'9')).sort(); return a.length?a[0]:'9'+String(g[0].end_time);};
+  return tog+Object.entries(byPlat).sort((a,b)=>pNext(a[1]).localeCompare(pNext(b[1]))).map(([p,pg])=>{
+    const nx=pg.filter(x=>!x.ended).map(x=>x.end_time).sort()[0];
+    const [nwhen,nleft]=nx?bdLeft(nx):['',''];
+    const nGoP=pg.filter(x=>x.verdict==='go'||x.verdict==='maybe').length;
+    const head=`<div class="bd-ph"><span class="t">${bdEsc((d.platforms[p]||{}).label||BD_PLAT_SHORT[p]||p)} ${pg.length}件</span><span class="c">${nx?'次の締切 <b>'+bdEsc(nwhen.replace(' 締切',''))+'</b><br>'+bdEsc(nleft)+'・入れる候補 '+nGoP+'点':'終了・結果待ち'}</span></div>`;
+    const groups={};
+    pg.forEach(x=>{const k=String(x.end_time||'').slice(0,10); (groups[k]=groups[k]||[]).push(x);});
+    const gDone=g=>g.every(x=>x.ended)?1:0;  // 終わって結果待ちの日は、そのオークションの一番下へ
+    return head+Object.entries(groups).sort((a,b)=>(gDone(a[1])-gDone(b[1]))||a[0].localeCompare(b[0])).map(([k,g])=>{
+    g.sort((a,b)=>String(a.end_time).localeCompare(String(b.end_time))||(order[a.verdict]??5)-(order[b.verdict]??5));
+    const first=g[0];
     const [when,left,cls]=bdLeft(first.end_time);
     const evs=[...new Set(g.map(x=>x.event).filter(Boolean))];
-    const ev=evs.length===1?evs[0]:((d.platforms[first.platform]||{}).label||first.platform);
+    const ev=evs.length===1?evs[0]:'';
     const nGo=g.filter(x=>x.verdict==='go'||x.verdict==='maybe').length;
-    return `<div class="bd-ev"><span class="t">${bdEsc(BD_PLAT_SHORT[first.platform]||'')} ${bdEsc(when)}<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${bdEsc(ev)}・入れる候補 ${nGo}点</span></span><span class="c ${cls||''}">${bdEsc(left)}</span></div>`
+    return `<div class="bd-ev"><span class="t">${bdEsc(when)}${ev?`<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${bdEsc(ev)}</span>`:''}<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${g.length}件・入れる候補 ${nGo}点</span></span><span class="c ${cls||''}">${bdEsc(left)}</span></div>`
       +g.map(bdCard).join('');
+    }).join('');
   }).join('')+`<div class="bd-note">指値＝利益¥${((d.rules||{}).profit_target||4000).toLocaleString()}が残る落札額の上限。利益＝想定売値×0.9−送料¥700−仕入総額（−修理代）。仕入総額¥50,000を超える品は現金の枠の外。入札はシンバさんが手で入れてください。</div>`;
 }
 function bdCard(x){
@@ -3337,7 +3349,7 @@ function bdResultsHtml(d){
     <div class="bt-card hl"><div class="bt-k">あと¥3,000で勝てた</div><div class="bt-v">${near}件</div><div class="bt-sub">惜しい負け</div></div></div>`;
   if(!xs.length) return sum+'<div class="empty">記録された入札の結果はまだありません</div>';
   const OUT={won:'✅ 落札',lost:'❌ 競り負け',ryuusatsu:'🔁 流札',pending:'⏳ 結果待ち'};
-  return sum+xs.map(x=>{
+  const resRow=x=>{
     const r=x.result, o=r.outcome||'pending';
     let diff='';
     if(o==='lost'&&r.final&&r.my_bid) diff=`<span class="bd-ng">¥${(r.final-r.my_bid).toLocaleString('ja-JP')} 負け</span>`;
@@ -3348,7 +3360,16 @@ function bdResultsHtml(d){
     const dt=String(x.end_time||'').slice(5,10).replace('-','/');
     return `<div class="bd-res"><div class="r1"><span class="bd-out ${o}">${OUT[o]||o}</span><span class="nm">${bdEsc(x.name)}</span></div>
       <div class="r2"><span>自分 <b>${bdYen(r.my_bid)}</b></span><span>${fin}</span>${diff}</div>
-      <div class="r3">${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)} ${bdEsc(dt)}・${bdEsc(x.lot)}${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
+      <div class="r3">${bdEsc(dt)} 締切・${bdEsc(x.lot)}${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
+  };
+  const byPlat={};
+  xs.forEach(x=>{(byPlat[x.platform]=byPlat[x.platform]||[]).push(x);});
+  return sum+Object.keys(BD_PLAT_SHORT).filter(p=>byPlat[p]).map(p=>{
+    const g=byPlat[p];
+    const w=g.filter(x=>x.result.outcome==='won').length, l=g.filter(x=>x.result.outcome==='lost');
+    const gp=l.filter(x=>x.result.final&&x.result.my_bid).map(x=>x.result.final-x.result.my_bid);
+    const av=gp.length?Math.round(gp.reduce((a,b)=>a+b,0)/gp.length):null;
+    return `<div class="bd-ph"><span class="t">${bdEsc((d.platforms[p]||{}).label||BD_PLAT_SHORT[p])} ${g.length}件</span><span class="c"><b>${w}勝${l.length}負</b>${av!=null?'<br>負けた額の平均 '+bdYen(av):''}</span></div>`+g.map(resRow).join('');
   }).join('');
 }
 
