@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 07:11",
+ "updated_at": "2026-12-10 07:15",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -123,7 +123,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 22500,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/s1230520899",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1230520899",
    "ended": true
   },
   {
@@ -148,7 +148,7 @@
    "my_bid": null,
    "source": "auction_watch.json",
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14358_0551",
+   "url": "",
    "ended": true
   },
   {
@@ -173,7 +173,7 @@
    "my_bid": null,
    "source": "auction_watch.json",
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14357_0735",
+   "url": "",
    "ended": true
   },
   {
@@ -198,7 +198,7 @@
    "my_bid": null,
    "source": "auction_watch.json",
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14358_0747",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11124474",
    "ended": true
   },
   {
@@ -223,7 +223,7 @@
    "my_bid": null,
    "source": "auction_watch.json",
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14358_0748",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11124475",
    "ended": true
   },
   {
@@ -248,7 +248,7 @@
    "my_bid": null,
    "source": "auction_watch.json",
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14358_1028",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11124755",
    "ended": true
   },
   {
@@ -274,7 +274,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 26100,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/b1250140990",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1250140990",
    "ended": false
   },
   {
@@ -300,7 +300,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 22600,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/f1217411626",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1217411626",
    "ended": false
   },
   {
@@ -326,7 +326,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 26000,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/h1221016280",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1221016280",
    "ended": false
   },
   {
@@ -352,7 +352,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 7240,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14401_0225",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11135542",
    "ended": false
   },
   {
@@ -378,7 +378,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 22600,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/d1173220012",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1173220012",
    "ended": false
   },
   {
@@ -404,7 +404,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 22500,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/1206320835",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1206320835",
    "ended": false
   },
   {
@@ -1054,7 +1054,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 22600,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/s1245757613",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1245757613",
    "ended": false
   },
   {
@@ -1080,7 +1080,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 26100,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/s1173652182",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1173652182",
    "ended": false
   },
   {
@@ -1106,7 +1106,7 @@
    "source": "auction_watch.json",
    "verdict": "skip",
    "total_cost": 30600,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/t1242480893",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1242480893",
    "ended": false
   },
   {
@@ -1132,7 +1132,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 26100,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/k1250319410",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1250319410",
    "ended": false
   },
   {
@@ -1158,7 +1158,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 25700,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14391_1217",
+   "url": "",
    "ended": false
   },
   {
@@ -1184,7 +1184,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 38280,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14392_0031",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11133963",
    "ended": false
   },
   {
@@ -1210,7 +1210,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 4769,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14386_0336",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11132155",
    "ended": false
   },
   {
@@ -1236,7 +1236,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 25239,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14392_0151",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11141644",
    "ended": false
   },
   {
@@ -1262,7 +1262,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 18710,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14392_0032",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11133964",
    "ended": false
   },
   {
@@ -1288,13 +1288,13 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 29739,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14395_0124",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11134430",
    "ended": false
   },
   {
    "platform": "daikichi",
    "lot": "2026112500151",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112500151.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112500151.html",
    "name": "ティファニー ハードウェア ピアス Au750 総重量約5.69g",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1311,7 +1311,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112500354",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112500354.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112500354.html",
    "name": "ティファニー ハードウェア ミディアム リンク ピアス Au750 251207 総重量約7.61g ケース",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1328,7 +1328,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112601001",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112601001.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112601001.html",
    "name": "ティファニー ハードウェア ダブル リンク ネックレス スモール 750,Au750 全長約46.4㎝ 総重量約7.31g 箱,ケース",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1345,7 +1345,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112700705",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112700705.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112700705.html",
    "name": "クロムハーツ 3フォールド ウォレット インボイス",
    "rank": "BC",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1362,7 +1362,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112800271",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112800271.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112800271.html",
    "name": "ティファニー フォージ ミディアム リンク ブレスレット 925 総重量約44.55g 保存袋",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1379,7 +1379,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112800548",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112800548.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112800548.html",
    "name": "ティファニー ハードウェア グラジュエイテッド ボールネックレス 925 総重量約29.8g ケース",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1396,7 +1396,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112600261",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112600261.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112600261.html",
    "name": "ティファニー 1837パドロックネックレス 925 総重量約44.1g",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1413,7 +1413,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112600256",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112600256.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112600256.html",
    "name": "ティファニー 1837カデナロックブレスレット 925 総重量約23.3g",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1430,7 +1430,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112601397",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112601397.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112601397.html",
    "name": "ティファニー 1837 スモールダブルロック ブレス 925 6.5g・B",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1458,7 +1458,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112600166",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112600166.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112600166.html",
    "name": "ジョージジェンセン ブレスレット #3 925 総重量約31.62g",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1475,7 +1475,7 @@
   {
    "platform": "daikichi",
    "lot": "2026112800275",
-   "url": "https://www.daikichi-auction.com/auction/detail/2026112800275.html",
+   "url": "https://daikichi-auction.com/auction/detail/2026112800275.html",
    "name": "クロムハーツ フローラルクロス リング 1ダイヤ 21.5号 925 総重量約15.87g インボイス",
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
@@ -1512,7 +1512,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 19800,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/g1249219759",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/g1249219759",
    "ended": false
   },
   {
@@ -1538,7 +1538,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 17500,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/x1235837978",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1235837978",
    "ended": false
   },
   {
@@ -1564,7 +1564,7 @@
    "source": "auction_watch.json",
    "verdict": "skip",
    "total_cost": 26100,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/h1248647683",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1248647683",
    "ended": false
   },
   {
@@ -1590,7 +1590,7 @@
    "source": "auction_watch.json",
    "verdict": "skip",
    "total_cost": 26100,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/l1248662855",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1248662855",
    "ended": false
   },
   {
@@ -1616,7 +1616,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 24600,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/c1250425321",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1250425321",
    "ended": false
   },
   {
@@ -1642,7 +1642,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 24100,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/k1227046348",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1227046348",
    "ended": false
   },
   {
@@ -1668,7 +1668,7 @@
    "source": "auction_watch.json",
    "verdict": "skip",
    "total_cost": 16100,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/g1228644422",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/g1228644422",
    "ended": false
   },
   {
@@ -1694,7 +1694,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 24100,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/e1245161352",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1245161352",
    "ended": false
   },
   {
@@ -1720,7 +1720,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 14900,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/c1208105422",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1208105422",
    "ended": false
   },
   {
@@ -1746,7 +1746,7 @@
    "source": "auction_watch.json",
    "verdict": "skip",
    "total_cost": 16800,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/n1223906746",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1223906746",
    "ended": false
   },
   {
@@ -1772,7 +1772,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 16700,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/r1212427342",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1212427342",
    "ended": false
   },
   {
@@ -1798,7 +1798,7 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 17500,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/x1251804548",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1251804548",
    "ended": false
   },
   {
@@ -1824,7 +1824,7 @@
    "source": "auction_watch.json",
    "verdict": "skip",
    "total_cost": 19900,
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/v1228865575",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1228865575",
    "ended": false
   }
  ],
@@ -1859,7 +1859,7 @@
     "recorded_at": "2026-12-09 07:55"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14340_0570"
+   "url": "https://www.ecoauc.com/client/auction-items/view/11114641"
   },
   {
    "platform": "ecoauc",
@@ -1892,7 +1892,7 @@
    },
    "verdict": "maybe",
    "total_cost": 8140,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14343_0030"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -1925,7 +1925,7 @@
    },
    "verdict": "maybe",
    "total_cost": 17800,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14320_1322"
+   "url": "https://www.ecoauc.com/client/auction-items/view/11084265"
   },
   {
    "platform": "ecoauc",
@@ -1958,7 +1958,7 @@
    },
    "verdict": "maybe",
    "total_cost": 85299,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14320_0514"
+   "url": "https://www.ecoauc.com/client/auction-items/view/11079212"
   },
   {
    "platform": "ecoauc",
@@ -1991,7 +1991,7 @@
    },
    "verdict": "maybe",
    "total_cost": 7550,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14322_0137"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2024,7 +2024,7 @@
    },
    "verdict": "maybe",
    "total_cost": 5350,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14322_0138"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2056,12 +2056,12 @@
     "recorded_at": "2026-12-05 07:55"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14331_0215"
+   "url": "https://www.ecoauc.com/client/auction-items/view/11073857"
   },
   {
    "platform": "ecoauc",
    "lot": "14290_0300",
-   "item_id": null,
+   "item_id": "11063945",
    "name": "エルメス 保存袋 ヘリンボーン 15枚",
    "brand": "HERMES",
    "rank": null,
@@ -2089,12 +2089,12 @@
    },
    "verdict": "maybe",
    "total_cost": 14700,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14290_0300"
+   "url": "https://www.ecoauc.com/client/auction-items/view/11063945"
   },
   {
    "platform": "ecoauc",
    "lot": "14290_0289",
-   "item_id": null,
+   "item_id": "11063934",
    "name": "エルメス 保存袋 ヘリンボーン 10枚",
    "brand": "HERMES",
    "rank": null,
@@ -2122,12 +2122,12 @@
    },
    "verdict": "maybe",
    "total_cost": 8650,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14290_0289"
+   "url": "https://www.ecoauc.com/client/auction-items/view/11063934"
   },
   {
    "platform": "ecoauc",
    "lot": "14290_0024",
-   "item_id": null,
+   "item_id": "11034177",
    "name": "エルメス 保存袋 16枚（オレンジ5・ヘリンボーン約8・古い白1・茶のスエード調1）",
    "brand": "HERMES",
    "rank": null,
@@ -2155,12 +2155,12 @@
    },
    "verdict": "maybe",
    "total_cost": 13050,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14290_0024"
+   "url": "https://www.ecoauc.com/client/auction-items/view/11034177"
   },
   {
    "platform": "ecoauc",
    "lot": "14290_0147",
-   "item_id": null,
+   "item_id": "11057111",
    "name": "エルメス 保存袋 ヘリンボーン 約7枚（中6・靴用1）",
    "brand": "HERMES",
    "rank": null,
@@ -2188,7 +2188,7 @@
    },
    "verdict": "maybe",
    "total_cost": 6450,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14290_0147"
+   "url": "https://www.ecoauc.com/client/auction-items/view/11057111"
   },
   {
    "platform": "ecoauc",
@@ -2221,7 +2221,7 @@
    },
    "verdict": "maybe",
    "total_cost": 26799,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14288_0128"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2254,7 +2254,7 @@
    },
    "verdict": "maybe",
    "total_cost": 20200,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14173_1423"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2287,7 +2287,7 @@
    },
    "verdict": "maybe",
    "total_cost": 18000,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14183_0264"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2320,7 +2320,7 @@
    },
    "verdict": "maybe",
    "total_cost": 8760,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14140_1287"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2352,7 +2352,7 @@
     "recorded_at": "2026-11-19 07:58"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14155_0765"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2384,7 +2384,7 @@
     "recorded_at": "2026-11-19 07:58"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14155_0924"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2417,7 +2417,7 @@
    },
    "verdict": "maybe",
    "total_cost": 13820,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14155_0998"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2450,7 +2450,7 @@
    },
    "verdict": "maybe",
    "total_cost": 6010,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14155_0807"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2483,7 +2483,7 @@
    },
    "verdict": "maybe",
    "total_cost": 5350,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14155_0144"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2515,7 +2515,7 @@
     "recorded_at": "2026-11-15 07:58"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14102_0254"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2547,7 +2547,7 @@
     "recorded_at": "2026-11-13 07:57"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14118_0179"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2580,7 +2580,7 @@
    },
    "verdict": "maybe",
    "total_cost": 21630,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14070_0840"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2613,7 +2613,7 @@
    },
    "verdict": "maybe",
    "total_cost": 75200,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14069_0888"
+   "url": "https://www.ecoauc.com/client/auction-items/view/10865030"
   },
   {
    "platform": "ecoauc",
@@ -2646,7 +2646,7 @@
    },
    "verdict": "maybe",
    "total_cost": 56500,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14069_0889"
+   "url": "https://www.ecoauc.com/client/auction-items/view/10865031"
   },
   {
    "platform": "ecoauc",
@@ -2679,7 +2679,7 @@
    },
    "verdict": "maybe",
    "total_cost": 15800,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14069_0407"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2712,7 +2712,7 @@
    },
    "verdict": "maybe",
    "total_cost": 33760,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14070_0316"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2745,7 +2745,7 @@
    },
    "verdict": "maybe",
    "total_cost": 33760,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14070_0876"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2778,7 +2778,7 @@
    },
    "verdict": "maybe",
    "total_cost": 47799,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14070_0859"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2811,7 +2811,7 @@
    },
    "verdict": "maybe",
    "total_cost": 15800,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14070_0775"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2844,7 +2844,7 @@
    },
    "verdict": "maybe",
    "total_cost": 70799,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14068_1136"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2877,7 +2877,7 @@
    },
    "verdict": "maybe",
    "total_cost": 8100,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14070_0776"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2910,7 +2910,7 @@
    },
    "verdict": "maybe",
    "total_cost": 41210,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14095_0736"
+   "url": "https://www.ecoauc.com/client/auction-items/view/10852505"
   },
   {
    "platform": "ecoauc",
@@ -2943,7 +2943,7 @@
    },
    "verdict": "maybe",
    "total_cost": 10850,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14090_1080"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -2976,7 +2976,7 @@
    },
    "verdict": "maybe",
    "total_cost": 34280,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14058_0775"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -3009,7 +3009,7 @@
    },
    "verdict": "maybe",
    "total_cost": 18990,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14058_0771"
+   "url": ""
   },
   {
    "platform": "ecoauc",
@@ -3042,7 +3042,7 @@
    },
    "verdict": "maybe",
    "total_cost": 18990,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=14056_0527"
+   "url": "https://www.ecoauc.com/client/auction-items/view/10855490"
   },
   {
    "platform": "ecoauc",
@@ -3075,7 +3075,7 @@
    },
    "verdict": "maybe",
    "total_cost": -4330,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=13923_0260"
+   "url": "https://www.ecoauc.com/client/auction-items/view/10708722"
   },
   {
    "platform": "ecoauc",
@@ -3108,11 +3108,11 @@
    },
    "verdict": "maybe",
    "total_cost": -4330,
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=13923_0264"
+   "url": "https://www.ecoauc.com/client/auction-items/view/10708726"
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:B097-260610",
+   "lot": "B097-260610",
    "item_id": null,
    "name": "Cartier カルティエ マストライン レザー ハンドバッグ ボルドー",
    "brand": "カルティエ",
@@ -3140,11 +3140,11 @@
     "recorded_at": "2026-06-14 09:12"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:B097-260610"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:W098-260612",
+   "lot": "W098-260612",
    "item_id": null,
    "name": "PRADA プラダ サフィアーノレザー ヤシの木 ラウンドファスナー 長財布 イエロー系×マルチカラー",
    "brand": "プラダ",
@@ -3172,11 +3172,11 @@
     "recorded_at": "2026-06-14 09:12"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:W098-260612"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:W099-260612",
+   "lot": "W099-260612",
    "item_id": null,
    "name": "LOUIS VUITTON ルイヴィトン M60775 モノグラムアンプラント ジッピーウォレット ラウンドファスナー 長財布 アプリコ",
    "brand": "ルイヴィトン",
@@ -3204,11 +3204,11 @@
     "recorded_at": "2026-06-14 09:12"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:W099-260612"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "name:ロンワンズLONEONESフローペンダントトップ",
+   "lot": "ロンワンズLONEONESフローペンダントトップ",
    "item_id": null,
    "name": "ロンワンズ LONE ONES フロー ペンダントトップ シルバー",
    "brand": "ロンワンズ",
@@ -3236,11 +3236,11 @@
     "recorded_at": "2026-06-14 09:12"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/name:ロンワンズLONEONESフローペンダントトップ"
+   "url": ""
   },
   {
    "platform": "ecoauc",
-   "lot": "ecoauc:12578_0108",
+   "lot": "12578_0108",
    "item_id": null,
    "name": "モノグラム アンプラント ポルトフォイユ ヴィクトリーヌ 財布",
    "brand": "LOUIS VUITTON",
@@ -3268,11 +3268,11 @@
     "recorded_at": "2026-06-17 20:24"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=ecoauc:12578_0108"
+   "url": ""
   },
   {
    "platform": "ecoauc",
-   "lot": "ecoauc:12584_0002",
+   "lot": "12584_0002",
    "item_id": null,
    "name": "シャツ",
    "brand": "LOUIS VUITTON",
@@ -3300,11 +3300,11 @@
     "recorded_at": "2026-06-17 20:24"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=ecoauc:12584_0002"
+   "url": ""
   },
   {
    "platform": "ecoauc",
-   "lot": "ecoauc:12584_0022",
+   "lot": "12584_0022",
    "item_id": null,
    "name": "Tシャツ RM211M NPG HKY22W XL",
    "brand": "LOUIS VUITTON",
@@ -3332,11 +3332,11 @@
     "recorded_at": "2026-06-17 20:24"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=ecoauc:12584_0022"
+   "url": ""
   },
   {
    "platform": "ecoauc",
-   "lot": "ecoauc:12584_0034",
+   "lot": "12584_0034",
    "item_id": null,
    "name": "モノグラム RW232W エスカルプリンテッド 半袖Tシャツ XL ホワイト",
    "brand": "LOUIS VUITTON",
@@ -3364,11 +3364,11 @@
     "recorded_at": "2026-06-17 20:24"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=ecoauc:12584_0034"
+   "url": ""
   },
   {
    "platform": "ecoauc",
-   "lot": "ecoauc:12578_0490",
+   "lot": "12578_0490",
    "item_id": null,
    "name": "コリエ・LV アイコニック M00596 ネックレス",
    "brand": "LOUIS VUITTON",
@@ -3396,11 +3396,11 @@
     "recorded_at": "2026-06-17 20:24"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=ecoauc:12578_0490"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:A104-260627",
+   "lot": "A104-260627",
    "item_id": null,
    "name": "Leonard Kamhout レナードカムホート クレーンベル ブレスレット",
    "brand": "ロンワンズ",
@@ -3428,11 +3428,11 @@
     "recorded_at": "2026-06-30 08:22"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:A104-260627"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:A105-260629",
+   "lot": "A105-260629",
    "item_id": null,
    "name": "ルイヴィトン ロックイット ブレスレット SV925  黒  Q05173",
    "brand": "ルイヴィトン",
@@ -3460,11 +3460,11 @@
     "recorded_at": "2026-06-30 08:22"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:A105-260629"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:O121-260729",
+   "lot": "O121-260729",
    "item_id": null,
    "name": ")GUCCI マニフェスト シャツ Tシャツ¥",
    "brand": "グッチ",
@@ -3492,11 +3492,11 @@
     "recorded_at": "2026-07-29 23:15"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:O121-260729"
+   "url": ""
   },
   {
    "platform": "ecoauc",
-   "lot": "ecoauc:13766_0150",
+   "lot": "13766_0150",
    "item_id": null,
    "name": "レオナードカムホート ブレスレット ロンワンズ 925 ブレスレット・バングル（内周約17cm・B・くすみ擦れ中）",
    "brand": "LEONARD KAMHOUT",
@@ -3524,11 +3524,11 @@
     "recorded_at": "2026-10-12 17:32"
    },
    "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auctions/inspect?q=ecoauc:13766_0150"
+   "url": "https://www.ecoauc.com/client/auction-items/view/10584763"
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:A187-261110",
+   "lot": "A187-261110",
    "item_id": null,
    "name": "LONE ONES ロンワンズ クレーンベル M ペンダント 21.7g 巾着付き（エコオク 14095_0736）",
    "brand": "ロンワンズ",
@@ -3556,11 +3556,11 @@
     "recorded_at": "2026-11-13 07:58"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:A187-261110"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:A188-261111",
+   "lot": "A188-261111",
    "item_id": null,
    "name": "Leonard Kamhout レナードカムホート シルクリンク ブレスレット 内周約18.7cm（エコオク 14069_0888）",
    "brand": "ロンワンズ",
@@ -3588,11 +3588,11 @@
     "recorded_at": "2026-11-13 07:58"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:A188-261111"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:A189-261111",
+   "lot": "A189-261111",
    "item_id": null,
    "name": "Leonard Kamhout レナードカムホート シルク×プレーンサークル ブレスレット 内周約16.2cm（エコオク 14069_0889）",
    "brand": "ロンワンズ",
@@ -3620,11 +3620,11 @@
     "recorded_at": "2026-11-13 07:58"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:A189-261111"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:A192-261118",
+   "lot": "A192-261118",
    "item_id": null,
    "name": "Leonard Kamhout レナードカムホート シルクリンク ブレスレット 石付きTバー 内周約17cm（エコオク 14140_0325）",
    "brand": "ロンワンズ",
@@ -3652,11 +3652,11 @@
     "recorded_at": "2026-11-21 07:57"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:A192-261118"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:A193-261118",
+   "lot": "A193-261118",
    "item_id": null,
    "name": "Leonard Kamhout レナードカムホート コスミックユニオンリング 約21〜22号（エコオク 14140_1289）",
    "brand": "ロンワンズ",
@@ -3684,11 +3684,11 @@
     "recorded_at": "2026-11-21 07:57"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:A193-261118"
+   "url": ""
   },
   {
    "platform": "yahoo",
-   "lot": "kanri:ト194-261120",
+   "lot": "ト194-261120",
    "item_id": null,
    "name": "ONE PIECEカードゲーム ブースターパック 神の支配【OP-18】 BOX",
    "brand": "",
@@ -3716,7 +3716,7 @@
     "recorded_at": "2026-11-21 07:57"
    },
    "verdict": "watch",
-   "url": "https://page.auctions.yahoo.co.jp/jp/auction/kanri:ト194-261120"
+   "url": ""
   }
  ]
 }
