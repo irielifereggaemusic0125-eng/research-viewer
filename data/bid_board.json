@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 07:56",
+ "updated_at": "2026-12-10 20:49",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -9,11 +9,10 @@
  "platforms": {
   "ecoauc": {
    "label": "エコオク",
-   "upcoming": 12,
-   "go": 7,
-   "next_end": "2026-12-10T10:00:00+09:00",
+   "upcoming": 14,
+   "go": 8,
+   "next_end": "2026-12-11T10:00:00+09:00",
    "dates": [
-    "2026-12-10",
     "2026-12-11"
    ],
    "won": 7,
@@ -25,10 +24,8 @@
    "label": "スターバイヤーズ",
    "upcoming": 19,
    "go": 6,
-   "next_end": "2026-12-10T14:00:00+09:00",
-   "dates": [
-    "2026-12-10"
-   ],
+   "next_end": null,
+   "dates": [],
    "won": 0,
    "lost": 0,
    "avg_lose_gap": null,
@@ -84,9 +81,8 @@
    "label": "ヤフオク",
    "upcoming": 23,
    "go": 17,
-   "next_end": "2026-12-10T08:49:00+09:00",
+   "next_end": "2026-12-11T07:43:00+09:00",
    "dates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
@@ -102,131 +98,6 @@
   }
  },
  "upcoming": [
-  {
-   "platform": "ecoauc",
-   "lot": "14358_0551",
-   "item_id": null,
-   "name": "エルメス クロワゼット リング Ag925 #49 14.55g",
-   "brand": null,
-   "rank": "A",
-   "end_time": "2026-12-09T19:00:00+09:00",
-   "start_price": null,
-   "cap": null,
-   "bid_plan": null,
-   "sale_price": null,
-   "sale_basis": "",
-   "pred_hammer": null,
-   "profit": null,
-   "tier": "S",
-   "note": "",
-   "researched_at": "2026-12-09",
-   "favorite": null,
-   "my_bid": null,
-   "source": "auction_watch.json",
-   "verdict": "watch",
-   "url": "",
-   "ended": true
-  },
-  {
-   "platform": "ecoauc",
-   "lot": "14357_0735",
-   "item_id": null,
-   "name": "HERMES エルメス クロワゼット GM リング SV925 #52",
-   "brand": null,
-   "rank": "AB",
-   "end_time": "2026-12-09T19:00:00+09:00",
-   "start_price": null,
-   "cap": null,
-   "bid_plan": null,
-   "sale_price": null,
-   "sale_basis": "",
-   "pred_hammer": null,
-   "profit": null,
-   "tier": "S",
-   "note": "",
-   "researched_at": "2026-12-09",
-   "favorite": null,
-   "my_bid": null,
-   "source": "auction_watch.json",
-   "verdict": "watch",
-   "url": "",
-   "ended": true
-  },
-  {
-   "platform": "ecoauc",
-   "lot": "14358_0747",
-   "item_id": null,
-   "name": "Tiffany&Co. ハードウェア マイクロブレスレット 925",
-   "brand": null,
-   "rank": "B",
-   "end_time": "2026-12-09T19:00:00+09:00",
-   "start_price": null,
-   "cap": null,
-   "bid_plan": null,
-   "sale_price": null,
-   "sale_basis": "",
-   "pred_hammer": null,
-   "profit": null,
-   "tier": "S",
-   "note": "",
-   "researched_at": "2026-12-09",
-   "favorite": null,
-   "my_bid": null,
-   "source": "auction_watch.json",
-   "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auction-items/view/11124474",
-   "ended": true
-  },
-  {
-   "platform": "ecoauc",
-   "lot": "14358_0748",
-   "item_id": null,
-   "name": "Tiffany&Co. ハードウェア マイクロブレスレット 925",
-   "brand": null,
-   "rank": "B",
-   "end_time": "2026-12-09T19:00:00+09:00",
-   "start_price": null,
-   "cap": null,
-   "bid_plan": null,
-   "sale_price": null,
-   "sale_basis": "",
-   "pred_hammer": null,
-   "profit": null,
-   "tier": "S",
-   "note": "",
-   "researched_at": "2026-12-09",
-   "favorite": null,
-   "my_bid": null,
-   "source": "auction_watch.json",
-   "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auction-items/view/11124475",
-   "ended": true
-  },
-  {
-   "platform": "ecoauc",
-   "lot": "14358_1028",
-   "item_id": null,
-   "name": "Tiffany&Co. ハードウェア マイクロリンク SV925 6.6g",
-   "brand": null,
-   "rank": "B",
-   "end_time": "2026-12-09T19:00:00+09:00",
-   "start_price": null,
-   "cap": null,
-   "bid_plan": null,
-   "sale_price": null,
-   "sale_basis": "",
-   "pred_hammer": null,
-   "profit": null,
-   "tier": "S",
-   "note": "",
-   "researched_at": "2026-12-09",
-   "favorite": null,
-   "my_bid": null,
-   "source": "auction_watch.json",
-   "verdict": "watch",
-   "url": "https://www.ecoauc.com/client/auction-items/view/11124755",
-   "ended": true
-  },
   {
    "platform": "yahoo",
    "lot": "h1221016280",
@@ -251,7 +122,7 @@
    "verdict": "maybe",
    "total_cost": 26000,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1221016280",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -276,8 +147,8 @@
    "source": "auction_watch.json",
    "verdict": "maybe",
    "total_cost": 7240,
-   "url": "https://www.ecoauc.com/client/auction-items/view/11135542",
-   "ended": false
+   "url": "",
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -303,7 +174,7 @@
    "verdict": "maybe",
    "total_cost": 22600,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1173220012",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -329,7 +200,7 @@
    "verdict": "maybe",
    "total_cost": 22500,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1206320835",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -366,7 +237,7 @@
    "cap_note": "磨き代¥3,300（推定）込み。そのまま売るなら上限¥29,000",
    "unsold_note": "状態4・14日・個人",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -398,7 +269,7 @@
    "sale_basis": "そのまま売る道。売切中央¥43,000×0.7",
    "cap_note": "直して売る道（売値¥42,300）なら上限¥19,000",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -434,7 +305,7 @@
    "verdict_text": "シンバさんの¥11,000が上限ちょうど。これ以上は上げない",
    "unsold_note": "区分2・17号・152日",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -462,7 +333,7 @@
    "sale_basis": "推定。同じ型の売切は0件（近い品で¥38,100）",
    "verdict_text": "売値は推定",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -498,7 +369,7 @@
    "verdict_text": "シンバさんの¥22,000が最高額。あと¥1,000まで上げられる",
    "unsold_note": "同じ状態以上のSの売れ残りなし",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -535,7 +406,7 @@
    "verdict_text": "シンバさんの¥16,000が上限ちょうど。これ以上は上げない",
    "unsold_note": "区分3・48日",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -561,7 +432,7 @@
    "url": "https://www.starbuyers-global-auction.com/item/2741477",
    "verdict_text": "2番手（入れるなら少額）",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -587,7 +458,7 @@
    "url": "https://www.starbuyers-global-auction.com/item/2741474",
    "verdict_text": "2番手（入れるなら少額）",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -619,7 +490,7 @@
    "sale_basis": "売れ残りの最安−¥1,000",
    "verdict_text": "販売中が売切の4倍。売れるまで時間がかかる",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -654,7 +525,7 @@
    "verdict_text": "勝てる見込みは低い",
    "unsold_note": "ハート ヘアゴム・状態4・104日",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -686,7 +557,7 @@
    "sale_basis": "売切中央¥25,002×0.9",
    "verdict_text": "売れるまで中央41日（回転が落ちた）",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -716,7 +587,7 @@
    "cond_note": "内側に XS 925 の刻印。今の型の箱（推定）",
    "verdict_text": "シンバさんの¥23,000が上限ちょうど",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -751,7 +622,7 @@
    "cond_note": "渦の山にスレ。大きな潰れは見えない（写真1）",
    "unsold_note": "状態3・23日",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -785,7 +656,7 @@
    "cap_note": "ポストを店で直す道でも上限¥27,000",
    "unsold_note": "状態4以下・63日",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -810,7 +681,7 @@
    "url": "https://www.starbuyers-global-auction.com/item/2741310",
    "sale_basis": "メルカリ個人の売切の中央（推定）",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -844,7 +715,7 @@
    "verdict_text": "今の価格が上限と同じ",
    "unsold_note": "状態3・55日",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -883,7 +754,7 @@
    "cap_note": "磨き代¥3,700（推定）込み。そのまま売るなら売値¥51,900・上限¥32,000。¥37,000で落とすと赤字",
    "unsold_note": "状態3・203日",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -917,7 +788,7 @@
    "verdict_text": "今の価格¥15,000が上限を超えた",
    "unsold_note": "区分5・30日",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "starbuyers",
@@ -953,7 +824,7 @@
    "verdict_text": "今の価格¥17,000が上限¥16,000を超えた（シンバさん¥16,000は負け）",
    "unsold_note": "状態4・61日・インボイス付",
    "private": true,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -979,7 +850,7 @@
    "verdict": "maybe",
    "total_cost": 22600,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1245757613",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1005,7 +876,7 @@
    "verdict": "maybe",
    "total_cost": 26100,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1173652182",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1216,6 +1087,259 @@
    "ended": false
   },
   {
+   "platform": "ecoauc",
+   "lot": "14390_1474",
+   "item_id": "11146384",
+   "name": "ロンワンズ ティアベル ペンダントトップ（M とみた・縦約5.0cm）",
+   "brand": "ロンワンズ",
+   "rank": "B",
+   "end_time": "2026-12-11T10:00:00+09:00",
+   "start_price": 22000,
+   "cap": 21200,
+   "bid_plan": null,
+   "sale_price": 33500,
+   "sale_basis": "M の売切 約¥41,000×0.9＝¥36,900 と、売れ残り最安¥34,500−¥1,000 の低い方。売れ残りが S なら売値¥36,900・上限¥23,900",
+   "pred_hammer": "流札か開始¥22,000",
+   "tier": "S/主軸",
+   "note": "",
+   "researched_at": "2026-12-10",
+   "favorite": null,
+   "my_bid": null,
+   "source": "outputs/bid_list_ecoauc_2026-12-11.md",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11146384",
+   "event": "エコオク 2026-12-11 ブランド市",
+   "genre": "silver",
+   "sold_median": 32000,
+   "sold_count": 5,
+   "sold_window": "40日（大半がS）",
+   "days_to_sell": 8,
+   "onsale_count": 31,
+   "unsold_min": 34500,
+   "unsold_note": "状態4・47日・サイズ不明",
+   "cond": 4,
+   "cond_note": "全体にくすみ・変色（写真1〜5）。欠け・ゆがみなし。付属品なし",
+   "past_hammer": "同じ品が4回出直し、12/7 14320_0542 は入札0で流札。ディアベルS ¥18,000（11/25）",
+   "verdict": "maybe",
+   "verdict_text": "開始¥22,000で入れれば一人なら取れる見込み。利益 約¥3,100〜4,800",
+   "task": "ecoauc-bid-eve",
+   "key": "ecoauc:14390_1474:2026-12-11",
+   "added_at": "2026-12-10 20:49",
+   "updated_at": "2026-12-10 20:49",
+   "total_cost": 25920,
+   "profit": 3530,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14390_0357",
+   "item_id": "11140502",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11140502",
+   "name": "ティファニー 細いカーブチェーン ブレス 12.3g（題名フォージリンク）・箱・袋",
+   "brand": "ティファニー",
+   "rank": "B",
+   "event": "エコオク 2026-12-11 ブランド市",
+   "end_time": "2026-12-11T10:00:00+09:00",
+   "genre": "silver",
+   "start_price": 22000,
+   "cap": 39100,
+   "sale_price": 56000,
+   "sale_basis": "型が特定できず、フォージ全体の売れ残り最安¥57,000−¥1,000 を参考にした",
+   "cond": 5,
+   "cond_note": "チェーン全体が黄色く変色（写真1・2・5）",
+   "past_hammer": "A フォージリンク ¥43,000（11/16）",
+   "verdict": "low",
+   "verdict_text": "型が分からない。⚠️変色",
+   "researched_at": "2026-12-10",
+   "task": "ecoauc-bid-eve",
+   "source": "outputs/bid_list_ecoauc_2026-12-11.md",
+   "key": "ecoauc:14390_0357:2026-12-11",
+   "added_at": "2026-12-10 20:49",
+   "updated_at": "2026-12-10 20:49",
+   "total_cost": 45610,
+   "profit": 4090,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14390_1084",
+   "item_id": "11145994",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11145994",
+   "name": "ティファニー 1837 ナローバングル 32.8g・箱・袋",
+   "brand": "ティファニー",
+   "rank": "B",
+   "event": "エコオク 2026-12-11 ブランド市",
+   "end_time": "2026-12-11T10:00:00+09:00",
+   "genre": "silver",
+   "start_price": 5000,
+   "cap": 5900,
+   "sale_price": 14800,
+   "sale_basis": "売れ残り最安¥15,800−¥1,000（売切中央¥29,350）",
+   "sold_median": 29350,
+   "sold_count": 4,
+   "sold_window": "40日",
+   "days_to_sell": 14,
+   "onsale_count": 59,
+   "unsold_min": 15800,
+   "unsold_note": "状態3・24日",
+   "cond": 4,
+   "cond_note": "内側に小傷とくすみ（写真5・7）。直径約6.4cm",
+   "past_hammer": "¥12,000〜25,000（10件）",
+   "verdict": "low",
+   "verdict_text": "販売中が売切の14.8倍。上限が落札より下",
+   "researched_at": "2026-12-10",
+   "task": "ecoauc-bid-eve",
+   "source": "outputs/bid_list_ecoauc_2026-12-11.md",
+   "key": "ecoauc:14390_1084:2026-12-11",
+   "added_at": "2026-12-10 20:49",
+   "updated_at": "2026-12-10 20:49",
+   "total_cost": 8540,
+   "profit": 4080,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14390_0094",
+   "item_id": "11133358",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11133358",
+   "name": "ティファニー フォージ ラージリンク 18cm 13コマ",
+   "brand": "ティファニー",
+   "rank": "AB",
+   "event": "エコオク 2026-12-11 ブランド市",
+   "end_time": "2026-12-11T10:00:00+09:00",
+   "genre": "silver",
+   "start_price": 50000,
+   "cap": 73300,
+   "sale_price": 99000,
+   "sale_basis": "売れ残り最安¥100,000−¥1,000（売切中央¥180,000・90日3件）",
+   "sold_median": 180000,
+   "sold_count": 3,
+   "sold_window": "90日",
+   "days_to_sell": 36,
+   "onsale_count": 13,
+   "unsold_min": 100000,
+   "unsold_note": "個人・61日",
+   "cond": 3,
+   "cond_note": "写真はきれい。付属品なし",
+   "past_hammer": "ラージ ¥88,000・¥150,000",
+   "verdict": "low",
+   "verdict_text": "上限が過去の落札より下",
+   "researched_at": "2026-12-10",
+   "task": "ecoauc-bid-eve",
+   "source": "outputs/bid_list_ecoauc_2026-12-11.md",
+   "key": "ecoauc:14390_0094:2026-12-11",
+   "added_at": "2026-12-10 20:49",
+   "updated_at": "2026-12-10 20:49",
+   "total_cost": 84330,
+   "profit": 4070,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14390_0122",
+   "item_id": "11133386",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11133386",
+   "name": "ティファニー フォージ ミディアムリンク ブレス・保存袋",
+   "brand": "ティファニー",
+   "rank": "B",
+   "event": "エコオク 2026-12-11 ブランド市",
+   "end_time": "2026-12-11T10:00:00+09:00",
+   "genre": "silver",
+   "start_price": 42000,
+   "cap": 55500,
+   "sale_price": 77200,
+   "sale_basis": "売れ残り最安¥78,245−¥1,000（売切中央¥112,000）",
+   "sold_median": 112000,
+   "sold_count": 7,
+   "sold_window": "40日",
+   "days_to_sell": 14,
+   "onsale_count": 44,
+   "unsold_min": 78245,
+   "unsold_note": "店・226日",
+   "cond": 4,
+   "cond_note": "写真ではきれい。注意事項は薄くすみ小傷。長さ約17cm",
+   "past_hammer": "¥63,000〜80,000（5件）",
+   "verdict": "low",
+   "verdict_text": "上限が過去の落札より下",
+   "researched_at": "2026-12-10",
+   "task": "ecoauc-bid-eve",
+   "source": "outputs/bid_list_ecoauc_2026-12-11.md",
+   "key": "ecoauc:14390_0122:2026-12-11",
+   "added_at": "2026-12-10 20:49",
+   "updated_at": "2026-12-10 20:49",
+   "total_cost": 64750,
+   "profit": 4030,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14390_0349",
+   "item_id": "11140494",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11140494",
+   "name": "ティファニー ハードウェア マイクロリンク ブレス 6.9g・箱",
+   "brand": "ティファニー",
+   "rank": "AB",
+   "event": "エコオク 2026-12-11 ブランド市",
+   "end_time": "2026-12-11T10:00:00+09:00",
+   "genre": "silver",
+   "start_price": 49000,
+   "cap": 61000,
+   "sale_price": 83900,
+   "sale_basis": "売れ残り最安¥84,900−¥1,000（売切中央¥100,900）",
+   "sold_median": 100900,
+   "sold_count": 14,
+   "sold_window": "40日",
+   "days_to_sell": 10,
+   "onsale_count": 54,
+   "unsold_min": 84900,
+   "unsold_note": "店・状態3・96日",
+   "cond": 4,
+   "cond_note": "全体に小傷（写真2・6）。刻印読める。全長約18cm",
+   "past_hammer": "B ¥65,000〜79,000（4件）",
+   "verdict": "low",
+   "verdict_text": "上限が過去の落札より下",
+   "researched_at": "2026-12-10",
+   "task": "ecoauc-bid-eve",
+   "source": "outputs/bid_list_ecoauc_2026-12-11.md",
+   "key": "ecoauc:14390_0349:2026-12-11",
+   "added_at": "2026-12-10 20:49",
+   "updated_at": "2026-12-10 20:49",
+   "total_cost": 70800,
+   "profit": 4010,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14390_1460",
+   "item_id": "",
+   "name": "ホーセンブース リング 12.2g",
+   "brand": "ホーセンブース",
+   "rank": "B",
+   "event": "エコオク 2026-12-11 ブランド市",
+   "end_time": "2026-12-11T10:00:00+09:00",
+   "genre": "silver",
+   "start_price": 35000,
+   "cap": 17000,
+   "sale_price": 29000,
+   "sale_basis": "売れ残り最安¥30,000−¥1,000（売切中央¥48,000）",
+   "sold_median": 48000,
+   "sold_count": 11,
+   "sold_window": "40日",
+   "onsale_count": 93,
+   "unsold_min": 30000,
+   "verdict": "skip",
+   "verdict_text": "上限が開始より下",
+   "researched_at": "2026-12-10",
+   "task": "ecoauc-bid-eve",
+   "source": "outputs/bid_list_ecoauc_2026-12-11.md",
+   "key": "ecoauc:14390_1460:2026-12-11",
+   "added_at": "2026-12-10 20:49",
+   "updated_at": "2026-12-10 20:49",
+   "total_cost": 21300,
+   "profit": 4100,
+   "url": "https://www.ecoauc.com/client/auction-items/view/11146370",
+   "ended": false
+  },
+  {
    "platform": "daikichi",
    "lot": "2026112500151",
    "url": "https://daikichi-auction.com/auction/detail/2026112500151.html",
@@ -1224,7 +1348,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T11:24:00+09:00",
    "current_price": 500,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 1,
    "top": false,
    "watch_only": true,
@@ -1240,9 +1364,9 @@
    "rank": "B",
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T11:32:00+09:00",
-   "current_price": 500,
-   "current_at": "2026-12-09 22:38",
-   "bids": 1,
+   "current_price": 12000,
+   "current_at": "2026-12-10 16:38",
+   "bids": 3,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -1258,7 +1382,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T11:35:00+09:00",
    "current_price": 500,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 1,
    "top": false,
    "watch_only": true,
@@ -1275,7 +1399,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T13:15:00+09:00",
    "current_price": 0,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 0,
    "top": false,
    "watch_only": true,
@@ -1292,7 +1416,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T13:18:00+09:00",
    "current_price": 51500,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 2,
    "top": false,
    "watch_only": true,
@@ -1309,7 +1433,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T13:19:00+09:00",
    "current_price": 23500,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 3,
    "top": false,
    "watch_only": true,
@@ -1326,7 +1450,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T13:26:00+09:00",
    "current_price": 40000,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 3,
    "top": false,
    "watch_only": true,
@@ -1343,7 +1467,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T13:26:00+09:00",
    "current_price": 16500,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 3,
    "top": false,
    "watch_only": true,
@@ -1360,7 +1484,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T13:26:00+09:00",
    "current_price": 24500,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 2,
    "top": false,
    "watch_only": true,
@@ -1388,7 +1512,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T13:27:00+09:00",
    "current_price": 46500,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 2,
    "top": false,
    "watch_only": true,
@@ -1405,7 +1529,7 @@
    "event": "12月11日 新宿 ジュエリー,ブランド大会【 第205回 】",
    "end_time": "2026-12-11T13:29:00+09:00",
    "current_price": 191000,
-   "current_at": "2026-12-09 22:38",
+   "current_at": "2026-12-10 16:38",
    "bids": 1,
    "top": false,
    "watch_only": true,
