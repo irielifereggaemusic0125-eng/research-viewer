@@ -722,6 +722,59 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .bd-more .r{margin-bottom:4px}
 .bd-more .r .k{color:var(--muted);font-weight:700;margin-right:4px}
 .bd-exp{font-size:11px;color:var(--t2);margin-top:6px;cursor:pointer;font-weight:700}
+/* ===== 入札予約（2026-12-12） ===== */
+.rsv-line{margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rsv-btn{border:1px solid var(--line);background:var(--surface2);color:var(--text);font-size:12.5px;font-weight:700;padding:9px 12px;border-radius:10px;cursor:pointer;min-height:38px}
+.rsv-btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+.rsv-btn.go{background:rgba(46,212,122,.18);border-color:var(--t1);color:var(--t1)}
+.rsv-btn.ng{color:var(--alert);border-color:rgba(255,92,92,.5)}
+.rsv-btn:disabled{opacity:.4;cursor:not-allowed}
+.rsv-mini{margin-top:6px;border:1px dashed var(--line);background:none;color:var(--t2);font-size:11.5px;font-weight:700;padding:6px 10px;border-radius:9px;cursor:pointer}
+.rsv-band{margin-top:8px;padding:8px 10px;border-radius:10px;background:rgba(77,159,255,.10);border:1px solid rgba(77,159,255,.35);font-size:12px;line-height:1.7;cursor:pointer}
+.rsv-band.bad{background:var(--alert-bg);border-color:rgba(255,92,92,.55)}
+.rsv-go{display:inline-flex;margin-top:6px}
+.rsv-st{font-weight:800;font-size:11.5px;padding:2px 8px;border-radius:8px;background:var(--surface2)}
+.rsv-st.enabled{background:rgba(46,212,122,.18);color:var(--t1)}
+.rsv-st.dry{background:rgba(77,159,255,.2);color:var(--accent)}
+.rsv-st.bad{background:var(--alert-bg);color:var(--alert)}
+.rsv-st.done{background:rgba(46,212,122,.28);color:var(--t1)}
+.rsv-st.off{opacity:.6}
+.rsv-pend{font-size:10.5px;font-weight:700;color:var(--t3)}
+.rsv-pend.lost{color:var(--alert)}
+.rsv-sum{display:flex;gap:8px;margin-bottom:8px}
+.rsv-stopbar{background:var(--alert-bg);border:1px solid var(--alert);color:var(--alert);font-weight:800;font-size:12.5px;padding:10px;border-radius:10px;margin-bottom:8px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.rsv-filters{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.rsv-filters select,.rsv-dlg input[type=text],.rsv-dlg input[type=password],.rsv-dlg input[type=datetime-local],.rsv-dlg select,.rsv-row input[type=text]{background:var(--surface2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px 8px;font-size:14px;min-height:38px;max-width:100%}
+.rsv-row{margin:10px 0;font-size:12px}
+.rsv-row label{display:block;font-weight:700;color:var(--muted)}
+.rsv-row input[type=text]{width:100%;box-sizing:border-box;margin-top:4px}
+.rsv-grid{display:grid;grid-template-columns:1fr;gap:3px;margin-top:8px;font-size:12px}
+.rsv-grid .k{color:var(--muted);font-weight:700;margin-right:4px}
+.rsv-card.bad{border-left:4px solid var(--alert)}
+.rsv-btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.rsv-ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9998;align-items:flex-start;justify-content:center;padding:12px;overflow:auto}
+.rsv-ov.on{display:flex}
+.rsv-dlg{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;width:100%;max-width:480px;box-sizing:border-box;margin:auto}
+.rsv-dlg input[type=text]{width:100%;box-sizing:border-box}
+.rsv-dlg input[type=password]{width:100%;box-sizing:border-box;margin:6px 0}
+.rsv-h{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.rsv-t{font-size:15px;font-weight:800;line-height:1.4}
+.rsv-s{font-size:11px;color:var(--muted)}
+.rsv-x{border:none;background:none;color:var(--muted);font-size:24px;line-height:1;cursor:pointer;padding:0 6px}
+.rsv-info{background:var(--surface2);border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.8;margin:8px 0}
+.rsv-k{font-size:11px;color:var(--muted);font-weight:700;margin-bottom:3px}
+.rsv-rad{display:inline-block;margin:3px 12px 3px 0;font-size:13px;color:var(--text)!important;font-weight:600!important}
+.rsv-rad input{width:18px;height:18px;vertical-align:-3px}
+.rsv-read{font-size:12px;color:var(--t2);font-weight:700;margin-top:3px;min-height:16px}
+.rsv-calc{font-size:11.5px;line-height:1.7;margin-top:5px}
+.rsv-fix{font-size:10.5px;color:var(--muted);line-height:1.6;margin-top:4px}
+.rsv-warn{display:block;background:var(--alert-bg);border:1px solid rgba(255,92,92,.6);color:var(--alert);font-size:12.5px;font-weight:700;padding:9px 10px;border-radius:10px;margin:8px 0;line-height:1.6}
+.rsv-warn.live{font-size:14px;font-weight:800}
+.rsv-warn input{width:20px;height:20px;vertical-align:-4px;margin-right:4px}
+.rsv-mode{background:rgba(77,159,255,.12);border:1px solid rgba(77,159,255,.4);color:var(--accent);font-size:13.5px;font-weight:800;padding:9px 10px;border-radius:10px;margin:8px 0}
+.rsv-big{text-align:center;padding:10px 0}
+.rsv-big .amt{font-size:34px;font-weight:900;letter-spacing:-.02em}
+.rsv-big .rd{font-size:15px;color:var(--t2);font-weight:800}
 .bd-calc{display:flex;align-items:center;gap:7px;margin-top:8px;background:var(--surface2);border-radius:10px;padding:7px 9px;flex-wrap:wrap}
 .bd-calc input{width:96px;font-size:15px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
 .bd-calc .o{font-size:11.5px;line-height:1.5}
@@ -929,8 +982,8 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 28;
-const APP_VER_DATE = '2026-12-10';
+const APP_VER = 30;
+const APP_VER_DATE = '2026-12-12';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
 function toHalfWidthNum(s){ return (s||'').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，､、]/g,','); }
@@ -3206,17 +3259,17 @@ const bdEsc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt
 const bdYen=n=>(n==null||n===''||isNaN(+n))?'—':'¥'+Math.round(+n).toLocaleString('ja-JP');
 // 仕入総額（bid_board.py の total_cost と同じ式）
 function bdEcoFee(p){return p<=10000?500:p<=49999?1000:p<=99999?2000:p<=499999?4000:p<=999999?8000:10000;}
-function bdTotal(plat,h,genre){
+function bdTotal(plat,h,genre,tax){
   h=+h; if(!(h>=0)) return null;
   if(plat==='ecoauc') return Math.round(h*1.1)+Math.round(bdEcoFee(h)*1.1)+1500;
   if(plat==='starbuyers'){const r=genre==='acc'?0.05:0.10; return Math.floor((h*(1+r)*1.1+1100)*1.028+1000);}
   if(plat==='daikichi'){const r={jewelry:0.03,apparel:0.10}[genre]||0.05; return Math.floor(h*1.1+h*r*1.1+1500+1000);}
   if(plat==='timeless'||plat==='otakaraya') return Math.floor(h*1.1+h*0.03*1.1+1000);
   if(plat==='hamaya') return Math.floor(h*1.1+h*0.033*1.1+242+2000);
-  if(plat==='yahoo') return Math.floor(h+1200);
+  if(plat==='yahoo') return Math.floor(h*(1+(+tax||0)/100)+1200);   // 税率はページの taxRate（個人出品は 0）
   return Math.floor(h*1.1+1000);
 }
-function bdProfit(x,h){const t=bdTotal(x.platform,h,x.genre); if(t==null||!x.sale_price) return null; return Math.floor(x.sale_price*0.9-700-t-(x.repair||0));}
+function bdProfit(x,h){const t=bdTotal(x.platform,h,x.genre,(x.reserve&&x.reserve.tax_rate)||0); if(t==null||!x.sale_price) return null; return Math.floor(x.sale_price*0.9-700-t-(x.repair||0));}
 function bdLeft(iso){
   if(!iso) return ['',''];
   const d=new Date(iso); if(isNaN(d)) return ['',''];
@@ -3237,22 +3290,23 @@ async function showBid(force){
   if(!bidBoard||force) main.innerHTML='<div class="empty">読み込み中…</div>';
   const d=await loadBidBoard(force);
   const P=d.platforms||{};
-  const seg=`<div class="bd-seg"><button class="${bdView==='targets'?'on':''}" onclick="bdView='targets';showBid()">入札対象</button><button class="${bdView==='results'?'on':''}" onclick="bdView='results';showBid()">入札の結果</button></div>`;
-  const hd=`<div class="bd-hd"><span class="bd-title">🔨 入札（業者オークション）</span><span class="bd-meta">${fresh(d.updated_at)}更新 ${bdEsc(d.updated_at||'')} <span style="color:var(--t2);cursor:pointer;font-weight:700" onclick="showBid(true)">↻</span></span></div>`;
-  const list=bdView==='targets'?(d.upcoming||[]):(d.results||[]);
-  const cnt=p=>list.filter(x=>x.platform===p&&(bdView!=='targets'||bdShowAll||['go','maybe','low'].includes(x.verdict))).length;
+  bdRsvPendClean(d); bdRsvPollStart();
+  const seg=`<div class="bd-seg"><button class="${bdView==='targets'?'on':''}" onclick="bdView='targets';showBid()">入札対象</button><button class="${bdView==='reserve'?'on':''}" onclick="bdView='reserve';showBid()">予約</button><button class="${bdView==='results'?'on':''}" onclick="bdView='results';showBid()">入札の結果</button></div>`;
+  const hd=`<div class="bd-hd"><span class="bd-title">🔨 入札（業者オークション）</span><span class="bd-meta">${fresh(d.updated_at)}更新 ${bdEsc(d.updated_at||'')} <span style="color:var(--t2);cursor:pointer;font-weight:700" onclick="showBid(true)">↻</span> <span style="color:var(--t2);cursor:pointer;font-weight:700;font-size:15px" onclick="bdRsvSettings()" title="予約の設定">⚙</span></span></div>`;
+  const list=bdView==='targets'?(d.upcoming||[]):bdView==='reserve'?bdRsvItems(d).map(o=>o.x):(d.results||[]);
+  const cnt=p=>list.filter(x=>x.platform===p&&(bdView==='results'||bdView==='reserve'||bdShowAll||['go','maybe','low'].includes(x.verdict)||x.reserve)).length;
   const chips=[`<div class="bd-plat ${bdPlat==='all'?'on':''}" onclick="bdPlat='all';showBid()"><div class="n">すべて</div><div class="s">${list.length}件</div></div>`]
     .concat(Object.keys(BD_PLAT_SHORT).map(p=>{
       const s=P[p]||{}; const n=cnt(p);
-      const sub=bdView==='targets'?(s.next_end?bdLeft(s.next_end)[0].replace(' 締切','').replace(/（.）/,' '):'予定なし'):(`${s.won||0}勝${s.lost||0}負`);
+      const sub=bdView==='targets'?(s.next_end?bdLeft(s.next_end)[0].replace(' 締切','').replace(/（.）/,' '):'予定なし'):bdView==='reserve'?(list.filter(x=>x.platform===p&&['enabled','notified'].includes((bdRsvOf(x)||{}).status)).length+'件有効'):(`${s.won||0}勝${s.lost||0}負`);
       return `<div class="bd-plat ${bdPlat===p?'on':''} ${n?'':'zero'}" onclick="bdPlat='${p}';showBid()"><div class="n">${BD_PLAT_SHORT[p]} ${n||''}</div><div class="s">${bdEsc(sub)}</div></div>`;
     })).join('');
-  main.innerHTML=hd+seg+`<div class="bd-plats">${chips}</div>`+(bdView==='targets'?bdTargetsHtml(d):bdResultsHtml(d));
+  main.innerHTML=hd+seg+`<div class="bd-plats">${chips}</div>`+(bdView==='targets'?bdTargetsHtml(d):bdView==='reserve'?bdReserveHtml(d):bdResultsHtml(d));
 }
 function bdTargetsHtml(d){
   let xs=(d.upcoming||[]).filter(x=>bdPlat==='all'||x.platform===bdPlat);
-  const hidden=xs.filter(x=>!['go','maybe','low'].includes(x.verdict)).length;
-  if(!bdShowAll) xs=xs.filter(x=>['go','maybe','low'].includes(x.verdict));
+  const hidden=xs.filter(x=>!['go','maybe','low'].includes(x.verdict)&&!bdRsvOf(x)).length;
+  if(!bdShowAll) xs=xs.filter(x=>['go','maybe','low'].includes(x.verdict)||bdRsvOf(x));
   const tog=`<label class="bd-toggle"><input type="checkbox" ${bdShowAll?'checked':''} onchange="bdShowAll=this.checked;showBid()">見送り・見張りだけの品も出す（${hidden}件）</label>`;
   if(!xs.length) return tog+`<div class="empty">この仕入れ先の入札対象はいまありません</div>`;
   // オークションごとにまとめ、その中を締切日ごとに分ける。オークションは次の締切が近い順（終わって結果待ちだけの所は下）
@@ -3327,6 +3381,7 @@ function bdCard(x){
       <div class="bd-num pf ${pf!=null&&pf<0?'neg':''}"><div class="k">利益（指値で）</div><div class="v">${bdYen(pf)}</div></div>
     </div>
     ${now}
+    ${bdRsvBand(x)}
     ${line?`<div class="bd-line">${line}</div>`:''}
     ${sold?`<div class="bd-line">${sold}</div>`:''}
     ${uns?`<div class="bd-line">${uns}</div>`:''}
@@ -3338,7 +3393,7 @@ function bdCalc(inp,key){
   const [p,...rest]=key.split(':'); const lot=rest.join(':');
   const x=(bidBoard.upcoming||[]).find(y=>y.platform===p&&y.lot===lot); const o=document.getElementById('bdc-'+key);
   const h=+inp.value; if(!x||!o) return; if(!h){o.textContent='仕入総額と利益が出ます';return;}
-  const t=bdTotal(p,h,x.genre), pf=bdProfit(x,h);
+  const t=bdTotal(p,h,x.genre,(x.reserve&&x.reserve.tax_rate)||0), pf=bdProfit(x,h);
   o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${pf<4000?'（¥4,000未満）':''}`;
 }
 function bdResultsHtml(d){
@@ -3375,6 +3430,364 @@ function bdResultsHtml(d){
     const gp=l.filter(x=>x.result.final&&x.result.my_bid).map(x=>x.result.final-x.result.my_bid);
     const av=gp.length?Math.round(gp.reduce((a,b)=>a+b,0)/gp.length):null;
     return `<div class="bd-ph"><span class="t">${bdEsc((d.platforms[p]||{}).label||BD_PLAT_SHORT[p])} ${g.length}件</span><span class="c"><b>${w}勝${l.length}負</b>${av!=null?'<br>負けた額の平均 '+bdYen(av):''}</span></div>`+g.map(resRow).join('');
+  }).join('');
+}
+
+// ===== 🗓 入札予約（2026-12-12 シンバさん「入札予約ページ」）=====
+// 予約の操作は、署名キー（この端末の localStorage）で署名して ntfy に送る。受け取って台帳に書くのは Mac の bid_reserve.py。
+// アプリは表示と操作だけ。金額はシンバさんがここで入れる（AI は決めない）。エコオクは自動で入れない（知らせるだけ）。
+const BD_RSV_KEY='bd_rsv_key', BD_RSV_PEND='bd_rsv_pending';
+const BD_RSV_DEF={auto_platforms:['yahoo','starbuyers'],live_platforms:[],max_bid_yen:100000,warn_total_cost:50000,over_cap_reject_ratio:1.5,
+  lead_sec_default:{yahoo:360,starbuyers:600},lead_sec_choices:[120,180,360,600,1800,3600],
+  notify_before_min_default:{yahoo:[30],starbuyers:[60,15],ecoauc:[60],daikichi:[60,15],timeless:[60],hamaya:[60],otakaraya:[60]}};
+const BD_RSV_NOTIFY_CHOICES=[15,30,60,180];
+const BD_RSV_ST={draft:['下書き','draft'],enabled:['有効','enabled'],notified:['知らせ済み','enabled'],firing:['入札の操作中','enabled'],
+  bid_placed:['入札済み（自動）','done'],bid_manual:['入札済み（手で）','done'],dry_ok:['試し済み','dry'],skipped:['入れずに止めた','bad'],
+  failed:['失敗','bad'],missed:['時刻を過ぎた','bad'],cancelled:['取消','off']};
+let bdRsvSort='soon', bdRsvState='active', bdRsvWhen='all';
+function bdRsvMeta(){ return Object.assign({},BD_RSV_DEF,(bidBoard&&bidBoard.reserve_meta)||{}); }
+function bdRsvKeyHex(){ try{return localStorage.getItem(BD_RSV_KEY)||'';}catch(e){return '';} }
+function bdRsvKeyOk(){ return /^[0-9a-fA-F]{64}$/.test(bdRsvKeyHex()); }
+function bdRsvMini(x){ if(!x) return null; const o={}; ['platform','lot','item_id','name','end_time','url','cap','sale_price','genre','current_price','current_at','repair'].forEach(k=>{ if(x[k]!=null) o[k]=x[k]; }); return o; }
+function bdRsvPendLoad(){ try{return JSON.parse(localStorage.getItem(BD_RSV_PEND)||'{}');}catch(e){return {};} }
+function bdRsvPendSave(p){ try{localStorage.setItem(BD_RSV_PEND,JSON.stringify(p));}catch(e){} }
+function bdJst(iso){ const d=new Date(iso); if(isNaN(d)) return ''; const j=new Date(d.getTime()+9*36e5);
+  return (j.getUTCMonth()+1)+'/'+j.getUTCDate()+' '+String(j.getUTCHours()).padStart(2,'0')+':'+String(j.getUTCMinutes()).padStart(2,'0'); }
+function bdJstIso(d){ const j=new Date((d||new Date()).getTime()+9*36e5); return j.toISOString().slice(0,19)+'+09:00'; }
+function bdYenRead(n){ n=Math.floor(+n); if(!(n>0)) return ''; const man=Math.floor(n/10000), rest=n%10000;
+  return (man?man+'万':'')+(rest?rest.toLocaleString('ja-JP'):'')+'円'; }
+function bdLeadLabel(s){ return s>=3600?(s/3600)+'時間前':(s/60)+'分前'; }
+function bdNbLabel(m){ return m>=60&&m%60===0?(m/60)+'時間前':m+'分前'; }
+
+// 署名する文字列（bid_reserve.py の canon と同じ並び。指示書 4-3）
+function bdRsvCanon(v,op){
+  const a=op.ack||{}, nb=Array.isArray(op.notify_before_min)?op.notify_before_min.join(','):'';
+  const s=x=>x==null?'':String(x), b=x=>x===true?'1':'0';
+  return [s(v),s(op.id),s(op.ts),s(op.action),s(op.platform),s(op.lot),s(op.end_time),s(op.amount),s(op.mode),s(op.lead_sec),nb,
+    b(a.over_cap),b(a.over_50k),b(a.no_cap),s(op.item_id)].join('\n');
+}
+async function bdRsvSign(v,op){
+  const kb=new Uint8Array(bdRsvKeyHex().match(/../g).map(h=>parseInt(h,16)));
+  const k=await crypto.subtle.importKey('raw',kb,{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  const sig=await crypto.subtle.sign('HMAC',k,new TextEncoder().encode(bdRsvCanon(v,op)));
+  return [...new Uint8Array(sig)].map(x=>x.toString(16).padStart(2,'0')).join('');
+}
+// 1つの操作を署名して送る。送れたら pending に控え、すぐ画面に反映する（Mac に届くまで「待っています」）
+async function bdRsvSend(action,f,optimistic){
+  if(!bdRsvKeyOk()){ showToast('この端末は署名キーが未登録です'); return false; }
+  const op={id:'r_'+Date.now()+'_'+Math.random().toString(36).slice(2,6),ts:bdJstIso(),action,platform:f.platform||'',lot:f.lot||'',
+    end_time:f.end_time||'',amount:f.amount==null?null:f.amount,mode:f.mode||'',lead_sec:f.lead_sec==null?null:f.lead_sec,
+    notify_before_min:f.notify_before_min||[],ack:f.ack||{over_cap:false,over_50k:false,no_cap:false},name:f.name||''};
+  // 商品ID（item_id）はスターバイヤーズだけ。署名の最後に入る（指示書 4-3）
+  const iid=f.item_id!=null?f.item_id:(f.item&&f.item.item_id);
+  op.item_id=(f.platform==='starbuyers'&&iid&&/^\d{1,10}$/.test(String(iid)))?String(iid):null;
+  try{
+    const sig=await bdRsvSign(1,op);
+    const r=await fetch(NTFY_BASE,{method:'POST',body:JSON.stringify({type:'reserve',v:1,dev:_ntfyDev,op,sig})});
+    if(!r.ok) throw new Error('http '+r.status);
+  }catch(e){ showToast('送信に失敗しました。電波を確かめてください'); return false; }
+  const p=bdRsvPendLoad();
+  p[op.id]={key:(f.platform&&f.lot)?f.platform+':'+f.lot:'__all__',action,sent:Date.now(),res:optimistic||{},item:bdRsvMini(f.item)};
+  bdRsvPendSave(p);
+  showToast('送りました（Mac に届くのを待っています）');
+  return true;
+}
+// 画面に出す予約。Mac に届く前の操作があれば、それを上に重ねる
+function bdRsvOf(x){
+  const key=x.platform+':'+x.lot, p=bdRsvPendLoad(); let mine=null;
+  for(const [id,v] of Object.entries(p)){ if(v.key===key&&(!mine||v.sent>mine.sent)) mine=Object.assign({id},v); }
+  const r=x.reserve||null;
+  if(mine&&!(r&&r.last_op===mine.id)){
+    return Object.assign({},r||{},mine.res||{},{pending:true,lost:Date.now()-mine.sent>180000,last_op:mine.id});
+  }
+  return r;
+}
+function bdRsvPendClean(d){
+  const p=bdRsvPendLoad(); let ch=false; const meta=d.reserve_meta||{};
+  const ops={}; (d.upcoming||[]).concat(d.results||[]).forEach(x=>{ if(x.reserve&&x.reserve.last_op) ops[x.reserve.last_op]=1; });
+  for(const [id,v] of Object.entries(p)){
+    const old=Date.now()-v.sent>6*36e5;
+    const ackAll=v.key==='__all__'&&d.reserve_meta&&(!!meta.stop_all===(v.action==='stop_all'))&&Date.now()-v.sent>20000;
+    if(ops[id]||old||ackAll){ delete p[id]; ch=true; }
+  }
+  if(ch) bdRsvPendSave(p);
+}
+// 予約のある品（対象の一覧にある品＋送ったばかりでまだ一覧に無い品）
+function bdRsvItems(d){
+  const out=[], seen={};
+  (d.upcoming||[]).forEach(x=>{ const r=bdRsvOf(x); if(r){ out.push({x,r}); seen[x.platform+':'+x.lot]=1; } });
+  const p=bdRsvPendLoad();
+  Object.values(p).forEach(v=>{ if(v.key!=='__all__'&&!seen[v.key]&&v.item&&v.action!=='cancel'){ seen[v.key]=1;
+    const x=Object.assign({verdict:'watch'},v.item); out.push({x,r:bdRsvOf(x)}); } });
+  return out;
+}
+function bdRsvFindItem(key){
+  const [p,...rest]=key.split(':'), lot=rest.join(':');
+  let x=((bidBoard&&bidBoard.upcoming)||[]).find(y=>y.platform===p&&y.lot===lot);
+  if(x) return x;
+  const pv=Object.values(bdRsvPendLoad()).find(v=>v.key===key&&v.item);
+  if(pv) return pv.item;
+  return null;
+}
+function bdRsvStatusHtml(r){
+  const st=BD_RSV_ST[r.status]||[r.status,'draft'];
+  const t=r.status_text||st[0];
+  let h=`<span class="rsv-st ${st[1]}">${bdEsc(t)}</span>`;
+  if(r.pending) h+=r.lost?` <span class="rsv-pend lost">Mac に届いていません。Discord の知らせを確かめてください</span>`:` <span class="rsv-pend">Mac に届くのを待っています</span>`;
+  return h;
+}
+// ---- 入札対象のカードの予約の帯
+function bdRsvBand(x){
+  const r=bdRsvOf(x), key=bdEsc(x.platform+':'+x.lot);
+  if(!r){ return `<div class="rsv-line"><button class="rsv-btn" onclick="bdRsvOpen('${key}')">予約する</button></div>`; }
+  const bad=['skipped','failed','missed'].includes(r.status);
+  return `<div class="rsv-band ${bad?'bad':''}" onclick="bdRsvOpen('${key}')">
+    <div><b>予約 ${bdYen(r.amount)}</b>・${bdRsvStatusHtml(r)}</div>
+    ${bad&&x.url?`<a class="bd-go rsv-go" href="${bdEsc(x.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><span class="i">↗</span>商品ページで確かめる</a>`:''}</div>`;
+}
+// ---- 入力の小窓
+function bdRsvOv(){ let o=document.getElementById('rsv-ov'); if(!o){ o=document.createElement('div'); o.id='rsv-ov'; o.className='rsv-ov';
+  o.onclick=e=>{ if(e.target===o) bdRsvClose(); }; document.body.appendChild(o); } return o; }
+function bdRsvClose(){ const o=document.getElementById('rsv-ov'); if(o){ o.classList.remove('on'); o.innerHTML=''; } }
+function bdRsvOpen(key,stub){
+  let x=bdRsvFindItem(key);
+  if(!x){ if(!stub) return; x=stub; }
+  const r=bdRsvOf(x)||null, m=bdRsvMeta(), noId=(x.platform==='starbuyers'&&!x.item_id), auto=m.auto_platforms.includes(x.platform)&&!noId;
+  const mode=r?r.mode:(auto?'auto':'notify');
+  const lead=(r&&r.lead_sec)||(m.lead_sec_default[x.platform]||360);
+  const nb=(r&&r.notify_before_min)||(m.notify_before_min_default[x.platform]||[60]);
+  const [when,left]=x.end_time?bdLeft(x.end_time):['締切が分かりません',''];
+  const needEnd=!x.end_time;
+  const live=m.live_platforms.includes(x.platform);
+  const locked=r&&['firing','bid_placed','bid_manual'].includes(r.status);
+  const keyOk=bdRsvKeyOk();
+  const o=bdRsvOv();
+  o.innerHTML=`<div class="rsv-dlg">
+    <div class="rsv-h"><div style="min-width:0"><div class="rsv-t">${bdEsc(x.name||x.lot)}</div><div class="rsv-s">${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)} ${bdEsc(x.lot)}</div></div><button class="rsv-x" onclick="bdRsvClose()">×</button></div>
+    ${!keyOk?'<div class="rsv-warn">この端末は署名キーが未登録です。入札タブの ⚙ から登録してください。</div>':''}
+    ${r?`<div class="rsv-row">今の状態: ${bdRsvStatusHtml(r)}</div>`:''}
+    <div class="rsv-info">
+      <div>締切 <b>${bdEsc(when.replace(' 締切',''))}</b> ${bdEsc(left)}</div>
+      <div>今の価格 <b>${bdYen(x.current_price)}</b>${x.current_at?`（${bdEsc(x.current_at)} 時点）`:''}</div>
+      <div>指値 <b>${bdYen(x.cap)}</b>・想定売値 <b>${bdYen(x.sale_price)}</b></div></div>
+    ${needEnd?`<div class="rsv-row"><label>締切（Mac が商品ページで確かめて直します）<input type="datetime-local" id="rsv-end"></label></div>
+      <div class="rsv-row"><label>品名（メモ）<input type="text" id="rsv-name" maxlength="60"></label></div>`:''}
+    <div class="rsv-row"><label>予約額（円）
+      <input type="text" inputmode="numeric" id="rsv-amt" value="${r&&r.amount!=null?r.amount:''}" placeholder="数字を入れてください" oninput="bdRsvCalc('${bdEsc(key)}')" ${locked?'disabled':''}></label>
+      <div class="rsv-read" id="rsv-read"></div>
+      ${x.cap!=null?`<button class="rsv-mini" onclick="document.getElementById('rsv-amt').value=${x.cap};bdRsvCalc('${bdEsc(key)}')" ${locked?'disabled':''}>指値 ${bdYen(x.cap)} を入れる</button>`:''}
+      <div class="rsv-calc" id="rsv-calc"></div></div>
+    <div class="rsv-row"><div class="rsv-k">モード</div>
+      ${auto?`<label class="rsv-rad"><input type="radio" name="rsv-mode" value="auto" ${mode==='auto'?'checked':''} onchange="bdRsvModeUi()"> 自動で入れる</label>
+        <label class="rsv-rad"><input type="radio" name="rsv-mode" value="notify" ${mode==='notify'?'checked':''} onchange="bdRsvModeUi()"> 知らせるだけ</label>`
+        :`<div class="rsv-fix">知らせるだけ（${noId?'商品IDが分からないため、自動にできません。':bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)+'は自動で入れません。'}入札はシンバさんが手で入れます）</div><input type="radio" name="rsv-mode" value="notify" checked style="display:none">`}</div>
+    <div class="rsv-row" id="rsv-leadrow"><label>入れる時刻
+      <select id="rsv-lead">${m.lead_sec_choices.map(s=>`<option value="${s}" ${s===lead?'selected':''}>締切の${bdLeadLabel(s)}</option>`).join('')}</select></label>
+      <div class="rsv-fix">${x.platform==='starbuyers'?'スターバイヤーズは、入札した後に取り消せません（取消料がかかります）。締切まぎわの入札は自動延長を起こすことがあります（初期値は10分前）。':'自動延長のある出品は、入れた時刻から終了が延びることがあります（初期値は6分前）。'}</div></div>
+    <div class="rsv-row"><div class="rsv-k">知らせる時刻（Discord）</div>
+      ${BD_RSV_NOTIFY_CHOICES.map(v=>`<label class="rsv-rad"><input type="checkbox" name="rsv-nb" value="${v}" ${nb.includes(v)?'checked':''}> ${bdNbLabel(v)}</label>`).join('')}</div>
+    <div class="rsv-btns">
+      <button class="rsv-btn pri" onclick="bdRsvSave('${bdEsc(key)}')" ${(!keyOk||locked)?'disabled':''}>保存（下書き）</button>
+      ${r&&r.status==='draft'?`<button class="rsv-btn go" onclick="bdRsvConfirm('${bdEsc(key)}')" ${!keyOk?'disabled':''}>有効にする…</button>`:''}
+      ${r&&['enabled','notified','dry_ok'].includes(r.status)?`<button class="rsv-btn" onclick="bdRsvDo('disable','${bdEsc(key)}')" ${!keyOk?'disabled':''}>無効にする</button>`:''}
+      ${r&&!['cancelled','firing','bid_placed'].includes(r.status)?`<button class="rsv-btn ng" onclick="bdRsvDo('cancel','${bdEsc(key)}')" ${!keyOk?'disabled':''}>取り消す</button>`:''}
+    </div>
+    <div class="rsv-fix">保存しただけでは入札しません。「有効にする」を押して初めて動きます。${live?'<b style="color:var(--alert)">いまヤフオクは本番です。</b>':'いまは試しモードです（実際には入札しません）。'}</div>
+  </div>`;
+  o.classList.add('on'); o.dataset.key=key;
+  bdRsvModeUi(); bdRsvCalc(key);
+}
+function bdRsvModeUi(){ const a=document.querySelector('input[name=rsv-mode]:checked'); const row=document.getElementById('rsv-leadrow'); if(row) row.style.display=(a&&a.value==='auto')?'':'none'; }
+function bdRsvAmount(){ const v=(document.getElementById('rsv-amt')||{}).value||''; const t=v.replace(/[,\s円¥]/g,''); return /^\d+$/.test(t)?parseInt(t,10):null; }
+function bdRsvCalc(key){
+  const x=bdRsvFindItem(key)||{platform:key.split(':')[0]}, m=bdRsvMeta(), a=bdRsvAmount();
+  const rd=document.getElementById('rsv-read'), c=document.getElementById('rsv-calc'); if(!rd||!c) return;
+  rd.textContent=a?'読み方: '+bdYenRead(a):'';
+  if(!a){ c.innerHTML=''; return; }
+  const r=bdRsvOf(x), tax=(r&&r.tax_rate)||(x.reserve&&x.reserve.tax_rate)||0, t=bdTotal(x.platform,a,x.genre,tax), pf=x.sale_price?bdProfit(x,a):null;
+  let h=`この額で落とすと 仕入総額 <b>${bdYen(t)}</b>${pf!=null?`・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>`:''}`;
+  if(x.cap!=null){ h+=a>x.cap?`<br><span class="bd-ng">指値を ${bdYen(a-x.cap)} 超えています</span>`:`<br>指値まであと ${bdYen(x.cap-a)}`; }
+  if(a>m.max_bid_yen) h+=`<br><span class="bd-ng">上限 ${bdYen(m.max_bid_yen)} を超えています（受け付けません）</span>`;
+  else if(x.cap!=null&&a>x.cap*m.over_cap_reject_ratio) h+=`<br><span class="bd-ng">指値の${m.over_cap_reject_ratio}倍を超えています。桁を確かめてください（受け付けません）</span>`;
+  if(t!=null&&t>m.warn_total_cost) h+=`<br><span class="bd-ng">仕入総額が枠の ${bdYen(m.warn_total_cost)} を超えています</span>`;
+  c.innerHTML=h;
+}
+function bdRsvForm(key){
+  const x=bdRsvFindItem(key); const m=bdRsvMeta();
+  const a=bdRsvAmount(); const mode=(document.querySelector('input[name=rsv-mode]:checked')||{}).value||'notify';
+  const lead=+((document.getElementById('rsv-lead')||{}).value||360);
+  const nb=[...document.querySelectorAll('input[name=rsv-nb]:checked')].map(e=>+e.value).sort((p,q)=>q-p);
+  let end=x&&x.end_time||'', name=x&&x.name||'';
+  const ee=document.getElementById('rsv-end'); if(ee&&ee.value) end=ee.value+':00+09:00';
+  const ne=document.getElementById('rsv-name'); if(ne&&ne.value) name=ne.value;
+  return {x,m,a,mode,lead,nb,end,name};
+}
+async function bdRsvSave(key){
+  const f=bdRsvForm(key);
+  if(!f.a||f.a<100){ showToast('予約額を数字で入れてください（¥100以上）'); return; }
+  if(f.a>f.m.max_bid_yen){ showToast('予約額が上限 '+bdYen(f.m.max_bid_yen)+' を超えています'); return; }
+  if(f.x&&f.x.cap!=null&&f.a>f.x.cap*f.m.over_cap_reject_ratio){ showToast('指値の1.5倍を超えています。桁を確かめてください'); return; }
+  if(!f.end){ showToast('締切を入れてください'); return; }
+  if(!(new Date(f.end)>new Date())){ showToast('締切が過ぎています'); return; }
+  const [p,...rest]=key.split(':'), lot=rest.join(':');
+  const item=Object.assign({platform:p,lot,url:p==='yahoo'?'https://auctions.yahoo.co.jp/jp/auction/'+lot:''},f.x||{},{end_time:f.end,name:f.name});
+  const res={amount:f.a,mode:f.mode,lead_sec:f.mode==='auto'?f.lead:null,notify_before_min:f.nb,status:'draft',code:'',status_text:'下書き（保存しました）',dry:true};
+  const ok=await bdRsvSend('set',{platform:p,lot,end_time:f.end,amount:f.a,mode:f.mode,lead_sec:f.mode==='auto'?f.lead:null,notify_before_min:f.nb,name:f.name,item},res);
+  if(ok){ bdRsvClose(); showBid(); }
+}
+async function bdRsvDo(action,key){
+  const x=bdRsvFindItem(key), r=x&&bdRsvOf(x); if(!x||!r) return;
+  if(action==='cancel'&&!confirm('この予約を取り消しますか\n\n'+(x.name||x.lot))) return;
+  const st={disable:['draft','下書きに戻しました'],cancel:['cancelled','取り消しました']}[action];
+  const ok=await bdRsvSend(action,{platform:x.platform,lot:x.lot,end_time:x.end_time,amount:r.amount,mode:r.mode,lead_sec:r.lead_sec,notify_before_min:r.notify_before_min,item:x},
+    {status:st[0],status_text:st[1]});
+  if(ok){ bdRsvClose(); showBid(); }
+}
+async function bdRsvMarkBid(key){
+  const x=bdRsvFindItem(key), r=x&&bdRsvOf(x); if(!x||!r) return;
+  const v=prompt('手で入れた額（円）を入れてください',r.amount||''); if(v==null) return;
+  const a=parseInt(String(v).replace(/[,\s円¥]/g,''),10); if(!(a>=100)){ showToast('数字で入れてください'); return; }
+  const ok=await bdRsvSend('mark_bid',{platform:x.platform,lot:x.lot,end_time:x.end_time,amount:a,mode:r.mode,lead_sec:r.lead_sec,notify_before_min:r.notify_before_min,item:x},
+    {status:'bid_manual',status_text:'入札済み（手で '+bdYen(a)+'）'});
+  if(ok) showBid();
+}
+// ---- 「有効にする」の確認（1件ごと）
+function bdRsvDay(x){ return x.end_time?bdJst(x.end_time).split(' ')[0]:'—'; }
+function bdRsvConfirm(key){
+  const x=bdRsvFindItem(key), r=x&&bdRsvOf(x); if(!x||!r) return;
+  const m=bdRsvMeta(), a=r.amount, tax=r.tax_rate||0, tc=bdTotal(x.platform,a,x.genre,tax);
+  // 同じ締切日に有効な予約がほかにあれば、その件数と、全部落ちた時の仕入総額の合計（指示書 5-4）
+  const sd=bdRsvItems(bidBoard||{}).filter(o=>(o.x.platform+':'+o.x.lot)!==key&&['enabled','notified'].includes(o.r.status)&&bdRsvDay(o.x)===bdRsvDay(x));
+  const sdSum=sd.reduce((s,o)=>s+(bdTotal(o.x.platform,o.r.amount,o.x.genre,o.r.tax_rate||0)||0),0)+(tc||0);
+  const warns=[]; let blocked='';
+  if(x.cap!=null&&a>x.cap) warns.push(['over_cap',`指値 ${bdYen(x.cap)} を ${bdYen(a-x.cap)} 超えています`]);
+  if(x.cap==null) warns.push(['no_cap','この品は指値がありません']);
+  if(tc!=null&&tc>m.warn_total_cost) warns.push(['over_50k',`仕入総額 ${bdYen(tc)} で、枠の ${bdYen(m.warn_total_cost)} を超えています`]);
+  if(a>m.max_bid_yen) blocked=`予約額が上限 ${bdYen(m.max_bid_yen)} を超えています`;
+  if(x.cap!=null&&a>x.cap*m.over_cap_reject_ratio) blocked=`予約額が指値の${m.over_cap_reject_ratio}倍を超えています。桁のまちがいではありませんか`;
+  const live=r.mode==='auto'&&m.live_platforms.includes(x.platform);
+  const fire=r.mode==='auto'&&x.end_time&&r.lead_sec?bdJst(new Date(new Date(x.end_time).getTime()-r.lead_sec*1000).toISOString()):'';
+  const o=bdRsvOv();
+  o.innerHTML=`<div class="rsv-dlg">
+    <div class="rsv-h"><div class="rsv-t">この予約を有効にしますか</div><button class="rsv-x" onclick="bdRsvClose()">×</button></div>
+    <div class="rsv-big"><div>${bdEsc(x.name||x.lot)}</div><div class="amt">${bdYen(a)}</div><div class="rd">${bdEsc(bdYenRead(a))}</div></div>
+    <div class="rsv-info"><div>締切 <b>${bdEsc(x.end_time?bdJst(x.end_time):'—')}</b></div>
+      <div>モード <b>${r.mode==='auto'?'自動で入れる':'知らせるだけ'}</b>${fire?`・入れる時刻 <b>${bdEsc(fire)}</b>（締切の${bdLeadLabel(r.lead_sec)}）`:''}</div>
+      <div>この額で落とすと 仕入総額 <b>${bdYen(tc)}</b></div></div>
+    ${sd.length?`<div class="rsv-fix">同じ締切日（${bdEsc(bdRsvDay(x))}）に有効な予約が、ほかに ${sd.length} 件あります。全部落ちると、仕入総額は合計 <b>${bdYen(sdSum)}</b> です。</div>`:''}
+    ${r.mode==='auto'&&x.platform==='starbuyers'?'<div class="rsv-warn">入札した後は取り消せません（取消料がかかります）。止める時は、入れる時刻より前に、ここから取り消してください。</div>':''}
+    ${r.mode==='auto'?(live?'<div class="rsv-warn live">いまは本番です。実際に入札します。</div>':'<div class="rsv-mode">いまは試しモードです。実際には入札しません</div>'):'<div class="rsv-mode">知らせるだけです。入札はシンバさんが手で入れます</div>'}
+    ${r.mode==='auto'&&x.platform==='yahoo'?'<div class="rsv-fix">ほかの予約ツール（オークファンなど）に同じ品を入れていませんか。両方から入札が入ります。</div>':''}
+    ${blocked?`<div class="rsv-warn">${bdEsc(blocked)}。有効にできません。</div>`:warns.map(([k,t])=>`<label class="rsv-warn"><input type="checkbox" class="rsv-ack" data-k="${k}" onchange="bdRsvAckUi()"> ${bdEsc(t)}。承知しています</label>`).join('')}
+    <div class="rsv-btns"><button class="rsv-btn go" id="rsv-go" onclick="bdRsvEnable('${bdEsc(key)}')" ${(blocked||warns.length)?'disabled':''}>有効にする</button>
+      <button class="rsv-btn" onclick="bdRsvOpen('${bdEsc(key)}')">戻る</button></div></div>`;
+  o.classList.add('on');
+}
+function bdRsvAckUi(){ const all=[...document.querySelectorAll('.rsv-ack')]; const b=document.getElementById('rsv-go'); if(b) b.disabled=!all.every(e=>e.checked); }
+async function bdRsvEnable(key){
+  const x=bdRsvFindItem(key), r=x&&bdRsvOf(x); if(!x||!r) return;
+  const ack={over_cap:false,over_50k:false,no_cap:false};
+  document.querySelectorAll('.rsv-ack').forEach(e=>{ if(e.checked) ack[e.dataset.k]=true; });
+  const ok=await bdRsvSend('enable',{platform:x.platform,lot:x.lot,end_time:x.end_time,amount:r.amount,mode:r.mode,lead_sec:r.lead_sec,
+    notify_before_min:r.notify_before_min,ack,item:x},{status:'enabled',status_text:'有効にしました（Mac の確認待ち）'});
+  if(ok){ bdRsvClose(); showBid(); }
+}
+// ---- 緊急停止・設定
+function bdRsvStopped(d){
+  const m=(d&&d.reserve_meta)||{}; const p=Object.values(bdRsvPendLoad()).filter(v=>v.key==='__all__').sort((a,b)=>b.sent-a.sent)[0];
+  return {all:p?(p.action==='stop_all'):!!m.stop_all, file:!!m.stop_file, pend:!!p};
+}
+async function bdRsvStopAll(on){
+  if(on&&!confirm('全部の自動入札を止めますか。再開するまで、入れる時刻が来た予約は止めます（知らせは続きます）')) return;
+  const ok=await bdRsvSend(on?'stop_all':'resume_all',{},{});
+  if(ok) showBid();
+}
+function bdRsvSettings(){
+  const o=bdRsvOv(), ok=bdRsvKeyOk();
+  o.innerHTML=`<div class="rsv-dlg"><div class="rsv-h"><div class="rsv-t">予約の設定</div><button class="rsv-x" onclick="bdRsvClose()">×</button></div>
+    <div class="rsv-row"><div class="rsv-k">署名キー</div>
+    ${ok?'<div class="rsv-fix"><b style="color:var(--t1)">登録済み</b>（中身は表示しません）</div><button class="rsv-btn ng" onclick="bdRsvKeyDel()">キーを消す</button>'
+      :'<div class="rsv-fix">この端末は署名キーが未登録です。Mac で <code>python3 ~/.claude/scripts/bid_reserve.py keygen</code> を打つと、キーがクリップボードに入ります。ここに貼り付けてください。</div><input type="password" id="rsv-keyin" autocomplete="off" placeholder="64文字のキー"><button class="rsv-btn pri" onclick="bdRsvKeySave()">登録</button>'}
+    </div><div class="rsv-fix">キーはこの端末の中だけに置き、送りません。予約の操作には、このキーで作った署名を付けます。</div></div>`;
+  o.classList.add('on');
+}
+function bdRsvKeySave(){ const v=(document.getElementById('rsv-keyin').value||'').trim();
+  if(!/^[0-9a-fA-F]{64}$/.test(v)){ showToast('64文字の16進のキーではありません'); return; }
+  try{ localStorage.setItem(BD_RSV_KEY,v.toLowerCase()); }catch(e){ showToast('保存できませんでした'); return; }
+  bdRsvClose(); showToast('署名キーを登録しました'); showBid(); }
+function bdRsvKeyDel(){ if(!confirm('この端末の署名キーを消しますか')) return; try{localStorage.removeItem(BD_RSV_KEY);}catch(e){} bdRsvClose(); showBid(); }
+// ---- ヤフオクの URL・出品IDを貼って予約する
+function bdRsvPaste(){
+  const v=((document.getElementById('rsv-paste')||{}).value||'').trim();
+  const m=v.match(/auction\/([a-z]?\d{9,11})/)||v.match(/^([a-z]?\d{9,11})$/);
+  if(!m){ showToast('ヤフオクの URL か出品ID（例 f1255717258）を貼ってください'); return; }
+  const lot=m[1];
+  bdRsvOpen('yahoo:'+lot,{platform:'yahoo',lot,name:'',end_time:'',url:'https://auctions.yahoo.co.jp/jp/auction/'+lot,verdict:'watch'});
+}
+// ---- 予約の一覧
+function bdRsvPollStart(){ if(window._rsvPoll) return; window._rsvPoll=setInterval(async()=>{
+  const t=document.querySelector('.app')&&document.querySelector('.app').dataset.tab;
+  if(t!=='bid'||!Object.keys(bdRsvPendLoad()).length) return;
+  await loadBidBoard(true); bdRsvPendClean(bidBoard); showBid(); },20000); }
+function bdReserveHtml(d){
+  const m=bdRsvMeta(), stp=bdRsvStopped(d);
+  let rows=bdRsvItems(d).filter(o=>bdPlat==='all'||o.x.platform===bdPlat);
+  const now=Date.now(), endOf=o=>new Date(o.x.end_time||0).getTime();
+  const act=r=>['enabled','notified','firing'].includes(r.status);
+  const all=rows;
+  rows=rows.filter(o=>{
+    if(bdRsvState==='active'&&!(act(o.r)||o.r.status==='draft')) return false;
+    if(bdRsvState==='draft'&&o.r.status!=='draft') return false;
+    if(bdRsvState==='ended'&&!(endOf(o)<now||['bid_placed','bid_manual','dry_ok','skipped','failed','missed','cancelled'].includes(o.r.status))) return false;
+    if(bdRsvWhen!=='all'){ const e=new Date(o.x.end_time||0); const j=new Date(e.getTime()+9*36e5), n=new Date(now+9*36e5);
+      const dd=Math.floor(j.getTime()/864e5)-Math.floor(n.getTime()/864e5);
+      if(bdRsvWhen==='today'&&dd!==0) return false; if(bdRsvWhen==='tomorrow'&&dd!==1) return false; if(bdRsvWhen==='week'&&!(dd>=0&&dd<=6)) return false; }
+    return true; });
+  const key=o=>o.r.fire_at?new Date(o.r.fire_at).getTime():endOf(o);
+  const prof=o=>{ const p=o.x.sale_price?bdProfit(o.x,o.r.amount):null; return p==null?-1e9:p; };
+  if(bdRsvSort==='soon') rows.sort((a,b)=>key(a)-key(b));
+  else if(bdRsvSort==='profit') rows.sort((a,b)=>prof(b)-prof(a));
+  else rows.sort((a,b)=>String(a.x.platform).localeCompare(b.x.platform)||key(a)-key(b));
+  const actAll=all.filter(o=>act(o.r));
+  const sum=actAll.reduce((s,o)=>s+(bdTotal(o.x.platform,o.r.amount,o.x.genre,o.r.tax_rate||0)||0),0);
+  const dry=!m.live_platforms.length;
+  const byDay={}; actAll.forEach(o=>{ const dd=bdRsvDay(o.x); byDay[dd]=(byDay[dd]||0)+(bdTotal(o.x.platform,o.r.amount,o.x.genre,o.r.tax_rate||0)||0); });
+  const dayTxt=Object.keys(byDay).length>1?'（'+Object.entries(byDay).map(([dd,v])=>dd+' '+bdYen(v)).join('・')+'）':'';
+  const head=`<div class="rsv-sum">
+    <div class="bt-card"><div class="bt-k">有効な予約</div><div class="bt-v">${actAll.length}件</div><div class="bt-sub">仕入総額の合計 ${bdYen(sum)}${bdEsc(dayTxt)}</div></div>
+    <div class="bt-card"><div class="bt-k">Mac から最後に届いた</div><div class="bt-v" style="font-size:13px">${bdEsc((d.updated_at||'—').slice(5))}</div><div class="bt-sub">${dry?'試しモード':'本番あり'}</div></div></div>
+    ${stp.all?`<div class="rsv-stopbar">全部の自動入札を止めています${stp.pend?'（Mac に届くのを待っています）':''} <button class="rsv-btn" onclick="bdRsvStopAll(false)">再開する</button></div>`
+      :`<div class="rsv-line"><button class="rsv-btn ng" onclick="bdRsvStopAll(true)">全部の自動入札を止める</button>${stp.pend?'<span class="rsv-pend">Mac に届くのを待っています</span>':''}</div>`}
+    ${stp.file?'<div class="rsv-stopbar">Mac の緊急停止のファイルがあります（Mac で resume を打つと解けます）</div>':''}
+    ${!bdRsvKeyOk()?'<div class="rsv-warn">この端末は署名キーが未登録です。右上の ⚙ から登録してください。登録するまで、予約のボタンは押せません。</div>':''}
+    <div class="rsv-row"><label>ヤフオクの URL か出品IDを貼って予約する<div style="display:flex;gap:6px"><input type="text" id="rsv-paste" placeholder="https://auctions.yahoo.co.jp/jp/auction/…"><button class="rsv-btn" onclick="bdRsvPaste()">開く</button></div></label></div>
+    <div class="rsv-filters">
+      <select onchange="bdRsvSort=this.value;showBid()"><option value="soon" ${bdRsvSort==='soon'?'selected':''}>入れる時刻・締切が近い順</option><option value="profit" ${bdRsvSort==='profit'?'selected':''}>利益が大きい順</option><option value="plat" ${bdRsvSort==='plat'?'selected':''}>仕入れ先ごと</option></select>
+      <select onchange="bdRsvState=this.value;showBid()"><option value="active" ${bdRsvState==='active'?'selected':''}>有効・下書き</option><option value="draft" ${bdRsvState==='draft'?'selected':''}>下書きだけ</option><option value="ended" ${bdRsvState==='ended'?'selected':''}>終わった</option><option value="all" ${bdRsvState==='all'?'selected':''}>すべて</option></select>
+      <select onchange="bdRsvWhen=this.value;showBid()"><option value="all" ${bdRsvWhen==='all'?'selected':''}>いつでも</option><option value="today" ${bdRsvWhen==='today'?'selected':''}>今日</option><option value="tomorrow" ${bdRsvWhen==='tomorrow'?'selected':''}>明日</option><option value="week" ${bdRsvWhen==='week'?'selected':''}>今週</option></select></div>`;
+  if(!rows.length) return head+'<div class="empty">この条件の予約はありません。入札対象のカードの「予約する」から入れます</div>';
+  return head+rows.map(o=>{
+    const {x,r}=o, key=bdEsc(x.platform+':'+x.lot), [when,left,cls]=x.end_time?bdLeft(x.end_time):['',''];
+    const t=bdTotal(x.platform,r.amount,x.genre,r.tax_rate||0), pf=x.sale_price?bdProfit(x,r.amount):null;
+    const diff=x.cap!=null?(r.amount>x.cap?`<span class="bd-ng">指値を${bdYen(r.amount-x.cap)}超え</span>`:`指値まで${bdYen(x.cap-r.amount)}`):'指値なし';
+    const mt=r.mode==='auto'?`自動・${r.fire_at?bdJst(r.fire_at).split(' ')[1]:'—'}`:`知らせ・${(r.notify_before_min||[]).map(bdNbLabel).join('/')}`;
+    const bad=['skipped','failed','missed'].includes(r.status);
+    const b=[];
+    b.push(`<button class="rsv-btn" onclick="bdRsvOpen('${key}')">変更</button>`);
+    if(r.status==='draft') b.push(`<button class="rsv-btn go" onclick="bdRsvConfirm('${key}')" ${bdRsvKeyOk()?'':'disabled'}>有効にする…</button>`);
+    if(['enabled','notified','dry_ok'].includes(r.status)) b.push(`<button class="rsv-btn" onclick="bdRsvDo('disable','${key}')" ${bdRsvKeyOk()?'':'disabled'}>無効にする</button>`);
+    if(!['cancelled','firing','bid_placed','bid_manual'].includes(r.status)) b.push(`<button class="rsv-btn ng" onclick="bdRsvDo('cancel','${key}')" ${bdRsvKeyOk()?'':'disabled'}>取り消す</button>`);
+    if(r.mode!=='auto'&&['enabled','notified'].includes(r.status)) b.push(`<button class="rsv-btn" onclick="bdRsvMarkBid('${key}')" ${bdRsvKeyOk()?'':'disabled'}>入れた</button>`);
+    return `<div class="bd-card rsv-card ${bad?'bad':''}">
+      <div class="bd-top"><div style="min-width:0;flex:1"><div class="bd-name">${bdEsc(x.name||x.lot)}</div>
+        <div class="bd-sub"><span>${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)}</span><span>${bdEsc(x.lot)}</span></div></div>
+        ${x.url?`<a class="bd-go${bad?' rsv-go':''}" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>商品ページ</a>`:''}</div>
+      <div class="rsv-grid"><div><span class="k">締切</span> ${bdEsc(when.replace(' 締切',''))} <span class="${cls==='soon'?'bd-ng':''}">${bdEsc(left)}</span></div>
+        <div><span class="k">予約額</span> <b>${bdYen(r.amount)}</b>（${diff}）</div>
+        <div><span class="k">仕入総額・利益</span> ${bdYen(t)}・${pf!=null?'<b style="color:'+(pf<4000?'var(--alert)':'var(--profit)')+'">'+bdYen(pf)+'</b>':'—'}</div>
+        <div><span class="k">モード・時刻</span> ${bdEsc(mt)}${r.dry&&r.mode==='auto'?'（試し）':''}</div></div>
+      <div class="rsv-row" style="margin:6px 0">${bdRsvStatusHtml(r)}</div>
+      <div class="rsv-btns">${b.join('')}</div></div>`;
   }).join('');
 }
 
