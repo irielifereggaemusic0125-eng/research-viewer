@@ -247,7 +247,7 @@ body {
 <!-- ヘッダー -->
 <header class="header">
   <div class="header-title">利益計算ツール <span class="ver-badge">v1.0</span></div>
-  <div class="header-sub">ヤフオク・エコオク・大吉対応</div>
+  <div class="header-sub">ヤフオク・エコオク・大吉・スタバイ対応</div>
 </header>
 
 <main class="app">
@@ -261,6 +261,7 @@ body {
         <button class="seg-btn on" id="buy-yahoo" onclick="setBuy('yahoo')">ヤフオク</button>
         <button class="seg-btn"   id="buy-eco"   onclick="setBuy('eco')">エコオク</button>
         <button class="seg-btn"   id="buy-daikichi" onclick="setBuy('daikichi')">大吉</button>
+        <button class="seg-btn"   id="buy-sb" onclick="setBuy('sb')">スタバイ</button>
         <button class="seg-btn"   id="buy-store" onclick="setBuy('store')">店舗</button>
       </div>
       <div class="info-pill" id="buy-hint">
@@ -305,6 +306,12 @@ body {
       税込落札額：<b id="dk-taxed">—</b>　手数料（税込）：<b id="dk-fee">—</b><br>
       参加費：<b id="dk-share-v">—</b>　送料：<b id="dk-ship-v">—</b><br>
       仕入れ総支払い：<span class="eco-detail-total" id="dk-total-buy">—</span>
+    </div>
+
+    <div class="eco-detail hidden" id="sb-cost-detail">
+      税込落札額：<b id="sb-taxed">—</b>　手数料（税込）：<b id="sb-fee">—</b><br>
+      参加費：<b id="sb-share-v">—</b>　カード手数料：<b id="sb-card-v">—</b>　送料：<b id="sb-ship-v">—</b><br>
+      仕入れ総支払い：<span class="eco-detail-total" id="sb-total-buy">—</span>
     </div>
 
     <div class="hidden" id="coupon-row">
@@ -365,9 +372,48 @@ body {
       <div class="irow">
         <div class="ilabel">
           大吉の送料（着払い・1点あたり）
-          <span class="ilabel-sub">新宿=ヤマト／新横浜=佐川</span>
+          <span class="ilabel-sub">サイズで変わる。60サイズ ¥940 が多い</span>
         </div>
-        <input class="ifield" type="text" id="dk-ship" value="1000" inputmode="numeric" oninput="saveDk(); calc()">
+        <input class="ifield" type="text" id="dk-ship" value="940" inputmode="numeric" oninput="saveDk(); calc()">
+      </div>
+    </div>
+
+    <!-- スターバイヤーズ（2026-12-12 追加） -->
+    <div class="hidden" id="sb-rows">
+      <div class="irow">
+        <div class="ilabel">
+          スタバイの区分
+          <span class="ilabel-sub">落札手数料の率（別途消費税）</span>
+        </div>
+        <select class="iselect" id="sb-genre" onchange="saveSb(); calc()">
+          <option value="0.10" selected>シルバーブランド・アパレル・靴 10%</option>
+          <option value="0.05">アクセサリー・小物 5%</option>
+          <option value="0.05">ジュエリー・時計・バッグ 5%</option>
+        </select>
+      </div>
+      <div class="irow">
+        <div class="ilabel">
+          支払い方法
+          <span class="ilabel-sub">カード＝Auction Pay 2.8%（請求¥10,000未満は¥500）</span>
+        </div>
+        <select class="iselect" id="sb-pay" onchange="saveSb(); calc()">
+          <option value="card" selected>カード</option>
+          <option value="bank">振込</option>
+        </select>
+      </div>
+      <div class="irow">
+        <div class="ilabel">
+          参加費（1点あたり）
+          <span class="ilabel-sub">落札した週だけ¥1,100（10万円以上は¥3,300）を点数で割る</span>
+        </div>
+        <input class="ifield" type="text" id="sb-share" value="1100" inputmode="numeric" oninput="saveSb(); calc()">
+      </div>
+      <div class="irow">
+        <div class="ilabel">
+          スタバイの送料（着払い・1点あたり）
+          <span class="ilabel-sub">実額はまだ分かっていない（仮）</span>
+        </div>
+        <input class="ifield" type="text" id="sb-ship" value="1000" inputmode="numeric" oninput="saveSb(); calc()">
       </div>
     </div>
 
@@ -492,9 +538,21 @@ body {
       <tr><td>落札手数料</td><td>ブランド5%／ジュエリー・時計3%／アパレル・カメラ10%</td></tr>
       <tr><td>消費税</td><td>落札額と手数料の両方に10%</td></tr>
       <tr><td>参加費</td><td>1回の大会で1点でも落札したら¥3,000（税込）</td></tr>
-      <tr><td>送料</td><td>着払い（新宿=ヤマト、新横浜=佐川）</td></tr>
+      <tr><td>送料</td><td>着払い・サイズ別（60サイズ ¥940 が多い）</td></tr>
     </table>
     <div style="font-size:12px;color:var(--text3);margin-top:6px;">入札額は税抜。1点だけ落とすと参加費¥3,000が全部かかるので、エコオクより¥2,000〜3,000高くつく。3点以上まとめて落とすとほぼ同じ。</div>
+  </div>
+
+  <div class="card hidden" id="sb-buy-info">
+    <div class="card-hd">スターバイヤーズの費用</div>
+    <table class="fee-tbl">
+      <tr><td>落札手数料</td><td>シルバーブランド・アパレル・靴 10%／アクセサリー・小物・ジュエリー・時計・バッグ 5%</td></tr>
+      <tr><td>消費税</td><td>落札額と手数料の両方に10%</td></tr>
+      <tr><td>参加費</td><td>落札した週だけ。落札総額10万円未満 ¥1,100／10万〜50万円未満 ¥3,300</td></tr>
+      <tr><td>カード払い</td><td>Auction Pay 2.8%（請求¥10,000未満は一律¥500）</td></tr>
+      <tr><td>送料</td><td>着払い（実額は未確認・¥1,000で仮置き）</td></tr>
+    </table>
+    <div style="font-size:12px;color:var(--text3);margin-top:6px;">入札額は税抜。カード払いの仕入れ総額 ＝（落札額×1.21 ＋ 参加費）×1.028 ＋ 送料（シルバーブランドの時）。</div>
   </div>
 
   <div class="card hidden" id="eco-buy-info">
@@ -693,6 +751,7 @@ function getSellFee(p) {
 }
 function getEcoShip() {
   if (buyC === 'daikichi') return getDkExtra();
+  if (buyC === 'sb') return parseFloat($('sb-ship').value) || 0;   // 参加費とカード手数料は sbBuyTotal に入れてある
   return buyC === 'eco' ? (parseFloat($('eco-ship').value) || 0) : 0;
 }
 // ── 大吉オークション計算（2026-11-24 追加） ──
@@ -710,11 +769,35 @@ function saveDk() {
 function loadDk() {
   try {
     const d = JSON.parse(localStorage.getItem('bsc_dk') || 'null');
-    if (d) { $('dk-genre').selectedIndex = d.g; $('dk-share').value = d.s; $('dk-ship').value = d.h; }
+    if (d) {
+      $('dk-genre').selectedIndex = d.g; $('dk-share').value = d.s;
+      // 2026-12-12: 送料の初期値を¥1,000から¥940（60サイズ）に直した。前の初期値のまま保存されていたら¥940にする
+      $('dk-ship').value = (d.h === '1000' || d.h === undefined) ? '940' : d.h;
+    }
+  } catch(e) {}
+}
+// ── スターバイヤーズ計算（2026-12-12 追加） ──
+// 請求 = 落札額×1.1 ＋ 落札額×手数料率×1.1 ＋ 参加費。カード払いなら請求×2.8%（¥10,000未満は¥500）を足す。送料は着払いで別。
+function getSbRate() { return parseFloat($('sb-genre').value) || 0.10; }
+function sbBuyTotal(px) {
+  const tp = Math.round(px * 1.1);
+  const tf = Math.round(px * getSbRate() * 1.1);
+  const share = parseFloat($('sb-share').value) || 0;
+  const bill = tp + tf + share;
+  const card = $('sb-pay').value === 'card' ? (bill < 10000 ? 500 : Math.round(bill * 0.028)) : 0;
+  return { taxedPrice: tp, taxedFee: tf, share: share, card: card, total: bill + card };
+}
+function saveSb() {
+  try { localStorage.setItem('bsc_sb', JSON.stringify({ g: $('sb-genre').selectedIndex, p: $('sb-pay').value, s: $('sb-share').value, h: $('sb-ship').value })); } catch(e) {}
+}
+function loadSb() {
+  try {
+    const d = JSON.parse(localStorage.getItem('bsc_sb') || 'null');
+    if (d) { $('sb-genre').selectedIndex = d.g; $('sb-pay').value = d.p; $('sb-share').value = d.s; $('sb-ship').value = d.h; }
   } catch(e) {}
 }
 function getBuyShip() {
-  if (buyC === 'store' || buyC === 'daikichi') return 0;   // 店舗：仕入れ送料なし／大吉：送料は大吉の欄で計算
+  if (buyC === 'store' || buyC === 'daikichi' || buyC === 'sb') return 0;   // 店舗：仕入れ送料なし／大吉・スタバイ：送料は専用の欄で計算
   return parseFloat($('buy-ship').value) || 0;
 }
 
@@ -769,6 +852,12 @@ function calcMaxCost(price, extra, ship, target) {
     while (m > 0 && dkBuyTotal(m).total > budget) m--;
     return m > 0 ? m : null;
   }
+  if (buyC === 'sb') {
+    // 送料は budget から引き済み。請求（参加費・カード手数料込み）が budget に収まる最大の落札額を二分探索
+    let lo = 0, hi = Math.ceil(budget);
+    while (lo < hi) { const mid = Math.ceil((lo + hi) / 2); if (sbBuyTotal(mid).total <= budget) lo = mid; else hi = mid - 1; }
+    return lo > 0 ? lo : null;
+  }
   // エコオク：各帯で最大の落札価格を逆算
   const brackets = [
     { max: 10000,   fee: 500   },
@@ -797,24 +886,30 @@ function setBuy(c) {
   $('buy-eco').className   = 'seg-btn' + (c === 'eco'   ? ' on' : '');
   $('buy-store').className = 'seg-btn' + (c === 'store' ? ' on' : '');
   $('buy-daikichi').className = 'seg-btn' + (c === 'daikichi' ? ' on' : '');
+  $('buy-sb').className = 'seg-btn' + (c === 'sb' ? ' on' : '');
   c === 'eco' ? show('eco-buy-info') : hide('eco-buy-info');
   c === 'daikichi' ? show('dk-buy-info') : hide('dk-buy-info');
   c === 'daikichi' ? show('dk-rows') : hide('dk-rows');
+  c === 'sb' ? show('sb-buy-info') : hide('sb-buy-info');
+  c === 'sb' ? show('sb-rows') : hide('sb-rows');
   if (c === 'yahoo') {
     $('buy-hint').innerHTML = '<span class="ico">ℹ️</span><span>プレミアム会員　<b>落札手数料 8.8%</b></span>';
   } else if (c === 'eco') {
     $('buy-hint').innerHTML = '<span class="ico">⚠️</span><span><span class="eco-tag">税抜表示</span>入札金額は税抜で表示<br>実払い = 落札額×1.1 ＋ 手数料×1.1</span>';
   } else if (c === 'daikichi') {
     $('buy-hint').innerHTML = '<span class="ico">⚠️</span><span><span class="eco-tag">税抜表示</span>入札金額は税抜で表示<br>実払い = 落札額×1.1 ＋ 落札額×手数料率×1.1 ＋ 参加費 ＋ 着払い送料</span>';
+  } else if (c === 'sb') {
+    $('buy-hint').innerHTML = '<span class="ico">⚠️</span><span><span class="eco-tag">税抜表示</span>入札金額は税抜で表示<br>実払い =（落札額×1.1 ＋ 落札額×手数料率×1.1 ＋ 参加費）＋ カード手数料 ＋ 着払い送料</span>';
   } else {
     $('buy-hint').innerHTML = '<span class="ico">🏬</span><span><b>仕入れ手数料なし・仕入れ送料なし</b>（税込価格をそのまま入力）</span>';
   }
-  $('cost-sub').textContent = c === 'eco' ? 'エコオク：税抜金額を入力' : (c === 'daikichi' ? '大吉：税抜の落札額を入力' : (c === 'store' ? '店舗：税込価格（支払額）を入力' : ''));
-  $('cost-sub').style.display = (c === 'eco' || c === 'store' || c === 'daikichi') ? 'block' : 'none';
+  $('cost-sub').textContent = c === 'eco' ? 'エコオク：税抜金額を入力' : (c === 'daikichi' ? '大吉：税抜の落札額を入力' : (c === 'sb' ? 'スタバイ：税抜の落札額を入力' : (c === 'store' ? '店舗：税込価格（支払額）を入力' : '')));
+  $('cost-sub').style.display = (c === 'eco' || c === 'store' || c === 'daikichi' || c === 'sb') ? 'block' : 'none';
   c === 'eco' ? show('eco-ship-row') : hide('eco-ship-row');
   c === 'yahoo' ? show('coupon-row') : hide('coupon-row');
-  (c === 'store' || c === 'daikichi') ? hide('buyship-row') : show('buyship-row');
+  (c === 'store' || c === 'daikichi' || c === 'sb') ? hide('buyship-row') : show('buyship-row');
   if (c !== 'daikichi') hide('dk-cost-detail');
+  if (c !== 'sb') hide('sb-cost-detail');
   saveSettings(); calc();
 }
 function setSell(c) {
@@ -830,7 +925,7 @@ function setSell(c) {
 
 // ── 理想価格ボックス更新 ──
 function setIdealBuy(valId, hintId, profitId, rateId, val, price, profitAmt) {
-  const hint = buyC === 'eco' ? '以下（税抜）で落札' : '以下で仕入れる';
+  const hint = (buyC === 'eco' || buyC === 'daikichi' || buyC === 'sb') ? '以下（税抜）で落札' : '以下で仕入れる';
   if (val !== null && val > 0) {
     $(valId).textContent = fmt(val);
     if (hintId) $(hintId).textContent = hint;
@@ -895,6 +990,17 @@ function calc() {
       $('dk-share-v').textContent   = fmt(sh);
       $('dk-ship-v').textContent    = fmt(hs);
       $('dk-total-buy').textContent = fmt(total + sh + hs);
+    } else if (buyC === 'sb') {
+      const r = sbBuyTotal(costInput);
+      totalBuy = r.total;   // 参加費・カード手数料込み。送料は getEcoShip() で別に足す
+      hide('eco-cost-detail'); hide('dk-cost-detail'); show('sb-cost-detail');
+      const hs = parseFloat($('sb-ship').value) || 0;
+      $('sb-taxed').textContent     = fmt(r.taxedPrice);
+      $('sb-fee').textContent       = fmt(r.taxedFee);
+      $('sb-share-v').textContent   = fmt(r.share);
+      $('sb-card-v').textContent    = fmt(r.card);
+      $('sb-ship-v').textContent    = fmt(hs);
+      $('sb-total-buy').textContent = fmt(r.total + hs);
     } else if (buyC === 'store') {
       totalBuy = costInput;   // 店舗：税込価格そのまま・手数料なし
       hide('eco-cost-detail');
@@ -947,7 +1053,7 @@ function calc() {
       $('b-cost').textContent  = fmt(totalBuy);
       let shipLabel = fmt(ship);
       if (buyShip > 0) shipLabel += ' ＋ 仕入送料' + fmt(buyShip);
-      if (ecoShip > 0) shipLabel += (buyC === 'daikichi' ? ' ＋ 大吉の参加費・送料' : ' ＋ エコオク送料') + fmt(ecoShip);
+      if (ecoShip > 0) shipLabel += (buyC === 'daikichi' ? ' ＋ 大吉の参加費・送料' : buyC === 'sb' ? ' ＋ スタバイの送料' : ' ＋ エコオク送料') + fmt(ecoShip);
       $('b-ship').textContent  = shipLabel;
       $('b-extra').textContent = fmt(extra);
       $('s-rate').textContent  = sellC === 'standard' ? '10%' : '固定';
@@ -1004,6 +1110,7 @@ function calc() {
     // 仕入れ価格なし：全て非表示
     hide('eco-cost-detail');
     hide('dk-cost-detail');
+    hide('sb-cost-detail');
     hide('breakdown-card');
     hide('result-card');
     hide('price-box');
@@ -1114,6 +1221,7 @@ document.addEventListener('input', function(e) {
 
 // ── 初期化 ──
 loadDk();
+loadSb();
 loadSettings();
 calc();
 </script>
