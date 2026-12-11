@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 07:54",
+ "updated_at": "2026-12-12 08:17",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -3962,5 +3962,70 @@
    "verdict": "watch",
    "url": ""
   }
- ]
+ ],
+ "reserve_meta": {
+  "auto_platforms": [
+   "yahoo",
+   "starbuyers"
+  ],
+  "live_platforms": [],
+  "max_bid_yen": 100000,
+  "warn_total_cost": 50000,
+  "over_cap_reject_ratio": 1.5,
+  "lead_sec_default": {
+   "yahoo": 360,
+   "starbuyers": 600
+  },
+  "announce_before_fire_min": {
+   "starbuyers": 15
+  },
+  "lead_sec_choices": [
+   120,
+   180,
+   360,
+   600,
+   1800,
+   3600
+  ],
+  "notify_before_min_default": {
+   "yahoo": [
+    30
+   ],
+   "starbuyers": [
+    60,
+    15
+   ],
+   "ecoauc": [
+    60
+   ],
+   "daikichi": [
+    60,
+    15
+   ],
+   "timeless": [
+    60
+   ],
+   "hamaya": [
+    60
+   ],
+   "otakaraya": [
+    60
+   ]
+  },
+  "notify_choices_min": [
+   5,
+   10,
+   15,
+   30,
+   60,
+   120,
+   180,
+   360,
+   720,
+   1440
+  ],
+  "stop_all": false,
+  "stop_file": false,
+  "ledger_updated_at": "2026-12-12 08:17"
+ }
 }
