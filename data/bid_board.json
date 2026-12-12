@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 08:17",
+ "updated_at": "2026-12-12 14:15",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -9,8 +9,8 @@
  "platforms": {
   "ecoauc": {
    "label": "エコオク",
-   "upcoming": 9,
-   "go": 6,
+   "upcoming": 11,
+   "go": 8,
    "next_end": "2026-12-14T10:00:00+09:00",
    "dates": [
     "2026-12-14",
@@ -81,9 +81,8 @@
    "label": "ヤフオク",
    "upcoming": 52,
    "go": 29,
-   "next_end": "2026-12-12T08:20:00+09:00",
+   "next_end": "2026-12-13T03:59:00+09:00",
    "dates": [
-    "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
@@ -147,7 +146,7 @@
    "verdict": "skip",
    "total_cost": 26100,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1248647683",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -173,7 +172,7 @@
    "verdict": "skip",
    "total_cost": 26100,
    "url": "https://auctions.yahoo.co.jp/jp/auction/l1248662855",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -199,7 +198,7 @@
    "verdict": "maybe",
    "total_cost": 24600,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1250425321",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1553,6 +1552,77 @@
    "updated_at": "2026-12-12 07:23",
    "total_cost": 15360,
    "profit": 3740,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14466_0870",
+   "item_id": "11169609",
+   "name": "ティファニー アクセサリー3点（ビーン ネックレス・ティアドロップらしいネックレス・アトラス リング）",
+   "brand": "ティファニー",
+   "rank": "BC",
+   "end_time": "2026-12-15T10:00:00+09:00",
+   "start_price": 5000,
+   "cap": 16700,
+   "bid_plan": null,
+   "sale_price": 27500,
+   "sale_basis": "ばらして売る。1品ずつの売値の合計",
+   "pred_hammer": 14000,
+   "tier": "S",
+   "note": "ビーン ネックレス ¥9,500（売切 中央¥11,700・下位25%¥9,500）、ティアドロップらしいネックレス ¥8,000（中央¥9,800・下位25%¥8,000）、アトラス リング ©1995 ¥10,000（中央¥14,000・下位25%¥10,000・40日23件）",
+   "researched_at": "2026-12-12",
+   "favorite": null,
+   "my_bid": null,
+   "source": "outputs/matome_scan_20261212.md",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11169609",
+   "genre": "acc",
+   "cond": 4,
+   "cond_note": "使用感・小傷（写真05のリング内側に擦れ）",
+   "verdict": "go",
+   "verdict_text": "◎ 上限が開始・想定落札の両方より上",
+   "task": "matome-lot-scan",
+   "key": "ecoauc:14466_0870:2026-12-15",
+   "added_at": "2026-12-12 14:15",
+   "updated_at": "2026-12-12 14:15",
+   "total_cost": 20970,
+   "profit": 3080,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14466_0771",
+   "item_id": "11169510",
+   "name": "ヴィヴィアンウエストウッド ピアス3組（オーブ）",
+   "brand": "ヴィヴィアンウエストウッド",
+   "rank": "BC",
+   "end_time": "2026-12-15T10:00:00+09:00",
+   "start_price": 100,
+   "cap": 9500,
+   "bid_plan": null,
+   "sale_price": 18000,
+   "sale_basis": "ばらして売る。1品ずつの売値の合計",
+   "pred_hammer": 4000,
+   "tier": "S",
+   "note": "ピンクのミニバスレリーフ（04）、ガンメタの揺れるオーブ（05・12）、シルバーの揺れるオーブ（08〜11）。1組¥6,000（売切の下位25% ¥6,500から状態で下げた）×3",
+   "researched_at": "2026-12-12",
+   "favorite": null,
+   "my_bid": null,
+   "source": "outputs/matome_scan_20261212.md",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11169510",
+   "genre": "acc",
+   "sold_median": 8000,
+   "sold_count": 30,
+   "sold_window": "40日",
+   "cond": 4,
+   "cond_note": "全体スレ・変色（写真07の裏にくすみ）",
+   "verdict": "go",
+   "verdict_text": "◎ 上限が開始・想定落札の両方より上",
+   "task": "matome-lot-scan",
+   "key": "ecoauc:14466_0771:2026-12-15",
+   "added_at": "2026-12-12 14:15",
+   "updated_at": "2026-12-12 14:15",
+   "total_cost": 12500,
+   "profit": 3000,
    "ended": false
   },
   {
