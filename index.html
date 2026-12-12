@@ -982,7 +982,7 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 31;
+const APP_VER = 32;
 const APP_VER_DATE = '2026-12-12';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3269,7 +3269,7 @@ function bdTotal(plat,h,genre,tax){
   if(plat==='yahoo') return Math.floor(h*(1+(+tax||0)/100)+1200);   // 税率はページの taxRate（個人出品は 0）
   return Math.floor(h*1.1+1000);
 }
-function bdProfit(x,h){const t=bdTotal(x.platform,h,x.genre,(x.reserve&&x.reserve.tax_rate)||0); if(t==null||!x.sale_price) return null; return Math.floor(x.sale_price*0.9-700-t-(x.repair||0));}
+function bdProfit(x,h){const t=bdTotal(x.platform,h,x.genre,(x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0)))); if(t==null||!x.sale_price) return null; return Math.floor(x.sale_price*0.9-700-t-(x.repair||0));}
 function bdLeft(iso){
   if(!iso) return ['',''];
   const d=new Date(iso); if(isNaN(d)) return ['',''];
@@ -3393,7 +3393,7 @@ function bdCalc(inp,key){
   const [p,...rest]=key.split(':'); const lot=rest.join(':');
   const x=(bidBoard.upcoming||[]).find(y=>y.platform===p&&y.lot===lot); const o=document.getElementById('bdc-'+key);
   const h=+inp.value; if(!x||!o) return; if(!h){o.textContent='仕入総額と利益が出ます';return;}
-  const t=bdTotal(p,h,x.genre,(x.reserve&&x.reserve.tax_rate)||0), pf=bdProfit(x,h);
+  const t=bdTotal(p,h,x.genre,(x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0)))), pf=bdProfit(x,h);
   o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${pf<4000?'（¥4,000未満）':''}`;
 }
 function bdResultsHtml(d){
@@ -3604,7 +3604,7 @@ function bdRsvCalc(key){
   const rd=document.getElementById('rsv-read'), c=document.getElementById('rsv-calc'); if(!rd||!c) return;
   rd.textContent=a?'読み方: '+bdYenRead(a):'';
   if(!a){ c.innerHTML=''; return; }
-  const r=bdRsvOf(x), tax=(r&&r.tax_rate)||(x.reserve&&x.reserve.tax_rate)||0, t=bdTotal(x.platform,a,x.genre,tax), pf=x.sale_price?bdProfit(x,a):null;
+  const r=bdRsvOf(x), tax=(r&&r.tax_rate)||(x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0))), t=bdTotal(x.platform,a,x.genre,tax), pf=x.sale_price?bdProfit(x,a):null;
   let h=`この額で落とすと 仕入総額 <b>${bdYen(t)}</b>${pf!=null?`・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>`:''}`;
   if(x.cap!=null){ h+=a>x.cap?`<br><span class="bd-ng">指値を ${bdYen(a-x.cap)} 超えています</span>`:`<br>指値まであと ${bdYen(x.cap-a)}`; }
   if(a>m.max_bid_yen) h+=`<br><span class="bd-ng">上限 ${bdYen(m.max_bid_yen)} を超えています（受け付けません）</span>`;
