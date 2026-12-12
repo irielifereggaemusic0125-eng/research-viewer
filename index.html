@@ -982,7 +982,7 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 30;
+const APP_VER = 31;
 const APP_VER_DATE = '2026-12-12';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3357,13 +3357,13 @@ function bdCard(x){
   const tc=x.total_cost!=null?`仕入総額 <b>${bdYen(x.total_cost)}</b>${x.total_cost>50000?' <span class="bd-ng">枠¥50,000超え</span>':''}`:'';
   const line=[tc,x.bid_plan!=null?`入札の案 <b>${bdYen(x.bid_plan)}</b>`:''].filter(Boolean).join('・');
   const more=[
+    x.private?['予想落札と根拠','スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Macの入札リストのファイルにあります）']:['予想落札と根拠',x.pred_hammer||'まだ出していない'],
     x.verdict_text?['判定',x.verdict_text]:null,
     x.sale_basis?['売値の決め方',x.sale_basis]:null,
     x.cap_note?['指値のメモ',x.cap_note]:null,
     (x.cond||x.cond_note)?['状態',(x.cond?'区分'+x.cond+' ':'')+(x.cond_note||'')]:null,
     x.repair?['修理代',bdYen(x.repair)+'（推定）']:null,
     x.private?['過去の落札','スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Discordとファイルにあります）']:(x.past_hammer?['過去の落札',x.past_hammer]:null),
-    (!x.private&&x.pred_hammer)?['予想落札',x.pred_hammer]:null,
     x.onsale_count!=null?['販売中',x.onsale_count+'件']:null,
     x.note?['メモ',x.note]:null,
     x.researched_at?['調べた日',x.researched_at+(x.task?'（'+x.task+'）':'')]:null,
