@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 06:05",
+ "updated_at": "2026-12-13 06:11",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -123,7 +123,9 @@
    "my_bid": null,
    "source": "auction_watch.json",
    "verdict": "maybe",
-   "total_cost": 24600,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 26940,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1250425321",
    "ended": true
   },
@@ -149,7 +151,9 @@
    "my_bid": null,
    "source": "auction_watch.json",
    "verdict": "skip",
-   "total_cost": 30600,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 33540,
    "url": "https://auctions.yahoo.co.jp/jp/auction/t1242480893",
    "ended": true
   },
@@ -176,9 +180,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:k1227046348:2026-12-13",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 24100,
+   "total_cost": 26390,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1227046348",
    "ended": false
   },
@@ -207,7 +212,9 @@
    "added_at": "2026-12-13 06:05",
    "updated_at": "2026-12-13 06:05",
    "verdict": "skip",
-   "total_cost": 16100,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 17590,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1228644422",
    "ended": false
   },
@@ -234,9 +241,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:e1245161352:2026-12-13",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 24100,
+   "total_cost": 26390,
    "url": "https://auctions.yahoo.co.jp/jp/auction/e1245161352",
    "ended": false
   },
@@ -263,9 +271,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:c1208105422:2026-12-13",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 14900,
+   "total_cost": 16270,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1208105422",
    "ended": false
   },
@@ -288,10 +297,11 @@
    "verdict": "maybe",
    "key": "yahoo:k1255296049:2026-12-13",
    "added_at": "2026-12-13 05:56",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "pred_hammer": "¥20,000〜28,000。ヤフオク落札相場（180日・入札3件以上） 同じ型番 ND92340 15件・中央¥28,000（¥16,100〜37,500）。XS は小さいので安めに置いた。12/7 のウォッチの M は ¥19,432　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 16900,
-   "profit": 4450,
+   "tax_rate": 10,
+   "total_cost": 18470,
+   "profit": 2880,
    "ended": false
   },
   {
@@ -307,7 +317,7 @@
    "start_price": 1,
    "current_price": 2310,
    "current_at": "12/12 夜",
-   "cap": 13100,
+   "cap": 11900,
    "sale_price": 20000,
    "sale_basis": "メルカリ個人の売切 ¥13,000（同じ型）・ホースシューのトップ¥18,900〜30,000",
    "verdict": "low",
@@ -317,10 +327,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:t1255710388:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "pred_hammer": "推定 ¥16,000。ヤフオク落札相場（180日・入札3件以上） に同じ品なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（想定売値¥20,000×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 14300,
-   "profit": 3000,
+   "tax_rate": 10,
+   "bid_plan": 11900,
+   "cap_note": "12/13 消費税10%込みで出し直し（前は¥13,100）",
+   "total_cost": 14290,
+   "profit": 3010,
    "ended": false
   },
   {
@@ -346,12 +359,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:l1255724479:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 22900,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥25,550・利益 約¥3,040",
    "pred_hammer": "¥29,000〜36,000。ヤフオク落札相場（180日・入札3件以上） スプレッドイーグル1件 ¥36,055（12/10・入札13件・十字架付きの別の形かは未確認）。過去のウォッチで終わったシルバー6件の落札額は、想定売値の中央90%（70〜122%）（¥32,000×90%＝¥28,800）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 24100,
-   "profit": 4000,
+   "tax_rate": 10,
+   "total_cost": 26390,
+   "profit": 1710,
    "ended": false
   },
   {
@@ -377,12 +391,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:1255700922:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 24900,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥27,750・利益 約¥3,540",
    "pred_hammer": "¥29,000〜33,000。同じストア（/UPK）のティアベル S トップ ¥29,150（8/24・入札39件）。S のチェーン付きは ¥40,332（11/25）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 26100,
-   "profit": 4700,
+   "tax_rate": 10,
+   "total_cost": 28590,
+   "profit": 2210,
    "ended": false
   },
   {
@@ -408,12 +423,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:m1255716915:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 28000,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥31,710・利益 約¥4,080",
    "pred_hammer": "推定 ¥32,000。ヤフオク落札相場（180日・入札3件以上） にクロムハーツ本物のダガーペンダント単体なし（「好きな方に」の似た品は除いた）。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥40,000×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 29200,
-   "profit": 6100,
+   "tax_rate": 10,
+   "total_cost": 32000,
+   "profit": 3300,
    "ended": false
   },
   {
@@ -439,12 +455,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:f1255717258:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 28500,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥31,710・利益 約¥4,080",
    "pred_hammer": "¥35,000前後。同じストア（/UPK）のアフターグロー リング ¥35,200（8/23・入札24件）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 29700,
-   "profit": 5600,
+   "tax_rate": 10,
+   "total_cost": 32550,
+   "profit": 2750,
    "ended": false
   },
   {
@@ -460,7 +477,7 @@
    "start_price": 1,
    "current_price": 3301,
    "current_at": "12/12 夜",
-   "cap": 29900,
+   "cap": 27100,
    "sale_price": 39800,
    "sale_basis": "メルカリ個人の売切 中央¥39,800",
    "past_hammer": "ヤフオク ¥42,000〜71,005",
@@ -471,10 +488,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:k1255333097:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "pred_hammer": "推定 ¥32,000。ヤフオク落札相場（180日・入札3件以上） の #5 ダガーはパヴェ付き ¥40,500（8/16）だけで別物。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥39,800×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 31100,
-   "profit": 4020,
+   "tax_rate": 10,
+   "bid_plan": 27100,
+   "cap_note": "12/13 消費税10%込みで出し直し（前は¥29,900）",
+   "total_cost": 31010,
+   "profit": 4110,
    "ended": false
   },
   {
@@ -500,12 +520,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:q1255712161:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 11800,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥13,340・利益 約¥3,100。今の価格がすでに上限を超えている",
    "pred_hammer": "推定 ¥16,700。ヤフオク落札相場（180日・入札3件以上） にカムホートのレイヴンフープの本物と分かる例なし。過去のウォッチで終わったシルバー6件の落札額は、想定売値の中央90%（70〜122%）（¥18,500×90%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 13000,
-   "profit": 2950,
+   "tax_rate": 10,
+   "total_cost": 14180,
+   "profit": 1770,
    "ended": false
   },
   {
@@ -521,7 +542,7 @@
    "start_price": 1,
    "current_price": 22550,
    "current_at": "12/12 夜",
-   "cap": 66800,
+   "cap": 59800,
    "sale_price": 81900,
    "sale_basis": "メルカリ個人の売切 中央¥81,900（40日18件）",
    "past_hammer": "ヤフオク ¥66,000〜86,000（税抜）",
@@ -532,11 +553,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:e1255723708:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 63000,
-   "profit": 10010,
-   "cap_note": "週末ゴールドクーポン¥5,000引き（¥50,000以上・クレカ可・12/14 23:59まで・1回だけ）を使う前提。クーポンなしの上限は¥61,800",
+   "updated_at": "2026-12-13 06:07",
+   "total_cost": 66980,
+   "profit": 6030,
+   "cap_note": "12/13 消費税10%込みで出し直し（前は¥66,800）",
    "pred_hammer": "¥78,000〜95,000。同じストアの 3ボタン2スナップ ¥94,600（11/14・入札41件）・¥78,100（11/11・入札31件）、ほか ¥104,000（7/10）　→ 上限が予想落札より低いので、勝てる見込みは低い",
+   "tax_rate": 10,
+   "bid_plan": 59800,
    "ended": false
   },
   {
@@ -557,8 +580,9 @@
    "task": "会話（レナカムの出品）",
    "key": "yahoo:l1255177140:2026-12-13",
    "added_at": "2026-12-12 06:54",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "pred_hammer": "まだ出していない。上限も出していない（同じ型の落札例も見つからない）",
+   "tax_rate": 10,
    "ended": false
   },
   {
@@ -578,8 +602,8 @@
    "sale_price": 80000,
    "sale_basis": "売値¥80,000はシンバさん了承（12/12）。メルカリ個人の売切 シルクリンク系ブレス ¥68,000〜95,000（M・クレーンベルM付きは¥210,000〜270,000）",
    "cap_note": "週末ゴールドクーポン¥5,000引き込み（12/14 23:59までに支払い）。クーポンなしは¥60,700。送料¥600（愛知）",
-   "total_cost": 60300,
-   "profit": 11000,
+   "total_cost": 66320,
+   "profit": 4980,
    "verdict": "maybe",
    "verdict_text": "重さ・サイズ・ベルの大きさの記載が無い。仕入れが¥50,000を超えるので、回転の条件（cash_lock_50k）に当たる（金額は税込）",
    "researched_at": "2026-12-13",
@@ -587,10 +611,11 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:l1255306763:2026-12-13",
    "added_at": "2026-12-12 06:54",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 59200,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥65,720・利益 約¥6,070",
    "pred_hammer": "¥55,000〜72,000。今は入札0件・開始¥55,000なので、誰も入れずに終わることもある。ヤフオク落札相場（180日・入札3件以上） にカムホートのクレーンベル ブレス なし。過去のウォッチで終わったシルバー6件の落札額は、想定売値の中央90%（70〜122%）（¥80,000×90%＝¥72,000）　→ 上限と予想落札が近い（五分）",
+   "tax_rate": 10,
    "ended": false
   },
   {
@@ -617,8 +642,10 @@
    "key": "yahoo:k1255147630:2026-12-13",
    "added_at": "2026-12-12 06:41",
    "updated_at": "2026-12-12 06:46",
-   "total_cost": 14300,
-   "profit": 3000,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 15610,
+   "profit": 1690,
    "ended": false
   },
   {
@@ -634,7 +661,7 @@
    "start_price": 1,
    "current_price": 10725,
    "current_at": "12/12 夜",
-   "cap": 65800,
+   "cap": 58900,
    "sale_price": 80850,
    "sale_basis": "メルカリ個人の売切 中央¥80,850（大きさ未確認）",
    "past_hammer": "ヤフオク ¥82,500（同じ型・2026/11）",
@@ -645,11 +672,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:e1255129806:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 62000,
-   "profit": 10065,
-   "cap_note": "週末ゴールドクーポン¥5,000引き（¥50,000以上・クレカ可・12/14 23:59まで・1回だけ）を使う前提。クーポンなしの上限は¥60,800",
+   "updated_at": "2026-12-13 06:07",
+   "total_cost": 65990,
+   "profit": 6075,
+   "cap_note": "12/13 消費税10%込みで出し直し（前は¥65,800）",
    "pred_hammer": "¥65,000〜82,000。ヤフオク落札相場（180日・入札3件以上） CHプラス ペンダント: スモール ¥82,500（11/13・同じストア）・¥45,001（11/28）・チェーン付き ¥75,000（10/10）　→ 上限が予想落札より低いので、勝てる見込みは低い",
+   "tax_rate": 10,
+   "bid_plan": 58900,
    "ended": false
   },
   {
@@ -674,8 +703,10 @@
    "key": "yahoo:n1252209628:2026-12-13",
    "added_at": "2026-12-12 06:54",
    "updated_at": "2026-12-12 06:54",
-   "total_cost": 25100,
-   "profit": 3000,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 27490,
+   "profit": 610,
    "ended": false
   },
   {
@@ -701,12 +732,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:x1255122222:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 32400,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥36,240・利益 約¥4,050。今の価格がすでに上限を超えている",
    "pred_hammer": "推定 ¥36,000（今の価格 ¥34,930 でもう上限超え）。ヤフオク落札相場（180日・入札3件以上） にオーバルリンクス Tバーの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥45,000×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 33600,
-   "profit": 6200,
+   "tax_rate": 10,
+   "total_cost": 36840,
+   "profit": 2960,
    "ended": false
   },
   {
@@ -732,12 +764,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:e1255548096:2026-12-13",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 32300,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥36,730・利益 約¥4,060",
    "pred_hammer": "¥22,000〜29,000。ヤフオク落札相場（180日・入札3件以上） スネークバード リング ¥22,000（10/25）・¥29,150（7/11）　→ 上限が予想落札より高いので、勝てる見込みあり",
-   "total_cost": 33500,
-   "profit": 6799,
+   "tax_rate": 10,
+   "total_cost": 36730,
+   "profit": 3569,
    "ended": false
   },
   {
@@ -764,8 +797,10 @@
    "key": "yahoo:m1255547634:2026-12-13",
    "added_at": "2026-12-12 06:41",
    "updated_at": "2026-12-12 06:46",
-   "total_cost": 31300,
-   "profit": 4000,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 34310,
+   "profit": 990,
    "ended": false
   },
   {
@@ -792,8 +827,10 @@
    "key": "yahoo:d1255131426:2026-12-13",
    "added_at": "2026-12-12 06:41",
    "updated_at": "2026-12-12 06:46",
-   "total_cost": 28600,
-   "profit": 4000,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 31340,
+   "profit": 1260,
    "ended": false
   },
   {
@@ -809,7 +846,7 @@
    "bid_plan": null,
    "sale_price": 34600,
    "sale_basis": "メルカリ個人売切 POLAR-TECH 40日9件・中央¥40,710×0.85（やや傷）",
-   "pred_hammer": 19000,
+   "pred_hammer": "¥19,000前後。根拠: 相場表 ヘルノB ダウンコート8件 ¥14,000〜27,000・中央¥19,000　→ 上限が予想落札より高いので、勝てる見込みあり",
    "tier": null,
    "note": "",
    "researched_at": "2026-12-12",
@@ -831,7 +868,7 @@
    "task": "down-focus-daily",
    "key": "ecoauc:14415_0775:2026-12-14",
    "added_at": "2026-12-12 07:23",
-   "updated_at": "2026-12-12 07:23",
+   "updated_at": "2026-12-13 06:07",
    "total_cost": 26690,
    "profit": 3750,
    "ended": false
@@ -849,7 +886,7 @@
    "bid_plan": null,
    "sale_price": 78000,
    "sale_basis": "売れ残りの最安¥79,000−¥1,000（売切 40日8件・中央¥130,000）。計算上限¥53,700を枠¥43,000で止めた",
-   "pred_hammer": 47000,
+   "pred_hammer": "¥47,000前後。根拠: 11/13 MONTCLA BC ¥47,000　→ 上限が予想落札より低いので、勝てる見込みは低い",
    "tier": null,
    "note": "",
    "researched_at": "2026-12-12",
@@ -872,7 +909,7 @@
    "task": "down-focus-daily",
    "key": "ecoauc:14416_0378:2026-12-14",
    "added_at": "2026-12-12 07:23",
-   "updated_at": "2026-12-12 07:23",
+   "updated_at": "2026-12-13 06:07",
    "total_cost": 49900,
    "profit": 19600,
    "ended": false
@@ -890,7 +927,7 @@
    "bid_plan": null,
    "sale_price": 25000,
    "sale_basis": "売れ残りの最安¥26,000−¥1,000（売切 ラミナー40日12件・中央¥50,500）",
-   "pred_hammer": 15500,
+   "pred_hammer": "¥15,500前後。根拠: 相場表 ラミナーB 6件 ¥6,000〜19,000・中央¥15,500（同じロングコート型 10/30 ¥7,000）　→ 上限が予想落札より低いので、勝てる見込みは低い",
    "tier": null,
    "note": "",
    "researched_at": "2026-12-12",
@@ -913,7 +950,7 @@
    "task": "down-focus-daily",
    "key": "ecoauc:14415_0776:2026-12-14",
    "added_at": "2026-12-12 07:23",
-   "updated_at": "2026-12-12 07:23",
+   "updated_at": "2026-12-13 06:07",
    "total_cost": 18000,
    "profit": 3800,
    "ended": false
@@ -943,7 +980,9 @@
    "added_at": "2026-12-13 06:05",
    "updated_at": "2026-12-13 06:05",
    "verdict": "skip",
-   "total_cost": 16800,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 18360,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1223906746",
    "ended": false
   },
@@ -970,9 +1009,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:r1212427342:2026-12-14",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 16700,
+   "total_cost": 18250,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1212427342",
    "ended": false
   },
@@ -999,9 +1039,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:x1251804548:2026-12-14",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 17500,
+   "total_cost": 19130,
    "url": "https://auctions.yahoo.co.jp/jp/auction/x1251804548",
    "ended": false
   },
@@ -1079,10 +1120,11 @@
    "task": "会話",
    "key": "yahoo:m1255857282:2026-12-14",
    "added_at": "2026-12-13 05:56",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 35300,
-   "profit": 6120,
+   "total_cost": 38710,
+   "profit": 2710,
    "ended": false
   },
   {
@@ -1109,13 +1151,14 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:q1255855700:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 56100,
-   "profit": 8000,
+   "updated_at": "2026-12-13 06:07",
+   "total_cost": 58840,
+   "profit": 5260,
    "cap_note": "週末ゴールドクーポン¥5,000引き（¥50,000以上・クレカ可・12/14 23:59まで・1回だけ）を使う前提。クーポンなしの上限は¥56,900",
    "bid_plan": 52400,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥58,550・利益 約¥6,040",
    "pred_hammer": "推定 ¥57,600。ヤフオク落札相場（180日・入札3件以上） にタイニーE CHプラス ドロップの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥72,000×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
+   "tax_rate": 10,
    "ended": false
   },
   {
@@ -1142,12 +1185,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:n1255855562:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 39900,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥44,800・利益 約¥5,435",
    "pred_hammer": "推定 ¥44,800。ヤフオク落札相場（180日・入札3件以上） にクロスボール スタッドの例なし（定額の売れ方ばかり）。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥56,050×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 41100,
-   "profit": 8645,
+   "tax_rate": 10,
+   "total_cost": 45090,
+   "profit": 4655,
    "ended": false
   },
   {
@@ -1164,7 +1208,7 @@
    "sale_price": 79999,
    "sale_basis": "メルカリ個人の売切 中央¥79,999（40日4件）",
    "pred_hammer": "推定 ¥64,000。ヤフオク落札相場（180日・入札3件以上） にベビーファット ドロップ ピアスの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥79,999×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "profit": 10099,
+   "profit": 5309,
    "tier": null,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥65,700・利益 約¥6,089",
    "researched_at": "2026-12-13",
@@ -1182,9 +1226,10 @@
    "task": "会話",
    "key": "yahoo:m1255863158:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 61200,
+   "updated_at": "2026-12-13 06:07",
+   "total_cost": 65990,
    "cap_note": "週末ゴールドクーポン¥5,000引き（¥50,000以上・クレカ可・12/14 23:59まで・1回だけ）を使う前提。クーポンなしの上限は¥60,000",
+   "tax_rate": 10,
    "ended": false
   },
   {
@@ -1200,7 +1245,7 @@
    "start_price": 1,
    "current_price": 23,
    "current_at": "12/12 夜",
-   "cap": 10300,
+   "cap": 9300,
    "sale_price": 16900,
    "sale_basis": "メルカリ個人の売切 中央¥16,900（別の型が混じっている可能性）",
    "past_hammer": "ヤフオク ¥40,503",
@@ -1211,10 +1256,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:t1255856273:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "pred_hammer": "推定 ¥13,500。ヤフオク落札相場（180日・入札3件以上） にタイニースター ドロップの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥16,900×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 11500,
-   "profit": 3010,
+   "tax_rate": 10,
+   "bid_plan": 9300,
+   "cap_note": "12/13 消費税10%込みで出し直し（前は¥10,300）",
+   "total_cost": 11430,
+   "profit": 3080,
    "ended": false
   },
   {
@@ -1248,9 +1296,10 @@
    "task": "会話",
    "key": "yahoo:s1255863342:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 41100,
-   "profit": 7700,
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
+   "total_cost": 45090,
+   "profit": 3710,
    "ended": false
   },
   {
@@ -1277,13 +1326,14 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:s1255871451:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 51800,
-   "profit": 6000,
+   "updated_at": "2026-12-13 06:07",
+   "total_cost": 52570,
+   "profit": 5230,
    "cap_note": "週末ゴールドクーポン¥5,000引き（¥50,000以上・クレカ可・12/14 23:59まで・1回だけ）を使う前提。クーポンなしの上限は¥50,600",
    "bid_plan": 46700,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥52,280・利益 約¥6,010",
    "pred_hammer": "¥54,500〜61,000。ヤフオク落札相場（180日・入札3件以上） ローラー ペンダント2件 ¥54,500（10/24）・¥61,000（7/14）（レザーブレード付きかは未確認）　→ 上限が予想落札より低いので、勝てる見込みは低い",
+   "tax_rate": 10,
    "ended": false
   },
   {
@@ -1317,9 +1367,10 @@
    "task": "会話",
    "key": "yahoo:h1255852738:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 41100,
-   "profit": 7700,
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
+   "total_cost": 45090,
+   "profit": 3710,
    "ended": false
   },
   {
@@ -1335,7 +1386,7 @@
    "start_price": 1,
    "current_price": 23,
    "current_at": "12/12 夜",
-   "cap": 65000,
+   "cap": 58200,
    "sale_price": 79999,
    "sale_basis": "同上",
    "past_hammer": "ヤフオク ¥82,000〜114,001",
@@ -1346,11 +1397,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:q1255849483:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 61200,
-   "profit": 10099,
-   "cap_note": "週末ゴールドクーポン¥5,000引き（¥50,000以上・クレカ可・12/14 23:59まで・1回だけ）を使う前提。クーポンなしの上限は¥60,000",
-   "pred_hammer": "推定 ¥64,000。ヤフオク落札相場（180日・入札3件以上） にベビーファット ドロップ ピアスの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥79,999×80%）　→ 上限と予想落札が近い（五分）",
+   "updated_at": "2026-12-13 06:07",
+   "total_cost": 65220,
+   "profit": 6079,
+   "cap_note": "12/13 消費税10%込みで出し直し（前は¥65,000）",
+   "pred_hammer": "推定 ¥64,000。ヤフオク落札相場（180日・入札3件以上） にベビーファット ドロップ ピアスの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥79,999×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
+   "tax_rate": 10,
+   "bid_plan": 58200,
    "ended": false
   },
   {
@@ -1377,13 +1430,14 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:q1255853020:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 51800,
-   "profit": 6000,
+   "updated_at": "2026-12-13 06:07",
+   "total_cost": 53120,
+   "profit": 4680,
    "cap_note": "週末ゴールドクーポン¥5,000引き（¥50,000以上・クレカ可・12/14 23:59まで・1回だけ）を使う前提。クーポンなしの上限は¥50,600",
    "bid_plan": 47200,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥52,280・利益 約¥6,010",
    "pred_hammer": "推定 ¥52,000。ヤフオク落札相場（180日・入札3件以上） のヘアゴムは別の形が多く、同じ型は見つからない。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥65,000×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
+   "tax_rate": 10,
    "ended": false
   },
   {
@@ -1410,8 +1464,10 @@
    "key": "yahoo:u1255867873:2026-12-14",
    "added_at": "2026-12-12 06:41",
    "updated_at": "2026-12-12 06:46",
-   "total_cost": 3000,
-   "profit": 3050,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 3180,
+   "profit": 2870,
    "ended": false
   },
   {
@@ -1438,8 +1494,10 @@
    "key": "yahoo:l1255872057:2026-12-14",
    "added_at": "2026-12-12 06:41",
    "updated_at": "2026-12-12 06:46",
-   "total_cost": 30500,
-   "profit": 4080,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 33430,
+   "profit": 1150,
    "ended": false
   },
   {
@@ -1466,12 +1524,13 @@
    "source": "outputs/yahoo_1yen_store_20261212.md",
    "key": "yahoo:d1255864421:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
    "bid_plan": 39900,
    "note": "12/13 上限を消費税10%込みで出し直し（落札額×1.1＋送料）。仕入総額 ¥44,800・利益 約¥5,435",
    "pred_hammer": "推定 ¥44,800。ヤフオク落札相場（180日・入札3件以上） にクロスボール スタッドの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥56,050×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "total_cost": 41100,
-   "profit": 8645,
+   "tax_rate": 10,
+   "total_cost": 45090,
+   "profit": 4655,
    "ended": false
   },
   {
@@ -1505,9 +1564,10 @@
    "task": "会話",
    "key": "yahoo:f1255854047:2026-12-14",
    "added_at": "2026-12-12 06:41",
-   "updated_at": "2026-12-13 06:05",
-   "total_cost": 41100,
-   "profit": 7700,
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
+   "total_cost": 45090,
+   "profit": 3710,
    "ended": false
   },
   {
@@ -1535,7 +1595,9 @@
    "added_at": "2026-12-13 06:05",
    "updated_at": "2026-12-13 06:05",
    "verdict": "skip",
-   "total_cost": 19900,
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
+   "total_cost": 21770,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1228865575",
    "ended": false
   },
@@ -1552,7 +1614,7 @@
    "bid_plan": null,
    "sale_price": 22000,
    "sale_basis": "売れ残りの最安¥23,000−¥1,000（売切 40日24件・中央¥35,000）",
-   "pred_hammer": 11000,
+   "pred_hammer": "¥11,000前後。根拠: 相場表 ヘルノB ダウンジャケット ¥4,000〜19,000・中央¥11,000　→ 上限が予想落札より高いので、勝てる見込みあり",
    "tier": null,
    "note": "道具市の開始時刻は未確認（10:00と仮置き）",
    "researched_at": "2026-12-12",
@@ -1575,7 +1637,7 @@
    "task": "down-focus-daily",
    "key": "ecoauc:14464_0866:2026-12-15",
    "added_at": "2026-12-12 07:23",
-   "updated_at": "2026-12-12 07:23",
+   "updated_at": "2026-12-13 06:07",
    "total_cost": 15360,
    "profit": 3740,
    "ended": false
@@ -1593,7 +1655,7 @@
    "bid_plan": null,
    "sale_price": 27500,
    "sale_basis": "ばらして売る。1品ずつの売値の合計",
-   "pred_hammer": 14000,
+   "pred_hammer": "¥14,000前後。根拠: エコオクの相場表に同じ型の落札なし。Bランク以下は実勢の約6割、A・ABは約8割の目安で推定　→ 上限が予想落札より高いので、勝てる見込みあり",
    "tier": "S",
    "note": "ビーン ネックレス ¥9,500（売切 中央¥11,700・下位25%¥9,500）、ティアドロップらしいネックレス ¥8,000（中央¥9,800・下位25%¥8,000）、アトラス リング ©1995 ¥10,000（中央¥14,000・下位25%¥10,000・40日23件）",
    "researched_at": "2026-12-12",
@@ -1609,7 +1671,7 @@
    "task": "matome-lot-scan",
    "key": "ecoauc:14466_0870:2026-12-15",
    "added_at": "2026-12-12 14:15",
-   "updated_at": "2026-12-12 14:15",
+   "updated_at": "2026-12-13 06:07",
    "total_cost": 20970,
    "profit": 3080,
    "ended": false
@@ -1627,7 +1689,7 @@
    "bid_plan": null,
    "sale_price": 18000,
    "sale_basis": "ばらして売る。1品ずつの売値の合計",
-   "pred_hammer": 4000,
+   "pred_hammer": "¥4,000前後。根拠: エコオクの相場表に同じ型の落札なし。Bランク以下は実勢の約6割、A・ABは約8割の目安で推定　→ 上限が予想落札より高いので、勝てる見込みあり",
    "tier": "S",
    "note": "ピンクのミニバスレリーフ（04）、ガンメタの揺れるオーブ（05・12）、シルバーの揺れるオーブ（08〜11）。1組¥6,000（売切の下位25% ¥6,500から状態で下げた）×3",
    "researched_at": "2026-12-12",
@@ -1646,7 +1708,7 @@
    "task": "matome-lot-scan",
    "key": "ecoauc:14466_0771:2026-12-15",
    "added_at": "2026-12-12 14:15",
-   "updated_at": "2026-12-12 14:15",
+   "updated_at": "2026-12-13 06:07",
    "total_cost": 12500,
    "profit": 3000,
    "ended": false
@@ -1654,7 +1716,7 @@
   {
    "platform": "ecoauc",
    "lot": "14448_0032",
-   "item_id": null,
+   "item_id": "11160059",
    "name": "エルメス セリエ チェーンネックレス 約40cm AB",
    "brand": null,
    "rank": null,
@@ -1664,7 +1726,7 @@
    "bid_plan": null,
    "sale_price": 60000,
    "sale_basis": "推定。40cm個人売切40日1件¥65,000・販売中最安¥79,500。相場表SVセリエネックレス¥74,000",
-   "pred_hammer": null,
+   "pred_hammer": "¥55,000〜74,000（推定）。根拠: エコオク相場表（直近約3か月）の「SVセリエネックレス」B ¥74,000（11/02・1件。同じチェーンかは写真で未確認）。アミュレット付きのセリエ ネックレスは B ¥44,000（12/07）・¥45,000（11/18）、トップだけ・コイン型は ¥6,000〜11,000 で別物　→ 上限 ¥42,400 は予想落札より低いので、勝てる見込みは低い",
    "profit": 4060,
    "tier": null,
    "note": "",
@@ -1672,15 +1734,18 @@
    "favorite": null,
    "my_bid": null,
    "source": "auction_watch.json",
+   "key": "ecoauc:14448_0032:2026-12-16",
+   "added_at": "2026-12-13 06:07",
+   "updated_at": "2026-12-13 06:07",
    "verdict": "maybe",
    "total_cost": 49240,
-   "url": "",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11160059",
    "ended": false
   },
   {
    "platform": "ecoauc",
    "lot": "14449_0055",
-   "item_id": null,
+   "item_id": "11160404",
    "name": "ティファニー 1837 ダブルロック ブレス スモール 6.36g",
    "brand": null,
    "rank": null,
@@ -1690,7 +1755,7 @@
    "bid_plan": null,
    "sale_price": 39900,
    "sale_basis": "売切中央¥42,000×0.95。相場表ミディアムB¥33,000",
-   "pred_hammer": null,
+   "pred_hammer": "¥24,000〜32,000（推定）。根拠: エコオク相場表（直近約3か月）に 1837 ダブルロック ブレスの落札なし（1837 ロック ネックレス 43.5g が N ¥33,000・12/09 だけ）。目安の「Bランク以下は実勢の約6割、A・ABは約8割」を想定売値 ¥39,900 に当てた　→ 上限 ¥26,000 と近い（五分）",
    "profit": 4010,
    "tier": null,
    "note": "",
@@ -1698,9 +1763,12 @@
    "favorite": null,
    "my_bid": null,
    "source": "auction_watch.json",
+   "key": "ecoauc:14449_0055:2026-12-16",
+   "added_at": "2026-12-13 06:07",
+   "updated_at": "2026-12-13 06:07",
    "verdict": "maybe",
    "total_cost": 31200,
-   "url": "",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11160404",
    "ended": false
   },
   {
@@ -1726,9 +1794,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:s1230520899:2026-12-16",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 22500,
+   "total_cost": 24630,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1230520899",
    "ended": false
   },
@@ -1755,9 +1824,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:b1250140990:2026-12-17",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 26100,
+   "total_cost": 28590,
    "url": "https://auctions.yahoo.co.jp/jp/auction/b1250140990",
    "ended": false
   },
@@ -1784,9 +1854,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:f1217411626:2026-12-17",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 22600,
+   "total_cost": 24740,
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1217411626",
    "ended": false
   },
@@ -1813,9 +1884,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:h1221016280:2026-12-17",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 26000,
+   "total_cost": 28480,
    "url": "https://auctions.yahoo.co.jp/jp/auction/h1221016280",
    "ended": false
   },
@@ -1842,9 +1914,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:d1173220012:2026-12-17",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 22600,
+   "total_cost": 24740,
    "url": "https://auctions.yahoo.co.jp/jp/auction/d1173220012",
    "ended": false
   },
@@ -1990,9 +2063,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:1206320835:2026-12-17",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 22500,
+   "total_cost": 24630,
    "url": "https://auctions.yahoo.co.jp/jp/auction/1206320835",
    "ended": false
   },
@@ -2132,7 +2206,8 @@
    "task": "会話",
    "key": "daikichi:2026120400191:2026-12-17",
    "added_at": "2026-12-12 16:38",
-   "updated_at": "2026-12-13 05:29",
+   "updated_at": "2026-12-13 06:08",
+   "pred_hammer": "¥24,000〜30,000（推定）。根拠: 大吉の過去の落札記録なし。ヤフオク落札相場（180日・入札3件以上）にドーヴ ペンダントの同じ型なし（ドーヴベル ペンダントは ¥33,551・8/29、2ドーヴベルは ¥47,851・8/22 で別の形）。エコオクでのBランクの目安「実勢の約6割」を想定売値 ¥40,100 に当てると ¥24,000　→ 入札 ¥24,500 と近い（五分）",
    "total_cost": 31373,
    "profit": 4017,
    "ended": false
@@ -2602,9 +2677,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:s1173652182:2026-12-17",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 26100,
+   "total_cost": 28590,
    "url": "https://auctions.yahoo.co.jp/jp/auction/s1173652182",
    "ended": false
   },
@@ -2631,9 +2707,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:g1249219759:2026-12-17",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 19800,
+   "total_cost": 21660,
    "url": "https://auctions.yahoo.co.jp/jp/auction/g1249219759",
    "ended": false
   },
@@ -2660,9 +2737,10 @@
    "source": "auction_watch.json",
    "key": "yahoo:k1250319410:2026-12-18",
    "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:05",
+   "updated_at": "2026-12-13 06:07",
+   "tax_rate": 10,
    "verdict": "maybe",
-   "total_cost": 26100,
+   "total_cost": 28590,
    "url": "https://auctions.yahoo.co.jp/jp/auction/k1250319410",
    "ended": false
   }
@@ -4209,6 +4287,8 @@
     "recorded_at": "2026-06-14 09:12"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4241,6 +4321,8 @@
     "recorded_at": "2026-06-14 09:12"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4273,6 +4355,8 @@
     "recorded_at": "2026-06-14 09:12"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4305,6 +4389,8 @@
     "recorded_at": "2026-06-14 09:12"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4497,6 +4583,8 @@
     "recorded_at": "2026-06-30 08:22"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4529,6 +4617,8 @@
     "recorded_at": "2026-06-30 08:22"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4561,6 +4651,8 @@
     "recorded_at": "2026-07-29 23:15"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4625,6 +4717,8 @@
     "recorded_at": "2026-11-13 07:58"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4657,6 +4751,8 @@
     "recorded_at": "2026-11-13 07:58"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4689,6 +4785,8 @@
     "recorded_at": "2026-11-13 07:58"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4721,6 +4819,8 @@
     "recorded_at": "2026-11-21 07:57"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4753,6 +4853,8 @@
     "recorded_at": "2026-11-21 07:57"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   },
   {
@@ -4785,6 +4887,8 @@
     "recorded_at": "2026-11-21 07:57"
    },
    "verdict": "watch",
+   "tax_note": "税率は未確認。ストアの10%で計算",
+   "tax_rate": 10,
    "url": ""
   }
  ],
