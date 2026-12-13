@@ -704,6 +704,10 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .bd-badge.low{background:var(--surface2);color:var(--muted)}
 .bd-badge.skip{background:var(--alert-bg);color:var(--alert)}
 .bd-badge.watch{background:var(--surface2);color:var(--muted2)}
+.bd-bst{font-size:10px;font-weight:800;padding:2px 7px;border-radius:8px;white-space:nowrap}
+.bd-bst.done{background:rgba(46,212,122,.22);color:var(--t1)}
+.bd-bst.rsv{background:rgba(255,181,71,.2);color:var(--t3)}
+.bd-bst.none{background:var(--surface2);color:var(--muted);border:1px dashed var(--muted2)}
 .bd-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:9px}
 .bd-num{background:var(--surface2);border-radius:10px;padding:6px 7px}
 .bd-num .k{font-size:9.5px;color:var(--muted);font-weight:700}
@@ -989,8 +993,8 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 34;
-const APP_VER_DATE = '2026-12-13';
+const APP_VER = 35;
+const APP_VER_DATE = '2026-12-14';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
 function toHalfWidthNum(s){ return (s||'').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，､、]/g,','); }
@@ -3334,10 +3338,24 @@ function bdTargetsHtml(d){
     const evs=[...new Set(g.map(x=>x.event).filter(Boolean))];
     const ev=evs.length===1?evs[0]:'';
     const nGo=g.filter(x=>x.verdict==='go'||x.verdict==='maybe').length;
-    return `<div class="bd-ev"><span class="t">${bdEsc(when)}${ev?`<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${bdEsc(ev)}</span>`:''}<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${g.length}件・入れる候補 ${nGo}点</span></span><span class="c ${cls||''}">${bdEsc(left)}</span></div>`
+    return `<div class="bd-ev"><span class="t">${bdEsc(when)}${ev?`<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${bdEsc(ev)}</span>`:''}<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${g.length}件・入れる候補 ${nGo}点<br>${bdBidCount(g)}</span></span><span class="c ${cls||''}">${bdEsc(left)}</span></div>`
       +g.map(bdCard).join('');
     }).join('');
   }).join('')+`<div class="bd-note">指値＝利益¥${((d.rules||{}).profit_target||4000).toLocaleString()}が残る落札額の上限。利益＝想定売値×0.9−送料¥700−仕入総額（−修理代）。仕入総額¥50,000を超える品は現金の枠の外。入札はシンバさんが手で入れてください。</div>`;
+}
+// 2026-12-14 シンバさん「入札額も反映させて。入札済みいくらかと未入札みたいな」
+function bdBidState(x){
+  if(x.my_bid!=null) return ['done','入札済み '+bdYen(x.my_bid)];
+  const r=bdRsvOf(x)||{};
+  if(['bid_placed','bid_manual'].includes(r.status)&&r.amount!=null) return ['done','入札済み '+bdYen(r.amount)];
+  if(['enabled','notified','firing'].includes(r.status)&&r.amount!=null) return ['rsv','予約 '+bdYen(r.amount)];
+  if(x.ended) return null;
+  return ['none','未入札'];
+}
+function bdBidCount(g){
+  let d=0,rv=0,n=0;
+  g.forEach(x=>{ const b=bdBidState(x); if(!b) return; if(b[0]==='done') d++; else if(b[0]==='rsv') rv++; else if(['go','maybe','low'].includes(x.verdict)) n++; });
+  return `入札済み ${d}・${rv?'予約 '+rv+'・':''}未入札 ${n}`;
 }
 function bdCard(x){
   const v=BD_V[x.verdict]||BD_V.watch;
@@ -3378,7 +3396,7 @@ function bdCard(x){
   return `<div class="bd-card v-${v[1]}" id="bdk-${key}">
     <div class="bd-top">${img?`<img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.style.display='none'">`:''}
       <div style="min-width:0;flex:1"><div class="bd-name">${bdEsc(x.name)}</div>
-      <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span><span>${bdEsc(x.lot)}</span>${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div>
+      <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span>${(b=>b?`<span class="bd-bst ${b[0]}">${bdEsc(b[1])}</span>`:'')(bdBidState(x))}<span>${bdEsc(x.lot)}</span>${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div>
       ${x.url?`<a class="bd-go" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>商品ページ</a>`:''}</div>
     <div class="bd-nums">
       <div class="bd-num cap"><div class="k">指値（上限）</div><div class="v">${bdYen(x.cap)}</div></div>
