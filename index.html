@@ -227,6 +227,13 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 /* 抽選カード */
 .lot-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
 .lot-card.urgent{border-color:var(--alert)}
+.lot-key{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 6px}
+.lot-key>div{background:var(--surface2);border-radius:10px;padding:7px 9px}
+.lot-key .k{font-size:10px;color:var(--muted);font-weight:700}
+.lot-key .v{font-size:17px;font-weight:800;margin-top:1px}
+.lot-key .s{font-size:10px;color:var(--muted)}
+.lot-key .v.pos{color:var(--profit)} .lot-key .v.neg{color:var(--alert)}
+.lot-open{display:block;text-align:center;margin:4px 0 8px;padding:10px;border-radius:10px;background:var(--accent,#3b82f6);color:#fff!important;font-weight:800;text-decoration:none;font-size:13px}
 .lot-card.watch{border-color:var(--t3)}
 .lot-strip{padding:5px 12px;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:6px}
 .lot-strip.urgent{background:rgba(255,92,92,.18);color:var(--alert)}
@@ -993,7 +1000,7 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 35;
+const APP_VER = 36;
 const APP_VER_DATE = '2026-12-14';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -1763,6 +1770,27 @@ function lotPriceRows(c){
   return h;
 }
 
+// 2026-12-14 シンバさん「抽選タスクにも直接別タブで開くURLを入れ込んでほしい。仕入れ値、見込み利益があれば見込み利益を」
+function lotMainRoute(c){
+  const rs=(Array.isArray(c.routes)?c.routes:[]).filter(r=>r&&r.url);
+  const open=rs.filter(r=>r.phase==='受付中').sort((a,b)=>String(a.entry_deadline||'9').localeCompare(String(b.entry_deadline||'9')));
+  if(c.url) return {url:c.url,store:c.store||''};
+  return open[0]||rs.find(r=>r.phase==='予告')||rs[0]||null;
+}
+function lotKeyHtml(c){
+  const Y=n=>(n<0?'−¥':'¥')+Math.abs(n).toLocaleString('ja-JP');
+  const cost=(c.price_info&&c.price_info.price)||(c.price>0?c.price:null);
+  const cands=[];
+  if(c.profit&&c.profit.cash!=null) cands.push([c.profit.cash,'買取'+(c.buyback&&c.buyback.shop?'（'+c.buyback.shop+'）':(c.best_route?'（'+c.best_route+'）':''))]);
+  if(c.mercari&&c.mercari.profit!=null) cands.push([c.mercari.profit,'メルカリで売る']);
+  if(!cands.length&&c.profit_max) cands.push([c.profit_max,c.best_route||'']);
+  cands.sort((a,b)=>b[0]-a[0]);
+  const best=cands[0];
+  return `<div class="lot-key">
+    <div><div class="k">仕入れ値（定価）</div><div class="v">${cost?Y(cost):'未確認'}</div></div>
+    <div><div class="k">見込み利益</div><div class="v ${best?(best[0]>=0?'pos':'neg'):''}">${best?Y(best[0]):'未計算'}</div>${best&&best[1]?`<div class="s">${bdEsc(best[1])}</div>`:''}</div>
+  </div>`;
+}
 function renderLottery(){
   const area=document.getElementById('lot-cards');
   if(!area) return;
@@ -1820,6 +1848,8 @@ function renderLottery(){
   <div class="lot-body">
     <div class="lot-name">${c.name}</div>
     <div class="lot-brand">${c.brand}</div>
+    ${lotKeyHtml(c)}
+    ${(m=>m?`<a class="lot-open" href="${m.url}" target="_blank" rel="noopener">🔗 応募ページを開く${m.store?'（'+bdEsc(m.store).slice(0,24)+'）':''} ↗</a>`:'')(lotMainRoute(c))}
     <div class="lot-rows">
       ${lotPriceRows(c)}
       ${c.jissei>0?`<div class="lot-row"><span class="lot-lbl">実勢</span><span class="lot-val">¥${(+c.jissei).toLocaleString('ja-JP')}</span></div>`:''}
@@ -1830,7 +1860,7 @@ function renderLottery(){
     ${routesHtml}
     ${c.note?`<div class="lot-note">${c.note}</div>`:''}
     <div class="lot-actions">
-      ${c.url?`<a class="lot-url-btn" href="${c.url}" target="_blank" rel="noopener">🔗 応募ページを開く</a>`:`<span class="lot-url-btn disabled">URL未取得</span>`}
+      ${(m=>m?`<a class="lot-url-btn" href="${m.url}" target="_blank" rel="noopener">🔗 応募ページを開く</a>`:`<span class="lot-url-btn disabled">URL未取得</span>`)(lotMainRoute(c))}
       <button class="lot-status-btn ${status==='応募済'?'applied':''}" onclick="toggleLotStatus('${id.replace(/'/g,'&apos;')}')">${status}</button>
     </div>
   </div>
