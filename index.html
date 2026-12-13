@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Banshee リサーチビューア</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -959,6 +959,13 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .imgs-go.lens{background:#4285f4}
 .imgs-go:active{transform:scale(.97)}
 .imgs-note{font-size:11px;color:#888;line-height:1.5;margin:10px 0 0}
+/* ===== v33 (2026-12-13) iPhone Duo: 時刻の帯（上・横）にアプリが重ならないよう、画面の端の余白を取る ===== */
+body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+@media(min-width:768px){body{padding-top:max(18px,env(safe-area-inset-top));padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}}
+.bottom-nav{padding-left:max(4px,env(safe-area-inset-left));padding-right:max(4px,env(safe-area-inset-right))}
+.more-menu{right:max(8px,env(safe-area-inset-right))}
+.wz-bar{top:env(safe-area-inset-top)}
+.ver-update-banner{padding-top:calc(9px + env(safe-area-inset-top));padding-left:max(9px,env(safe-area-inset-left));padding-right:max(9px,env(safe-area-inset-right))}
 </style>
 <div class="imgs-overlay" id="imgs-overlay" onclick="if(event.target===this)imgSearchClose()">
   <div class="imgs-modal" role="dialog" aria-label="画像で相場検索">
@@ -982,8 +989,8 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 32;
-const APP_VER_DATE = '2026-12-12';
+const APP_VER = 33;
+const APP_VER_DATE = '2026-12-13';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
 function toHalfWidthNum(s){ return (s||'').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，､、]/g,','); }
