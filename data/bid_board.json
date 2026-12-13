@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 13:19",
+ "updated_at": "2026-12-13 14:16",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -9,8 +9,8 @@
  "platforms": {
   "ecoauc": {
    "label": "エコオク",
-   "upcoming": 13,
-   "go": 8,
+   "upcoming": 14,
+   "go": 9,
    "next_end": "2026-12-14T10:00:00+09:00",
    "dates": [
     "2026-12-14",
@@ -87,7 +87,7 @@
    "label": "ヤフオク",
    "upcoming": 52,
    "go": 29,
-   "next_end": "2026-12-13T13:26:00+09:00",
+   "next_end": "2026-12-13T18:00:00+09:00",
    "dates": [
     "2026-12-13",
     "2026-12-14",
@@ -224,7 +224,7 @@
    "verdict": "maybe",
    "total_cost": 16270,
    "url": "https://auctions.yahoo.co.jp/jp/auction/c1208105422",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1659,6 +1659,41 @@
    "updated_at": "2026-12-13 06:07",
    "total_cost": 12500,
    "profit": 3000,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14466_1336",
+   "item_id": "11170075",
+   "name": "LOUIS VUITTON Tory Burch アクセサリーまとめ（エセンシャルV ネックレス・LVイニシャル キーホルダー・ヴィトン キーリング・トリーバーチ ネックレス）",
+   "brand": "LOUIS VUITTON",
+   "rank": "B",
+   "end_time": "2026-12-15T10:00:00+09:00",
+   "start_price": 7000,
+   "cap": 25773,
+   "bid_plan": null,
+   "sale_price": 39600,
+   "sale_basis": "ばらして売る。1品ずつの売値の合計（エセンシャルV ¥20,000・LVイニシャル ¥7,600・キーリング ¥12,000〔推定〕）",
+   "pred_hammer": "¥20,000（推定）。根拠: エコオク一覧の想定落札 ¥20,000（相場表は見ていない）→ 上限が予想落札より高い。ただしキーリング（¥12,000・売切3件）を除くと上限 ¥17,073 で予想落札より低い",
+   "tier": "S",
+   "note": "エセンシャルV: 売切40日5件・中央¥29,700、状態4以上の売れ残り最安¥21,000−¥1,000＝¥20,000。LVイニシャル: 売切40日6件・中央¥12,350、売れ残り最安¥8,699−¥1,000＝¥7,600。キーリング: 売切40日3件・中央¥15,000×0.8＝¥12,000（推定）",
+   "researched_at": "2026-12-13",
+   "favorite": null,
+   "my_bid": null,
+   "source": "outputs/matome_scan_20261213.md",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11170075",
+   "event": "エコオク 12/15 アクセサリーまとめ",
+   "genre": "brand",
+   "cond": 4,
+   "cond_note": "金色の擦れ・使用感あり（写真02・05・06・07）。トリーバーチのネックレスは計算に入れていない",
+   "verdict": "maybe",
+   "verdict_text": "◎。上限 ¥25,773（目標粗利 ¥4,000 の帯）。キーリングの売値が推定なので、ここが崩れると上限 ¥17,073",
+   "task": "matome-lot-scan",
+   "key": "ecoauc:14466_1336:2026-12-15",
+   "added_at": "2026-12-13 14:16",
+   "updated_at": "2026-12-13 14:16",
+   "total_cost": 30950,
+   "profit": 3990,
    "ended": false
   },
   {
