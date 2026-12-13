@@ -1292,7 +1292,7 @@ function render() {
       <div class="alert-title">⏰ 24時間以内に終了する候補 (${ending.length}件)</div>
       ${ending.map(c=>`<div style="font-size:11px;margin-top:2px">
         ${TIER_ICON[c.tier]} ${c.name} ─ 残り${hoursLeft(c.end)}h・指値${yen(c.yahoo_shitene)}
-        ${c.url?`<a href="${c.url}" style="color:#2980e8;margin-left:4px">→URL</a>`:''}
+        ${c.url?`<a href="${c.url}" target="_blank" rel="noopener" style="color:#2980e8;margin-left:4px">→URL</a>`:''}
       </div>`).join('')}
     </div>` : '';
 
@@ -2071,7 +2071,7 @@ function renderWords() {
   const excludeCat=cats.find(c=>c.id==='exclusions');
   const live=cats.filter(c=>c.id!=='exclusions');
   const realCount=live.reduce((s,c)=>s+c.words.length,0);
-  const TGT=isIOS()?'':' target="_blank" rel="noopener"';
+  const TGT=' target="_blank" rel="noopener"';  // 2026-12-14 シンバさん: iPhoneも別タブで開く
   const pend=wzPendLoad();
   const q=wzFilter.trim().toLowerCase();
 
@@ -2173,9 +2173,7 @@ function isIOS(){
 // ヤフオクリンク: iPhoneは同タブ(ログイン維持)・PC/Androidは新規タブ。
 // ※yjauctions://アプリ起動は廃止(検索条件が引き継がれず使えなかった・2026-06-08)
 function yahooLink(el){
-  if (!isIOS()) return true;            // PC/Android: 従来通り(新規タブWeb)
-  window.location.href = el.href;       // iPhone: 同タブで開きログイン維持
-  return false;
+  return true;   // 2026-12-14 シンバさん: iPhoneも含め、すべて別タブで開く（以前はiPhoneだけ同タブ）
 }
 
 // ===== NGワードチェック（候補/下見タブ共通・タイトルベース） =====
@@ -3078,7 +3076,7 @@ function renderInspect(){
   const priceChips=INS_PRICE_DEFS.map(p=>`<button class="iv-chip${insPrice===p[0]?' on':''}" onclick="insSetPrice('${p[0]}')">${p[1]}</button>`).join('');
   const STATUS_DEFS=[['pending','📋 未判断','今アクション要'],['bidding','🎯 入札中','GO済・進行中'],['done','✅ 処理済み','見送り・終了']];
   const statusChips=STATUS_DEFS.map(s=>`<button class="iv-stchip${insStatusFilter===s[0]?' on '+s[0]:''}" onclick="insSetStatus('${s[0]}')">${s[1]}<span class="iv-stnum">${statusCount[s[0]]}</span></button>`).join('');
-  const TGT=isIOS()?'':' target="_blank" rel="noopener"';
+  const TGT=' target="_blank" rel="noopener"';  // 2026-12-14 シンバさん: iPhoneも別タブで開く
 
   main.innerHTML=`
     <div class="iv-header"><span class="iv-title">🔭 EcoAuc下見</span><span class="iv-meta">全${all.length}件 / 更新:${fresh(inspectData.updated_at)}${inspectData.updated_at||'-'}</span></div>
@@ -3216,7 +3214,7 @@ function renderArtifacts(){
   // 日付ごとにグループ（新しい順・itemsは既に新しい順）
   const groups={}; const order=[];
   items.forEach(it=>{ const d=it.date||''; if(!(d in groups)){groups[d]=[];order.push(d);} groups[d].push(it); });
-  const TGT=isIOS()?'':' target="_blank" rel="noopener"';
+  const TGT=' target="_blank" rel="noopener"';  // 2026-12-14 シンバさん: iPhoneも別タブで開く
   main.innerHTML=`
     <div class="iv-header"><span class="iv-title">📄 クロコの成果物</span>
       <span class="iv-meta">${items.length}件 / 更新:${artifactsData.updated_at||'-'} <button class="wf-clear" style="margin-left:6px;min-height:28px;padding:3px 10px" onclick="artRefresh()">⟳</button></span></div>
