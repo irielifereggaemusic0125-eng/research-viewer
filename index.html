@@ -989,7 +989,7 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 33;
+const APP_VER = 34;
 const APP_VER_DATE = '2026-12-13';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3361,7 +3361,7 @@ function bdCard(x){
   }
   const sold=x.sold_median!=null?`売切の中央 <b>${bdYen(x.sold_median)}</b>（${bdEsc(x.sold_window||'')}${x.sold_count!=null?x.sold_count+'件':''}${x.days_to_sell!=null?'・売れるまで'+x.days_to_sell+'日':''}）`:(x.sold_count===0?'売切 0件':'');
   const uns=x.unsold_min!=null?`売れ残りの最安 <b>${bdYen(x.unsold_min)}</b>${x.unsold_note?'（'+bdEsc(x.unsold_note)+'）':''}`:(x.unsold_note?bdEsc(x.unsold_note):'');
-  const tc=x.total_cost!=null?`仕入総額 <b>${bdYen(x.total_cost)}</b>${x.total_cost>50000?' <span class="bd-ng">枠¥50,000超え</span>':''}`:'';
+  const tcCap=bdCashCap(x); const tc=x.total_cost!=null?`仕入総額 <b>${bdYen(x.total_cost)}</b>${x.total_cost>tcCap?` <span class="bd-ng">枠${bdYen(tcCap)}超え</span>`:''}`:'';
   const line=[tc,x.bid_plan!=null?`入札の案 <b>${bdYen(x.bid_plan)}</b>`:''].filter(Boolean).join('・');
   const more=[
     x.private?['予想落札と根拠','スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Macの入札リストのファイルにあります）']:['予想落札と根拠',x.pred_hammer||'まだ出していない'],
@@ -3440,6 +3440,9 @@ function bdResultsHtml(d){
   }).join('');
 }
 
+// 2026-12-13 シンバさん「シルバーだけ、仕入れの枠を ¥80,000 に上げます」: メインのシルバーブランドは仕入総額の枠 ¥80,000、ほかは ¥50,000
+const BD_SILVER_RE=/ロンワンズ|LONE ?ONES|カムホート|カムフォート|KAMHOUT|クロムハーツ|CHROME ?HEARTS|ビルウォール|BILL ?WALL|BWL|ガボラトリー|GABORATORY|スターリンギア|ロイヤルオーダー|クレイジーピッグ|コディ ?サンダーソン|CODY ?SANDERSON|ブラッディ ?マリー|トラヴィスワーカー/i;
+function bdCashCap(x){ return BD_SILVER_RE.test((x.name||'')+' '+(x.brand||'')) ? 80000 : 50000; }
 // ===== 🗓 入札予約（2026-12-12 シンバさん「入札予約ページ」）=====
 // 予約の操作は、署名キー（この端末の localStorage）で署名して ntfy に送る。受け取って台帳に書くのは Mac の bid_reserve.py。
 // アプリは表示と操作だけ。金額はシンバさんがここで入れる（AI は決めない）。エコオクは自動で入れない（知らせるだけ）。
