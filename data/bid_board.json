@@ -3129,12 +3129,13 @@
    "task": "conversation-silver-boost",
    "key": "daikichi:2026120200935:2026-12-17",
    "added_at": "2026-12-13 09:14",
-   "updated_at": "2026-12-14 05:17",
+   "updated_at": "2026-12-14 05:32",
    "onsale_count": 18,
    "unsold_min": 50000,
    "unsold_note": "Big Punk 12号 ¥50,000・状態3・出品26日",
    "cap_note": "想定売値¥49,000で利益¥4,232。インボイスの強みで¥58,000で売れる見立てなら上限¥37,500",
    "bid_plan": "¥30,500（大吉は¥500刻み）",
+   "my_bid": 31500,
    "total_cost": 37727,
    "profit": 5673,
    "ended": false
@@ -3330,6 +3331,8 @@
    "added_at": "2026-12-12 16:38",
    "updated_at": "2026-12-14 05:32",
    "pred_hammer": "¥15,000〜24,000（推定）",
+   "my_bid": 24500,
+   "cap_note": "シンバさんの見立て売値¥40,100なら上限¥24,500（12/12 シンバさん決定で入札済み）",
    "total_cost": 16360,
    "profit": 4790,
    "ended": false
