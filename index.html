@@ -807,6 +807,75 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .bd-out.lost{background:var(--alert-bg);color:var(--alert)}
 .bd-out.ryuusatsu,.bd-out.pending{background:var(--surface2);color:var(--muted)}
 .bd-note{font-size:10.5px;color:var(--muted2);line-height:1.6;margin:6px 2px 12px}
+
+/* ===== v37 (2026-12-15) ロット番号の札と、見やすさの作り直し =====
+   まねた所: オークファン＝相場を「名前は左・金額は右」の表で並べる／メルカリ＝写真の左下に価格を重ねる・横に流れる丸いチップで絞る／
+   ヤフオク商品ページ＝価格を大きく、入札件数と残り時間を小さく添える。 */
+.lot-pill{display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;font-weight:700;letter-spacing:.01em;
+  color:#cfe3ff;background:rgba(77,159,255,.16);border:1px solid rgba(77,159,255,.45);border-radius:6px;padding:1px 6px;margin-right:6px;
+  vertical-align:1px;line-height:1.5;cursor:pointer;white-space:nowrap;-webkit-user-select:all;user-select:all}
+.lot-pill:active{background:rgba(77,159,255,.35)}
+.lot-cp{margin-left:auto;border:1px solid var(--line);background:var(--surface2);color:var(--muted);font-size:10.5px;font-weight:700;
+  padding:4px 9px;border-radius:8px;cursor:pointer;min-height:28px;white-space:nowrap}
+.lot-cp:active{background:rgba(77,159,255,.2);color:var(--t2)}
+.ins-itemno .no{cursor:pointer}
+.ins-itemno .lot-cp{margin-left:auto}
+.bd-res .r3 .lot-cp{float:right;margin:0 0 4px 8px}
+/* 数字は桁をそろえる */
+.bd-num .v,.bd-tbl .tv b,.bd-now b,.bd-imgp,.bt-v,.rsv-grid b,.metric-val,.iv-rv{font-variant-numeric:tabular-nums}
+/* 入札カード */
+.bd-card{padding:12px;border-radius:14px}
+.bd-top{gap:10px}
+.bd-imgw{position:relative;flex-shrink:0;width:72px;height:72px}
+.bd-imgw .bd-img{width:72px;height:72px;border-radius:10px}
+.bd-imgp{position:absolute;left:0;bottom:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  background:rgba(0,0,0,.74);color:#fff;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:0 8px 0 10px}
+.bd-name{font-size:13px;line-height:1.5;-webkit-line-clamp:3}
+.bd-sub{margin-top:5px}
+.bd-nums{margin-top:10px}
+.bd-num{padding:7px 8px;border:1px solid transparent}
+.bd-num.cap{border-color:rgba(77,159,255,.35)}
+.bd-num .k{font-size:10px;color:var(--muted)}
+.bd-num .v{font-size:17px}
+.bd-now{background:var(--surface2);border-radius:10px;padding:7px 10px;font-size:12px}
+.bd-now b{font-size:14.5px}
+.bd-tbl{margin-top:8px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.bd-tbl .tr{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:6px 10px;font-size:12px}
+.bd-tbl .tr+.tr{border-top:1px solid var(--line)}
+.bd-tbl .tr:nth-child(odd){background:rgba(255,255,255,.025)}
+.bd-tbl .tk{color:var(--muted);font-weight:700;font-size:11px;flex-shrink:0}
+.bd-tbl .tv{text-align:right;line-height:1.45}
+.bd-tbl .tv b{font-size:13px;font-weight:800;color:var(--text)}
+.bd-tbl .tv .s{display:block;font-size:10px;color:var(--muted2);font-weight:600}
+.bd-exp{display:inline-block;padding:6px 0 0}
+/* 仕入れ先のチップ: 横に流れる丸いチップ（375px でも1列で崩れない） */
+.bd-plats{display:flex;grid-template-columns:none;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:1px 1px 4px;margin:0 -2px 10px}
+.bd-plats::-webkit-scrollbar{display:none}
+.bd-plat{flex:0 0 auto;min-width:74px;border-radius:999px;padding:6px 12px;text-align:center}
+.bd-plat .s{font-size:9.5px}
+.bd-plat.on{background:var(--t1);border-color:var(--t1)}
+.bd-plat.on .n,.bd-plat.on .s{color:#0b1a12}
+/* 仕入れ先の見出しは、スクロールしても上に残す */
+.bd-ph{position:sticky;top:env(safe-area-inset-top);z-index:5;border:1px solid var(--line);box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.bd-ev .t{line-height:1.45}
+.bd-endlink{font-size:12px;font-weight:700;color:var(--t2);background:rgba(77,159,255,.10);border:1px solid rgba(77,159,255,.35);border-radius:10px;padding:9px 11px;margin:0 0 10px;cursor:pointer}
+.bd-endc{border-left:4px solid var(--line)}
+.bd-rv{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:8px;white-space:nowrap}
+.bd-adv{margin-top:8px;font-size:12px;line-height:1.65;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface2)}
+.bd-adv .lb{display:inline-block;font-weight:800;margin-right:6px}
+.bd-rv.ok,.bd-adv.ok .lb{color:var(--t1)}.bd-rv.ok{background:rgba(46,212,122,.18)}
+.bd-rv.miss,.bd-adv.miss .lb{color:var(--t3)}.bd-rv.miss{background:rgba(255,181,71,.18)}
+.bd-rv.near,.bd-adv.near .lb{color:var(--t3)}.bd-rv.near{background:rgba(255,181,71,.12)}
+.bd-rv.bad,.bd-adv.bad .lb{color:var(--alert)}.bd-rv.bad{background:var(--alert-bg)}
+.bd-rv.fine,.bd-adv.fine .lb{color:var(--t2)}.bd-rv.fine{background:rgba(77,159,255,.16)}
+.bd-rv.plain{background:var(--surface2);color:var(--muted)}
+.bd-adv.miss{border-color:rgba(255,181,71,.45)}.bd-adv.bad{border-color:rgba(255,92,92,.5)}.bd-adv.ok{border-color:rgba(46,212,122,.45)}
+.bd-acts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:9px}
+.bd-acts .lot-cp,.bd-acts .bd-go2{margin:0;min-height:36px;display:flex;align-items:center;justify-content:center;font-size:12px;border-radius:10px}
+.bd-acts .lot-cp:only-child{grid-column:1/-1}
+.bd-go2{background:rgba(77,159,255,.16);border:1.5px solid rgba(77,159,255,.45);color:var(--t2);font-weight:800;text-decoration:none}
+.bd-go2:active{background:rgba(77,159,255,.32)}
+@media(min-width:768px){#cards[data-tab="bid"]{max-width:760px;margin-left:auto;margin-right:auto}}
 </style>
 </head>
 <body>
@@ -1000,8 +1069,8 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 36;
-const APP_VER_DATE = '2026-12-14';
+const APP_VER = 37;
+const APP_VER_DATE = '2026-12-15';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
 function toHalfWidthNum(s){ return (s||'').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，､、]/g,','); }
@@ -1352,7 +1421,7 @@ function render() {
       <div class="card-header">
         ${candThumb(c)}
         <div class="card-title">
-          <div class="card-name">${c.name}${endBadge}${newTagBadge(c.name,c.rank)}${rotBadge(c.name)}${skipRotWarn(candStableId(c))}</div>
+          <div class="card-name">${lotPill(_aucid)}${c.name}${endBadge}${newTagBadge(c.name,c.rank)}${rotBadge(c.name)}${skipRotWarn(candStableId(c))}</div>
           <div class="card-model">${c.brand} / ${c.model}</div>
         </div>
         <div class="card-rank">ランク${c.rank}</div>
@@ -1406,7 +1475,7 @@ function render() {
             <button class="iv-judge-btn undo" onclick="candUndo('${ck}')">↩ 戻す</button>
           </div>`
           :`<div class="iv-judge-row"><button class="iv-judge-btn ended done" disabled>🔚 終了（処理済み）</button></div>${resultBlock('cand',ck)}`)}
-        ${(_aucid||c.model)?`<div class="ins-itemno"><span class="lbl">${_aucid?'オークションID':'型番'}</span><span class="no">${_aucid||c.model}</span></div>`:''}
+        ${(_aucid||c.model)?`<div class="ins-itemno"><span class="lbl">${_aucid?'オークションID':'型番'}</span><span class="no" data-c="${lotEsc(_aucid||c.model)}" onclick="lotCopy(event,this.dataset.c)">${_aucid||c.model}</span>${_aucid?lotTitleBtn(_aucid,c.name):''}</div>`:''}
       </div>
     </div>`;
   }).join('');
@@ -2173,6 +2242,26 @@ function copyEco(word) {
     fallbackCopy(word, done);
   }
 }
+// ===== 🏷 ロット番号（2026-12-15 シンバさん「商品タイトルにどのロットかわかるやつ…コピペの時に困る」）=====
+// 題名の頭に番号の札を付ける。札をタップ＝番号だけコピー。「題名コピー」＝「番号 題名」をコピー。
+const lotEsc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function lotCopy(ev,text){
+  if(ev){ ev.stopPropagation(); ev.preventDefault(); }
+  text=String(text||'').trim(); if(!text) return;
+  const done=()=>showToast('コピーしました: '+(text.length>40?text.slice(0,40)+'…':text));
+  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done).catch(()=>fallbackCopy(text,done));
+  else fallbackCopy(text,done);
+}
+// 題名の頭に置く番号の札（タップで番号をコピー）。nameRaw は題名コピー用のプレーンな題名
+function lotPill(id){
+  if(!id) return '';
+  return `<span class="lot-pill" role="button" tabindex="0" data-c="${lotEsc(id)}" onclick="lotCopy(event,this.dataset.c)" title="タップで番号をコピー">${lotEsc(id)}</span>`;
+}
+function lotTitleBtn(id,nameRaw){
+  if(!id) return '';
+  const t=String(id)+' '+String(nameRaw||'').replace(/<[^>]*>/g,'').trim();
+  return `<button type="button" class="lot-cp" data-c="${lotEsc(t)}" onclick="lotCopy(event,this.dataset.c)">題名コピー</button>`;
+}
 function fallbackCopy(text, cb) {
   const ta = document.createElement('textarea');
   ta.value = text;
@@ -2724,7 +2813,7 @@ function showSkipReport(){
     ${tags.map(([t,list])=>`
       <div class="skip-sec">
         <div class="skip-sec-hd"><span class="skip-sec-lbl">${SKIP_TAG_LABEL[t]||t}</span><span class="skip-sec-n">${list.length}件</span></div>
-        ${list.map(s=>`<div class="skip-row"><span class="skip-src ${s.src==='下見'?'ins':'cand'}">${s.src}</span><span class="skip-name">${s.name||('<span style="color:var(--muted2)">(商品名なし) '+s.key+'</span>')}</span>${s.brand?`<span class="skip-brand">${s.brand}</span>`:''}</div>`).join('')}
+        ${list.map(s=>`<div class="skip-row"><span class="skip-src ${s.src==='下見'?'ins':'cand'}">${s.src}</span><span class="skip-name">${s.src==='下見'?lotPill(s.key):''}${s.name||('<span style="color:var(--muted2)">(商品名なし) '+s.key+'</span>')}</span>${s.brand?`<span class="skip-brand">${s.brand}</span>`:''}</div>`).join('')}
       </div>`).join('')}`;
 }
 
@@ -3161,7 +3250,7 @@ function renderInspect(){
           ${it.premium_flag?`<span class="tier-band-flag prem">⭐特上</span>`:(it.tier_band&&it.tier_band!=='その他'?`<span class="tier-band-flag ${it.tier_band==='特上5-9万'?'p59':(it.tier_band==='除外10万超'?'ex':'ax')}">${it.tier_band}</span>`:'')}
           <span class="iv-card-cat">${ngBadge}${it.brand||''}${it.category?' / '+it.category:''}</span>
         </div>
-        <div class="iv-name">${insThumb(it)}${it.name||''}${it.rank?` <span style="font-size:10px;color:var(--muted)">[${it.rank}]</span>`:''}${newTagBadge(it.name,it.rank)}${rotBadge(it.name)}${skipRotWarn('i:'+it.item_no)}</div>
+        <div class="iv-name">${insThumb(it)}${lotPill(it.item_no)}${it.name||''}${it.rank?` <span style="font-size:10px;color:var(--muted)">[${it.rank}]</span>`:''}${newTagBadge(it.name,it.rank)}${rotBadge(it.name)}${skipRotWarn('i:'+it.item_no)}</div>
         ${perfBadge}${sniperBadge(it)}
         <div class="iv-rows">
           <div class="iv-row"><span class="iv-rl">現在価格</span><span class="iv-rv">${it.current_price?'¥'+(+it.current_price).toLocaleString('ja-JP'):'—'}</span></div>
@@ -3214,7 +3303,7 @@ function renderInspect(){
           </div>`
           :`<div class="iv-judge-row"><button class="iv-judge-btn ended done" disabled>🔚 終了（処理済み）</button></div>${resultBlock('ins',it.item_no)}`)
         ):''}
-        ${it.item_no?`<div class="ins-itemno"><span class="lbl">商品番号</span><span class="no">${it.item_no}</span></div>`:''}
+        ${it.item_no?`<div class="ins-itemno"><span class="lbl">商品番号</span><span class="no" data-c="${lotEsc(it.item_no)}" onclick="lotCopy(event,this.dataset.c)">${it.item_no}</span>${lotTitleBtn(it.item_no,it.name)}</div>`:''}
         ${_ecoViewURL?`<a class="iv-merc" style="background:#1558b0" href="${_ecoViewURL}" target="_blank" rel="noopener">🔭 商品ページへ直行<span style="font-size:9px;font-weight:500;margin-left:4px;opacity:.8">EcoAuc下見</span></a>${_ecoSearchURL?`<a class="iv-merc-sub" href="${_ecoSearchURL}" target="_blank" rel="noopener">🔍 検索で開く（番号 ${it.product_no||it.item_no}）</a>`:''}`:(_ecoSearchURL?`<a class="iv-merc" style="background:#1558b0" href="${_ecoSearchURL}" target="_blank" rel="noopener">🔍 EcoAuc下見で探す<span style="font-size:9px;font-weight:500;margin-left:4px;opacity:.8">番号 ${it.product_no||it.item_no}</span></a>`:`<span class="iv-merc disabled">URL無し</span>`)}
       </div>`;
     }).join(''):`<div class="empty">${insStatusFilter==='pending'?'✅ 未判断の商品はありません<br><span style="font-size:11px;color:var(--muted2)">全てGO/見送り済み。お疲れさまです</span>':(insStatusFilter==='bidding'?'入札中（GO済）の商品はありません':'処理済み（見送り・終了）の商品はありません')}</div>`}`;
@@ -3330,23 +3419,25 @@ async function showBid(force){
   const d=await loadBidBoard(force);
   const P=d.platforms||{};
   bdRsvPendClean(d); bdRsvPollStart();
-  const seg=`<div class="bd-seg"><button class="${bdView==='targets'?'on':''}" onclick="bdView='targets';showBid()">入札対象</button><button class="${bdView==='reserve'?'on':''}" onclick="bdView='reserve';showBid()">予約</button><button class="${bdView==='results'?'on':''}" onclick="bdView='results';showBid()">入札の結果</button></div>`;
+  const seg=`<div class="bd-seg"><button class="${bdView==='targets'?'on':''}" onclick="bdView='targets';showBid()">入札対象</button><button class="${bdView==='ended'?'on':''}" onclick="bdView='ended';showBid()">終了</button><button class="${bdView==='reserve'?'on':''}" onclick="bdView='reserve';showBid()">予約</button><button class="${bdView==='results'?'on':''}" onclick="bdView='results';showBid()">入札の結果</button></div>`;
   const hd=`<div class="bd-hd"><span class="bd-title">🔨 入札（業者オークション）</span><span class="bd-meta">${fresh(d.updated_at)}更新 ${bdEsc(d.updated_at||'')} <span style="color:var(--t2);cursor:pointer;font-weight:700" onclick="showBid(true)">↻</span> <span style="color:var(--t2);cursor:pointer;font-weight:700;font-size:15px" onclick="bdRsvSettings()" title="予約の設定">⚙</span></span></div>`;
-  const list=bdView==='targets'?(d.upcoming||[]):bdView==='reserve'?bdRsvItems(d).map(o=>o.x):(d.results||[]);
-  const cnt=p=>list.filter(x=>x.platform===p&&(bdView==='results'||bdView==='reserve'||bdShowAll||['go','maybe','low'].includes(x.verdict)||x.reserve)).length;
+  const list=bdView==='targets'?(d.upcoming||[]).filter(x=>!x.ended):bdView==='ended'?bdEndedList(d):bdView==='reserve'?bdRsvItems(d).map(o=>o.x):(d.results||[]);
+  const cnt=p=>list.filter(x=>x.platform===p&&(bdView==='results'||bdView==='reserve'||bdView==='ended'||bdShowAll||['go','maybe','low'].includes(x.verdict)||x.reserve)).length;
   const chips=[`<div class="bd-plat ${bdPlat==='all'?'on':''}" onclick="bdPlat='all';showBid()"><div class="n">すべて</div><div class="s">${list.length}件</div></div>`]
     .concat(Object.keys(BD_PLAT_SHORT).map(p=>{
       const s=P[p]||{}; const n=cnt(p);
-      const sub=bdView==='targets'?(s.next_end?bdLeft(s.next_end)[0].replace(' 締切','').replace(/（.）/,' '):'予定なし'):bdView==='reserve'?(list.filter(x=>x.platform===p&&['enabled','notified'].includes((bdRsvOf(x)||{}).status)).length+'件有効'):(`${s.won||0}勝${s.lost||0}負`);
+      const sub=bdView==='targets'?(s.next_end?bdLeft(s.next_end)[0].replace(' 締切','').replace(/（.）/,' '):'予定なし'):bdView==='ended'?(list.filter(x=>x.platform===p&&x.review).length+'件 落札額あり'):bdView==='reserve'?(list.filter(x=>x.platform===p&&['enabled','notified'].includes((bdRsvOf(x)||{}).status)).length+'件有効'):(`${s.won||0}勝${s.lost||0}負`);
       return `<div class="bd-plat ${bdPlat===p?'on':''} ${n?'':'zero'}" onclick="bdPlat='${p}';showBid()"><div class="n">${BD_PLAT_SHORT[p]} ${n||''}</div><div class="s">${bdEsc(sub)}</div></div>`;
     })).join('');
-  main.innerHTML=hd+seg+`<div class="bd-plats">${chips}</div>`+(bdView==='targets'?bdTargetsHtml(d):bdView==='reserve'?bdReserveHtml(d):bdResultsHtml(d));
+  main.innerHTML=hd+seg+`<div class="bd-plats">${chips}</div>`+(bdView==='targets'?bdTargetsHtml(d):bdView==='ended'?bdEndedHtml(d):bdView==='reserve'?bdReserveHtml(d):bdResultsHtml(d));
 }
 function bdTargetsHtml(d){
-  let xs=(d.upcoming||[]).filter(x=>bdPlat==='all'||x.platform===bdPlat);
+  const nEnded=(d.upcoming||[]).filter(x=>x.ended&&(bdPlat==='all'||x.platform===bdPlat)).length;
+  const endLink=nEnded?`<div class="bd-endlink" onclick="bdView='ended';showBid();window.scrollTo(0,0)">締切を過ぎた品 ${nEnded}件は「終了」へ移しました ›</div>`:'';
+  let xs=(d.upcoming||[]).filter(x=>!x.ended&&(bdPlat==='all'||x.platform===bdPlat));
   const hidden=xs.filter(x=>!['go','maybe','low'].includes(x.verdict)&&!bdRsvOf(x)).length;
   if(!bdShowAll) xs=xs.filter(x=>['go','maybe','low'].includes(x.verdict)||bdRsvOf(x));
-  const tog=`<label class="bd-toggle"><input type="checkbox" ${bdShowAll?'checked':''} onchange="bdShowAll=this.checked;showBid()">見送り・見張りだけの品も出す（${hidden}件）</label>`;
+  const tog=endLink+`<label class="bd-toggle"><input type="checkbox" ${bdShowAll?'checked':''} onchange="bdShowAll=this.checked;showBid()">見送り・見張りだけの品も出す（${hidden}件）</label>`;
   if(!xs.length) return tog+`<div class="empty">この仕入れ先の入札対象はいまありません</div>`;
   // オークションごとにまとめ、その中を締切日ごとに分ける。オークションは次の締切が近い順（終わって結果待ちだけの所は下）
   const order={go:0,maybe:1,low:2,watch:3,skip:4};
@@ -3407,8 +3498,18 @@ function bdCard(x){
   }
   const sold=x.sold_median!=null?`売切の中央 <b>${bdYen(x.sold_median)}</b>（${bdEsc(x.sold_window||'')}${x.sold_count!=null?x.sold_count+'件':''}${x.days_to_sell!=null?'・売れるまで'+x.days_to_sell+'日':''}）`:(x.sold_count===0?'売切 0件':'');
   const uns=x.unsold_min!=null?`売れ残りの最安 <b>${bdYen(x.unsold_min)}</b>${x.unsold_note?'（'+bdEsc(x.unsold_note)+'）':''}`:(x.unsold_note?bdEsc(x.unsold_note):'');
-  const tcCap=bdCashCap(x); const tc=x.total_cost!=null?`仕入総額 <b>${bdYen(x.total_cost)}</b>${x.total_cost>tcCap?` <span class="bd-ng">枠${bdYen(tcCap)}超え</span>`:''}`:'';
-  const line=[tc,x.bid_plan!=null?`入札の案 <b>${bdYen(x.bid_plan)}</b>`:''].filter(Boolean).join('・');
+  const tcCap=bdCashCap(x);
+  // オークファンの「ページ内価格」の表のように、相場の数字を左に名前・右に金額で並べる
+  const soldV=x.sold_median!=null?`<b>${bdYen(x.sold_median)}</b><span class="s">${bdEsc(x.sold_window||'')}${x.sold_count!=null?x.sold_count+'件':''}${x.days_to_sell!=null?'・売れるまで'+x.days_to_sell+'日':''}</span>`:(x.sold_count===0?'<b>0件</b>':'');
+  const unsV=x.unsold_min!=null?`<b>${bdYen(x.unsold_min)}</b>${x.unsold_note?`<span class="s">${bdEsc(x.unsold_note)}</span>`:''}`:(x.unsold_note?`<span class="s">${bdEsc(x.unsold_note)}</span>`:'');
+  const tblRows=[
+    x.total_cost!=null?['仕入総額',`<b>${bdYen(x.total_cost)}</b>${x.total_cost>tcCap?` <span class="bd-ng">枠${bdYen(tcCap)}超え</span>`:''}`]:null,
+    x.bid_plan!=null?['入札の案',`<b>${bdYen(x.bid_plan)}</b>`]:null,
+    soldV?[x.sold_median!=null?'売切の中央':'売切',soldV]:null,
+    unsV?['売れ残りの最安',unsV]:null,
+  ].filter(Boolean);
+  const tbl=tblRows.length?`<div class="bd-tbl">${tblRows.map(([k,v])=>`<div class="tr"><span class="tk">${k}</span><span class="tv">${v}</span></div>`).join('')}</div>`:'';
+  const pill=cur!=null?['今',cur]:(x.start_price!=null?['開始',x.start_price]:null);
   const more=[
     x.private?['予想落札と根拠','スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Macの入札リストのファイルにあります）']:['予想落札と根拠',x.pred_hammer||'まだ出していない'],
     x.verdict_text?['判定',x.verdict_text]:null,
@@ -3424,10 +3525,10 @@ function bdCard(x){
   const calc=x.sale_price?`<div class="bd-calc"><span style="font-size:11px;color:var(--muted);font-weight:700">落札額で計算</span><input type="number" inputmode="numeric" placeholder="${x.cap||''}" oninput="bdCalc(this,'${key}')"><span class="o" id="bdc-${key}">仕入総額と利益が出ます</span></div>`:'';
   const link='';
   return `<div class="bd-card v-${v[1]}" id="bdk-${key}">
-    <div class="bd-top">${img?`<img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.style.display='none'">`:''}
-      <div style="min-width:0;flex:1"><div class="bd-name">${bdEsc(x.name)}</div>
-      <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span>${(b=>b?`<span class="bd-bst ${b[0]}">${bdEsc(b[1])}</span>`:'')(bdBidState(x))}<span>${bdEsc(x.lot)}</span>${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div>
-      ${x.url?`<a class="bd-go" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>商品ページ</a>`:''}</div>
+    <div class="bd-top">${img?`<div class="bd-imgw"><img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.parentNode.style.display='none'">${pill?`<span class="bd-imgp">${bdYen(pill[1])}</span>`:''}</div>`:''}
+      <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot)}${bdEsc(x.name)}</div>
+      <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span>${(b=>b?`<span class="bd-bst ${b[0]}">${bdEsc(b[1])}</span>`:'')(bdBidState(x))}${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div></div>
+    <div class="bd-acts">${lotTitleBtn(x.lot,x.name)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
     <div class="bd-nums">
       <div class="bd-num cap"><div class="k">指値（上限）</div><div class="v">${bdYen(x.cap)}</div></div>
       <div class="bd-num"><div class="k">想定売値</div><div class="v">${bdYen(x.sale_price)}</div></div>
@@ -3435,9 +3536,7 @@ function bdCard(x){
     </div>
     ${now}
     ${bdRsvBand(x)}
-    ${line?`<div class="bd-line">${line}</div>`:''}
-    ${sold?`<div class="bd-line">${sold}</div>`:''}
-    ${uns?`<div class="bd-line">${uns}</div>`:''}
+    ${tbl}
     <div class="bd-exp" onclick="this.closest('.bd-card').classList.toggle('open')">くわしく・計算 ▾</div>
     <div class="bd-more">${more}${calc}${link}</div>
   </div>`;
@@ -3449,6 +3548,75 @@ function bdCalc(inp,key){
   const t=bdTotal(p,h,x.genre,(x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0)))), pf=bdProfit(x,h);
   o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${pf<4000?'（¥4,000未満）':''}`;
 }
+// ===== 🏁 終了（2026-12-15 シンバさん「終了したら終了の項目へ移動。その商品の落札価格がわかればそれも。乖離の価格から改善があればそれも」）
+// data/bid_board.json の ended（bid_board.py build が作る・締切から14日）。古いデータで ended が無い時は、upcoming の終わった品を出す
+function bdEndedList(d){ return d.ended||(d.upcoming||[]).filter(x=>x.ended); }
+const BD_RV_CLS={'取れた':'ok','取れたはず':'miss','惜しい':'near','見立て違い':'bad','見送りで正解':'fine','指値が低い':'miss','落札額だけ':'plain'};
+function bdEndCard(x){
+  const r=x.result||{}, rv=x.review||null, o=r.outcome;
+  const img=x.photo?x.photo:(x.platform==='ecoauc'&&x.lot?THUMB_BASE+'e_'+x.lot+'.jpg':'');
+  const mine=r.my_bid!=null?r.my_bid:x.my_bid;
+  const OUT={won:['✅ 落札','won'],lost:['❌ 競り負け','lost'],ryuusatsu:['🔁 流札','ryuusatsu']};
+  const ob=OUT[o]||(mine!=null?['⏳ 結果待ち','pending']:['入札なし','pending']);
+  const rows=[];
+  if(rv){
+    rows.push(['落札額',`<b>${bdYen(rv.hammer)}</b>${x.platform==='yahoo'?'<span class="s">税抜</span>':''}`]);
+    if(x.cap!=null) rows.push(['指値との差',`<b class="${rv.gap>0?'bd-ng':'bd-ok'}">${rv.gap>0?'+':'−'}${bdYen(Math.abs(rv.gap))}</b><span class="s">指値 ${bdYen(x.cap)}</span>`]);
+    if(x.sale_price) rows.push(['想定売値',`<b>${bdYen(x.sale_price)}</b>${rv.ratio!=null?`<span class="s">落札は売値の${Math.round(rv.ratio*100)}%</span>`:''}`]);
+    if(rv.profit_at_hammer!=null) rows.push(['落札額で買った時の利益',`<b style="color:${rv.profit_at_hammer<4000?'var(--alert)':'var(--profit)'}">${rv.profit_at_hammer<0?'−':''}${bdYen(Math.abs(rv.profit_at_hammer))}</b>`]);
+  } else {
+    if(x.cap!=null) rows.push(['指値',`<b>${bdYen(x.cap)}</b>`]);
+    if(x.sale_price) rows.push(['想定売値',`<b>${bdYen(x.sale_price)}</b>`]);
+  }
+  if(mine!=null) rows.push(['自分の入札',`<b>${bdYen(mine)}</b>`]);
+  const tbl=rows.length?`<div class="bd-tbl">${rows.map(([k,v])=>`<div class="tr"><span class="tk">${k}</span><span class="tv">${v}</span></div>`).join('')}</div>`:'';
+  const adv=rv?`<div class="bd-adv ${BD_RV_CLS[rv.label]||'plain'}"><span class="lb">${bdEsc(rv.label)}</span>${bdEsc(rv.advice)}</div>`
+    :x.private?`<div class="bd-adv plain">スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Mac のファイルにあります）</div>`
+    :`<div class="bd-adv plain">落札額はまだ記録されていません</div>`;
+  const dt=x.end_time?bdJst(x.end_time):'';
+  return `<div class="bd-card bd-endc">
+    <div class="bd-top">${img?`<div class="bd-imgw"><img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.parentNode.style.display='none'">${rv?`<span class="bd-imgp">${bdYen(rv.hammer)}</span>`:''}</div>`:''}
+      <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot)}${bdEsc(x.name)}</div>
+      <div class="bd-sub"><span class="bd-out ${ob[1]}">${ob[0]}</span>${rv?`<span class="bd-rv ${BD_RV_CLS[rv.label]||'plain'}">${bdEsc(rv.label)}</span>`:''}<span>${bdEsc(dt)} 締切</span></div></div></div>
+    ${tbl}${adv}
+    <div class="bd-acts">${lotTitleBtn(x.lot,x.name)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
+  </div>`;
+}
+function bdEndedHtml(d){
+  const xs=bdEndedList(d).filter(x=>bdPlat==='all'||x.platform===bdPlat);
+  const rv=xs.filter(x=>x.review);
+  const n=l=>rv.filter(x=>x.review.label===l).length;
+  const sum=`<div class="bd-res-sum">
+    <div class="bt-card"><div class="bt-k">終わった品</div><div class="bt-v">${xs.length}件</div><div class="bt-sub">落札額あり ${rv.length}件・14日分</div></div>
+    <div class="bt-card hl"><div class="bt-k">取れたはず・惜しい</div><div class="bt-v">${n('取れたはず')+n('惜しい')}件</div><div class="bt-sub">指値まで入れれば・あと少し</div></div>
+    <div class="bt-card"><div class="bt-k">見立て違い</div><div class="bt-v">${n('見立て違い')}件</div><div class="bt-sub">落札が売値の1.5倍以上</div></div></div>`;
+  if(!xs.length) return sum+'<div class="empty">この仕入れ先の終わった品はありません</div>';
+  const byPlat={};
+  xs.forEach(x=>{(byPlat[x.platform]=byPlat[x.platform]||[]).push(x);});
+  return sum+Object.keys(BD_PLAT_SHORT).filter(p=>byPlat[p]).map(p=>{
+    const g=byPlat[p];
+    const groups={};
+    g.forEach(x=>{const k=String(x.end_time||'').slice(0,10); (groups[k]=groups[k]||[]).push(x);});
+    return `<div class="bd-ph"><span class="t">${bdEsc((d.platforms[p]||{}).label||BD_PLAT_SHORT[p])} ${g.length}件</span><span class="c">落札額あり ${g.filter(x=>x.review).length}件</span></div>`
+      +Object.entries(groups).sort((a,b)=>b[0].localeCompare(a[0])).map(([k,gg])=>{
+        gg.sort((a,b)=>(b.review?1:0)-(a.review?1:0)||String(b.end_time).localeCompare(String(a.end_time)));
+        return `<div class="bd-ev"><span class="t">${bdEsc(k.slice(5).replace('-','/'))} 締切<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${gg.length}件・落札額あり ${gg.filter(x=>x.review).length}件</span></span></div>`+gg.map(bdEndCard).join('');
+      }).join('');
+  }).join('')+`<div class="bd-note">落札額で買った時の利益＝想定売値×0.9−送料¥700−仕入総額。ヤフオクの落札額は税抜で、仕入総額には税を足しています。</div>`;
+}
+// 即時反映: 入札タブを開いている間、1分ごとにデータの更新時刻を見て、新しくなっていたら描き直す（入力中・小窓を開いている時は待つ）
+async function bdAutoRefresh(){
+  const t=document.querySelector('.app')&&document.querySelector('.app').dataset.tab;
+  if(t!=='bid'||document.hidden||!bidBoard) return;
+  const ov=document.getElementById('rsv-ov'); if(ov&&ov.classList.contains('on')) return;
+  const ae=document.activeElement; if(ae&&/INPUT|SELECT|TEXTAREA/.test(ae.tagName)) return;
+  try{
+    const r=await fetch('data/bid_board.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
+    const nd=await r.json();
+    if(nd&&nd.updated_at&&nd.updated_at!==bidBoard.updated_at){ const y=window.scrollY; bidBoard=nd; await showBid(); window.scrollTo(0,y); showToast('入札タブを最新にしました（'+nd.updated_at.slice(11)+' 更新）'); }
+  }catch(e){}
+}
+if(!window._bdAuto){ window._bdAuto=setInterval(bdAutoRefresh,60000); document.addEventListener('visibilitychange',()=>{ if(!document.hidden) bdAutoRefresh(); }); }
 function bdResultsHtml(d){
   const xs=(d.results||[]).filter(x=>bdPlat==='all'||x.platform===bdPlat);
   const won=xs.filter(x=>x.result.outcome==='won'), lost=xs.filter(x=>x.result.outcome==='lost');
@@ -3471,9 +3639,9 @@ function bdResultsHtml(d){
     const capVs=(o==='lost'&&r.final&&x.cap!=null)?(r.final>x.cap?`落札額は指値を${bdYen(r.final-x.cap)}上回った（指値で入れても負け）`:`指値まで入れていれば勝てた（指値−落札 ${bdYen(x.cap-r.final)}）`):'';
     const fin=x.private?'<span style="color:var(--muted2)">落札額は社内用</span>':`落札 <b>${bdYen(r.final)}</b>`;
     const dt=String(x.end_time||'').slice(5,10).replace('-','/');
-    return `<div class="bd-res"><div class="r1"><span class="bd-out ${o}">${OUT[o]||o}</span><span class="nm" style="flex:1">${bdEsc(x.name)}</span>${x.url?`<a class="bd-go res" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>開く</a>`:''}</div>
+    return `<div class="bd-res"><div class="r1"><span class="bd-out ${o}">${OUT[o]||o}</span><span class="nm" style="flex:1">${lotPill(x.lot)}${bdEsc(x.name)}</span>${x.url?`<a class="bd-go res" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>開く</a>`:''}</div>
       <div class="r2"><span>自分 <b>${bdYen(r.my_bid)}</b></span><span>${fin}</span>${diff}</div>
-      <div class="r3">${bdEsc(dt)} 締切・${bdEsc(x.lot)}${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
+      <div class="r3">${lotTitleBtn(x.lot,x.name)}${bdEsc(dt)} 締切${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
   };
   const byPlat={};
   xs.forEach(x=>{(byPlat[x.platform]=byPlat[x.platform]||[]).push(x);});
@@ -3835,8 +4003,8 @@ function bdReserveHtml(d){
     if(!['cancelled','firing','bid_placed','bid_manual'].includes(r.status)) b.push(`<button class="rsv-btn ng" onclick="bdRsvDo('cancel','${key}')" ${bdRsvKeyOk()?'':'disabled'}>取り消す</button>`);
     if(r.mode!=='auto'&&['enabled','notified'].includes(r.status)) b.push(`<button class="rsv-btn" onclick="bdRsvMarkBid('${key}')" ${bdRsvKeyOk()?'':'disabled'}>入れた</button>`);
     return `<div class="bd-card rsv-card ${bad?'bad':''}">
-      <div class="bd-top"><div style="min-width:0;flex:1"><div class="bd-name">${bdEsc(x.name||x.lot)}</div>
-        <div class="bd-sub"><span>${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)}</span><span>${bdEsc(x.lot)}</span></div></div>
+      <div class="bd-top"><div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot)}${bdEsc(x.name||'')}</div>
+        <div class="bd-sub"><span>${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)}</span>${lotTitleBtn(x.lot,x.name)}</div></div>
         ${x.url?`<a class="bd-go${bad?' rsv-go':''}" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>商品ページ</a>`:''}</div>
       <div class="rsv-grid"><div><span class="k">締切</span> ${bdEsc(when.replace(' 締切',''))} <span class="${cls==='soon'?'bd-ng':''}">${bdEsc(left)}</span></div>
         <div><span class="k">予約額</span> <b>${bdYen(r.amount)}</b>（${diff}）</div>
