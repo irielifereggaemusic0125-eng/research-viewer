@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 20:37",
+ "updated_at": "2026-12-15 04:58",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -85,11 +85,10 @@
   },
   "yahoo": {
    "label": "ヤフオク",
-   "upcoming": 30,
+   "upcoming": 31,
    "go": 11,
-   "next_end": "2026-12-14T21:00:00+09:00",
+   "next_end": "2026-12-15T05:25:59+09:00",
    "dates": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
@@ -1000,7 +999,7 @@
    "verdict": "maybe",
    "total_cost": 38710,
    "profit": 2710,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1034,7 +1033,7 @@
    "note": "12/13 上限（入札する額＝税抜きの落札額）は、仕入総額に消費税10%を足して出し直した（仕入総額＝落札額×1.1＋送料）。仕入総額 ¥58,550・利益 約¥6,040",
    "pred_hammer": "推定 ¥57,600。ヤフオク落札相場（180日・入札3件以上） にタイニーE CHプラス ドロップの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥72,000×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
    "tax_rate": 10,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1067,7 +1066,7 @@
    "tax_rate": 10,
    "total_cost": 45090,
    "profit": 4655,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1105,7 +1104,7 @@
    "total_cost": 65990,
    "cap_note": "週末ゴールドクーポン¥5,000引き（¥50,000以上・クレカ可・12/14 23:59まで・1回だけ）を使う前提。クーポンなしの上限は¥60,000",
    "tax_rate": 10,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1138,7 +1137,7 @@
    "cap_note": "12/13 上限（税抜きの落札額）を、仕入総額に消費税10%を足して出し直し（前は¥10,300）",
    "total_cost": 11430,
    "profit": 3080,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1175,7 +1174,7 @@
    "tax_rate": 10,
    "total_cost": 45090,
    "profit": 3710,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1209,7 +1208,7 @@
    "note": "12/13 上限（入札する額＝税抜きの落札額）は、仕入総額に消費税10%を足して出し直した（仕入総額＝落札額×1.1＋送料）。仕入総額 ¥52,280・利益 約¥6,010",
    "pred_hammer": "¥54,500〜61,000。ヤフオク落札相場（180日・入札3件以上） ローラー ペンダント2件 ¥54,500（10/24）・¥61,000（7/14）（レザーブレード付きかは未確認）　→ 上限が予想落札より低いので、勝てる見込みは低い",
    "tax_rate": 10,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1246,7 +1245,7 @@
    "tax_rate": 10,
    "total_cost": 45090,
    "profit": 3710,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1279,7 +1278,7 @@
    "pred_hammer": "推定 ¥64,000。ヤフオク落札相場（180日・入札3件以上） にベビーファット ドロップ ピアスの例なし。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥79,999×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
    "tax_rate": 10,
    "bid_plan": 58200,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1313,7 +1312,7 @@
    "note": "12/13 上限（入札する額＝税抜きの落札額）は、仕入総額に消費税10%を足して出し直した（仕入総額＝落札額×1.1＋送料）。仕入総額 ¥52,280・利益 約¥6,010",
    "pred_hammer": "推定 ¥52,000。ヤフオク落札相場（180日・入札3件以上） のヘアゴムは別の形が多く、同じ型は見つからない。過去のウォッチで終わった14件の落札額は、想定売値の中央80%（61〜122%）（¥65,000×80%）　→ 上限が予想落札より低いので、勝てる見込みは低い",
    "tax_rate": 10,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1343,7 +1342,7 @@
    "tax_rate": 10,
    "total_cost": 3180,
    "profit": 2870,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1373,7 +1372,7 @@
    "tax_rate": 10,
    "total_cost": 33430,
    "profit": 1150,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1406,7 +1405,7 @@
    "tax_rate": 10,
    "total_cost": 45090,
    "profit": 4655,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1443,6 +1442,41 @@
    "tax_rate": 10,
    "total_cost": 45090,
    "profit": 3710,
+   "ended": true
+  },
+  {
+   "platform": "yahoo",
+   "lot": "n1239348058",
+   "name": "小さく可愛いSV925マリアのペンダント SV925 ネックレス ペンダント チャーム 銀 送料無料 y1049",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1239348058",
+   "end_time": "2026-12-15T05:25:59+09:00",
+   "reserve": {
+    "amount": 3500,
+    "mode": "auto",
+    "lead_sec": 600,
+    "fire_at": "2026-12-15T05:15:59+09:00",
+    "notify_before_min": [
+     30
+    ],
+    "status": "enabled",
+    "code": "",
+    "status_text": "有効（12/15 05:15 に自動で入れる）",
+    "dry": true,
+    "login_ok": true,
+    "last_op": "clia39574a91f5c",
+    "updated_at": "2026-12-15T04:58:19+09:00",
+    "tax_rate": 0,
+    "enabled_at": "2026-12-15T04:58:19+09:00",
+    "ack": {
+     "over_cap": false,
+     "over_50k": false,
+     "no_cap": true
+    },
+    "manual_bid": null
+   },
+   "source": "bid_reservations.json",
+   "verdict": "watch",
+   "tax_rate": 0,
    "ended": false
   },
   {
@@ -2308,9 +2342,9 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T12:33:00+09:00",
-   "current_price": 0,
-   "current_at": "2026-12-14 16:37",
-   "bids": 0,
+   "current_price": 500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 1,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -2325,9 +2359,9 @@
    "rank": "AB",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T12:33:00+09:00",
-   "current_price": 0,
-   "current_at": "2026-12-14 16:37",
-   "bids": 0,
+   "current_price": 500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 1,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -2342,9 +2376,9 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T12:33:00+09:00",
-   "current_price": 0,
-   "current_at": "2026-12-14 16:37",
-   "bids": 0,
+   "current_price": 500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 1,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -2360,7 +2394,7 @@
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:04:00+09:00",
    "current_price": 0,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 0,
    "top": false,
    "watch_only": true,
@@ -2377,7 +2411,7 @@
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:04:00+09:00",
    "current_price": 0,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 0,
    "top": false,
    "watch_only": true,
@@ -2393,9 +2427,9 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:04:00+09:00",
-   "current_price": 1500,
-   "current_at": "2026-12-14 16:37",
-   "bids": 2,
+   "current_price": 146000,
+   "current_at": "2026-12-14 22:37",
+   "bids": 3,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -2438,7 +2472,7 @@
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:08:00+09:00",
    "current_price": 151500,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 2,
    "top": false,
    "watch_only": true,
@@ -2539,8 +2573,8 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:19:00+09:00",
-   "current_price": 12000,
-   "current_at": "2026-12-14 16:37",
+   "current_price": 18000,
+   "current_at": "2026-12-14 22:37",
    "bids": 2,
    "top": true,
    "watch_only": true,
@@ -2582,9 +2616,9 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:19:00+09:00",
-   "current_price": 500,
-   "current_at": "2026-12-14 16:37",
-   "bids": 1,
+   "current_price": 1000,
+   "current_at": "2026-12-14 22:37",
+   "bids": 2,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -2670,7 +2704,7 @@
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:19:00+09:00",
    "current_price": 500,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 1,
    "top": false,
    "watch_only": true,
@@ -2686,9 +2720,9 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:19:00+09:00",
-   "current_price": 500,
-   "current_at": "2026-12-14 16:37",
-   "bids": 1,
+   "current_price": 51500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 2,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -2703,9 +2737,9 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:19:00+09:00",
-   "current_price": 500,
-   "current_at": "2026-12-14 16:37",
-   "bids": 1,
+   "current_price": 6500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 2,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -2720,9 +2754,9 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:19:00+09:00",
-   "current_price": 500,
-   "current_at": "2026-12-14 16:37",
-   "bids": 1,
+   "current_price": 8500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 2,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -2738,7 +2772,7 @@
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:20:00+09:00",
    "current_price": 500,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 1,
    "top": true,
    "watch_only": true,
@@ -2780,7 +2814,7 @@
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T13:20:00+09:00",
    "current_price": 0,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 0,
    "top": false,
    "watch_only": true,
@@ -3282,9 +3316,9 @@
    "rank": "B",
    "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
    "end_time": "2026-12-17T15:29:00+09:00",
-   "current_price": 268500,
-   "current_at": "2026-12-14 16:37",
-   "bids": 1,
+   "current_price": 270500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 2,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -3501,7 +3535,7 @@
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:07:00+09:00",
    "current_price": 0,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 0,
    "top": false,
    "watch_only": true,
@@ -3641,9 +3675,9 @@
    "rank": "B",
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:09:00+09:00",
-   "current_price": 500,
-   "current_at": "2026-12-14 16:37",
-   "bids": 1,
+   "current_price": 12500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 2,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -3713,7 +3747,7 @@
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:14:00+09:00",
    "current_price": 500,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 1,
    "top": false,
    "watch_only": true,
@@ -3730,7 +3764,7 @@
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:14:00+09:00",
    "current_price": 500,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 1,
    "top": false,
    "watch_only": true,
@@ -3747,7 +3781,7 @@
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:14:00+09:00",
    "current_price": 500,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 1,
    "top": false,
    "watch_only": true,
@@ -3763,9 +3797,9 @@
    "rank": "B",
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:21:00+09:00",
-   "current_price": 0,
-   "current_at": "2026-12-14 16:37",
-   "bids": 0,
+   "current_price": 500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 1,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -3796,9 +3830,9 @@
    "rank": "B",
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:21:00+09:00",
-   "current_price": 0,
-   "current_at": "2026-12-14 16:37",
-   "bids": 0,
+   "current_price": 500,
+   "current_at": "2026-12-14 22:37",
+   "bids": 1,
    "top": false,
    "watch_only": true,
    "source": "daikichi_watch.json",
@@ -3814,7 +3848,7 @@
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:21:00+09:00",
    "current_price": 0,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 0,
    "top": false,
    "watch_only": true,
@@ -3831,7 +3865,7 @@
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:21:00+09:00",
    "current_price": 3500,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 2,
    "top": false,
    "watch_only": true,
@@ -3848,7 +3882,7 @@
    "event": "12月18日 新宿 時計,ブランド大会 【 第206回 】",
    "end_time": "2026-12-18T13:22:00+09:00",
    "current_price": 0,
-   "current_at": "2026-12-14 16:37",
+   "current_at": "2026-12-14 22:37",
    "bids": 0,
    "top": false,
    "watch_only": true,
@@ -6151,6 +6185,6 @@
   ],
   "stop_all": false,
   "stop_file": false,
-  "ledger_updated_at": "2026-12-12 08:17"
+  "ledger_updated_at": "2026-12-15 04:58"
  }
 }
