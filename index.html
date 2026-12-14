@@ -993,10 +993,9 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 <!-- 底部ナビ（常時表示5＋その他） -->
 <div class="bottom-nav">
   <div class="nav-btn active" data-tab="bid" onclick="setTab('bid')"><span class="nav-icon">🔨</span>入札</div>
-  <div class="nav-btn" data-tab="list" onclick="setTab('list')"><span class="nav-icon">📋</span>候補</div>
-  <div class="nav-btn" data-tab="inspect" onclick="setTab('inspect')"><span class="nav-icon">🔭</span>下見</div>
   <div class="nav-btn" data-tab="inventory" onclick="setTab('inventory')"><span class="nav-icon">📦</span>在庫</div>
   <div class="nav-btn" data-tab="lottery" onclick="setTab('lottery')"><span class="nav-icon">🎯</span>抽選</div>
+  <a class="nav-btn" href="studio.html" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><span class="nav-icon">🎨</span>スタジオ</a>
   <div class="nav-btn" id="nav-more" onclick="toggleMoreMenu(event)"><span class="nav-icon">⋯</span>その他</div>
 </div>
 <!-- 「その他」メニュー（たまに使うタブ・タップで展開） -->
@@ -1010,7 +1009,6 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
   <div class="more-item" onclick="pickMore('skiplog')"><span>📊</span> 見送り集計</div>
   <div class="more-item" onclick="pickMore('bidtrack')"><span>📋</span> 入札追跡・乖離</div>
   <div class="more-item" onclick="pickMore('help')"><span>ℹ️</span> 使い方</div>
-  <a class="more-item" href="studio.html" target="_blank" rel="noopener" onclick="closeMoreMenu()"><span>🎨</span> スタジオ</a>
   <a class="more-item" href="profit_calculator.html" target="_blank" rel="noopener" onclick="closeMoreMenu()"><span>💰</span> 利益計算</a>
 </div>
 <div class="more-backdrop" id="more-backdrop" onclick="closeMoreMenu()"></div>
