@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 05:15",
+ "updated_at": "2026-12-15 05:16",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -1547,13 +1547,13 @@
     "notify_before_min": [
      30
     ],
-    "status": "enabled",
+    "status": "dry_ok",
     "code": "",
-    "status_text": "有効（12/15 05:15 に自動で入れる）",
+    "status_text": "試し済み",
     "dry": true,
     "login_ok": true,
     "last_op": "clia39574a91f5c",
-    "updated_at": "2026-12-15T04:58:19+09:00",
+    "updated_at": "2026-12-15T05:16:03+09:00",
     "tax_rate": 0,
     "enabled_at": "2026-12-15T04:58:19+09:00",
     "ack": {
@@ -10026,6 +10026,6 @@
   ],
   "stop_all": false,
   "stop_file": false,
-  "ledger_updated_at": "2026-12-15 05:00"
+  "ledger_updated_at": "2026-12-15 05:16"
  }
 }
