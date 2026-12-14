@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 20:05",
+ "updated_at": "2026-12-14 20:37",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -9,7 +9,7 @@
  "platforms": {
   "ecoauc": {
    "label": "エコオク",
-   "upcoming": 31,
+   "upcoming": 32,
    "go": 3,
    "next_end": "2026-12-15T10:00:00+09:00",
    "dates": [
@@ -1475,6 +1475,25 @@
    "tax_rate": 10,
    "total_cost": 21770,
    "url": "https://auctions.yahoo.co.jp/jp/auction/v1228865575",
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14466_0060",
+   "name": "グッチ ワイド チェーンモチーフ リング SV（内径約1.8cm・B・傷と打痕）",
+   "end_time": "2026-12-15T10:00:00+09:00",
+   "verdict": "low",
+   "cap": 2000,
+   "sale_price": 9000,
+   "pred_hammer": "推定 ¥4,000〜6,000（同じ型の相場表は見ていない）",
+   "sale_basis": "メルカリ個人 ワイドリング 40日10件・90日中央¥13,000。やや傷の売切 ¥8,400〜12,000 から傷込み¥9,000",
+   "verdict_text": "⬜ 勝てる見込みが低い。上限¥2,000（仕入総額¥4,250・利益¥3,150）",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11168799/Auctions/inspect",
+   "key": "ecoauc:14466_0060:2026-12-15",
+   "added_at": "2026-12-14 20:37",
+   "updated_at": "2026-12-14 20:37",
+   "total_cost": 4250,
+   "profit": 3150,
    "ended": false
   },
   {
