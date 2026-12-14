@@ -1001,6 +1001,7 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 <!-- 「その他」メニュー（たまに使うタブ・タップで展開） -->
 <div class="more-menu" id="more-menu">
   <div class="more-hd">その他のタブ</div>
+  <div class="more-item" onclick="pickMore('sources')"><span>📊</span> 仕入れ先ごとの落札</div>
   <div class="more-item" onclick="pickMore('words')"><span>🔍</span> ワード</div>
   <div class="more-item" onclick="pickMore('kaitori')"><span>💴</span> 買取（ルデヤ巡回）</div>
   <div class="more-item" onclick="pickMore('receipts')"><span>🧾</span> 領収書</div>
@@ -1702,11 +1703,38 @@ function buildItemLinks(c){
 }
 
 // ② その他メニュー（たまに使うタブ）
-const MORE_TABS=['words','kaitori','receipts','artifacts','archive','help','skiplog','bidtrack'];
+const MORE_TABS=['sources','words','kaitori','receipts','artifacts','archive','help','skiplog','bidtrack'];
 function toggleMoreMenu(e){ if(e)e.stopPropagation(); const m=document.getElementById('more-menu'),b=document.getElementById('more-backdrop'); const open=m.classList.toggle('open'); b.classList.toggle('open',open); }
 function closeMoreMenu(){ document.getElementById('more-menu').classList.remove('open'); document.getElementById('more-backdrop').classList.remove('open'); }
 function pickMore(tab){ closeMoreMenu(); setTab(tab); }
 
+// ---- 仕入れ先ごとの落札（data/source_wins.json・source_wins.py が管理表から作る）
+async function showSources(){
+  const el=document.getElementById('cards');
+  el.innerHTML='<div class="empty">読み込み中…</div>';
+  let d;
+  try{ d=await (await fetch('data/source_wins.json?t='+Date.now())).json(); }catch(e){ el.innerHTML='<div class="empty">仕入れ先のデータが読めません</div>'; return; }
+  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const yen=n=>'¥'+Number(n||0).toLocaleString();
+  const bars=(rows,max)=>rows.map(([k,v,sub])=>`<div style="display:flex;align-items:center;gap:8px;margin:6px 0">
+      <div style="width:8.6em;flex:none;font-size:12.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(k)}</div>
+      <div style="flex:1;min-width:0;background:var(--surface2,#2a2a2a);border-radius:6px;height:18px;position:relative">
+        <div style="width:${max?Math.max(v?4:0,100*v/max):0}%;height:100%;border-radius:6px;background:${v?'#2f9e6e':'transparent'}"></div></div>
+      <div style="width:6.5em;flex:none;text-align:right;font-size:13px;font-variant-numeric:tabular-nums"><b>${v}点</b>${sub?'<div style="font-size:11px;opacity:.7">'+sub+'</div>':''}</div></div>`).join('');
+  const months=d.months.slice(-4).reverse();
+  let h=`<div class="card"><div class="card-body" style="padding:14px">
+    <div style="font-size:15px;font-weight:800;margin-bottom:2px">仕入れ先ごとの落札</div>
+    <div style="font-size:11px;opacity:.7;margin-bottom:10px">${esc(d.since)} から・更新 ${esc(d.updated)}</div>`;
+  const tot=d.sources.map(s=>[s,d.total[s]||0]).filter(r=>r[1]>0||['エコオク','大吉','スターバイヤーズ','ヤフオク'].includes(r[0]));
+  h+=`<div style="font-size:12px;font-weight:700;margin:6px 0 2px">合計</div>`+bars(tot,Math.max(1,...tot.map(r=>r[1])));
+  for(const m of months){
+    const c=d.count[m]||{}, a=d.amount[m]||{};
+    const rows=d.sources.filter(s=>c[s]||['エコオク','大吉','スターバイヤーズ','ヤフオク'].includes(s)).map(s=>[s,c[s]||0,c[s]?yen(a[s]):'']);
+    h+=`<div style="font-size:12px;font-weight:700;margin:14px 0 2px">${esc(m.replace('-','年').replace(/^(\d+年)0?/,'$1'))}月</div>`+bars(rows,Math.max(1,...rows.map(r=>r[1])));
+  }
+  h+=`<div style="font-size:11px;opacity:.7;margin-top:12px;line-height:1.6">${esc(d.note)}</div></div></div>`;
+  el.innerHTML=h;
+}
 function setTab(tab) {
   closeMoreMenu();
   document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
@@ -1728,6 +1756,7 @@ function setTab(tab) {
   else if (tab==='bidtrack') { showBidTracking(); }
   else if (tab==='artifacts') { showArtifacts(); }
   else if (tab==='kaitori') { showKaitori(); }
+  else if (tab==='sources') { showSources(); }
   else if (tab==='archive') {
     document.getElementById('cards').innerHTML = `<div class="empty"><div style="font-size:32px;margin-bottom:8px">📅</div><div>日別アーカイブ</div><div style="font-size:11px;margin-top:4px">上の日付バーで日を選んでください</div></div>`;
   } else if (tab==='help') {
