@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 07:55",
+ "updated_at": "2026-12-14 09:26",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -86,8 +86,8 @@
   },
   "yahoo": {
    "label": "ヤフオク",
-   "upcoming": 49,
-   "go": 28,
+   "upcoming": 48,
+   "go": 27,
    "next_end": "2026-12-14T11:30:28+09:00",
    "dates": [
     "2026-12-14",
@@ -105,36 +105,6 @@
   }
  },
  "upcoming": [
-  {
-   "platform": "yahoo",
-   "lot": "c1208105422",
-   "item_id": null,
-   "name": "ヘルノ ダウンジャケット 38 ベージュ PI0054D（ストア・傷や汚れあり）",
-   "brand": "ヘルノ",
-   "rank": null,
-   "end_time": "2026-12-13T13:26:00+09:00",
-   "start_price": 9600,
-   "cap": 13700,
-   "bid_plan": null,
-   "sale_price": null,
-   "sale_basis": "メルカリ個人売切 ヘルノ サイズ38 直近40日10件・中央¥35,000×0.7",
-   "pred_hammer": "オークションではなく定額の出品。買える値段＝定額 ¥9,600（税抜）・税込¥10,560・仕入値 ¥12,060（商品ページの価格）",
-   "profit": null,
-   "tier": null,
-   "note": "",
-   "researched_at": "2026-11-22 07:30",
-   "favorite": null,
-   "my_bid": null,
-   "source": "auction_watch.json",
-   "key": "yahoo:c1208105422:2026-12-13",
-   "added_at": "2026-12-13 06:05",
-   "updated_at": "2026-12-13 06:07",
-   "tax_rate": 10,
-   "verdict": "maybe",
-   "total_cost": 16270,
-   "url": "https://auctions.yahoo.co.jp/jp/auction/c1208105422",
-   "ended": true
-  },
   {
    "platform": "yahoo",
    "lot": "k1255296049",
@@ -730,7 +700,7 @@
    "added_at": "2026-12-13 20:48",
    "updated_at": "2026-12-14 04:43",
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-14 05:07",
+   "my_bid_at": "2026-12-14 09:26",
    "total_cost": 31200,
    "profit": 4100,
    "ended": false
