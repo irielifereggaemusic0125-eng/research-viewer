@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 04:58",
+ "updated_at": "2026-12-15 05:00",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -6127,7 +6127,9 @@
    "yahoo",
    "starbuyers"
   ],
-  "live_platforms": [],
+  "live_platforms": [
+   "yahoo"
+  ],
   "max_bid_yen": 100000,
   "warn_total_cost": 50000,
   "over_cap_reject_ratio": 1.5,
@@ -6185,6 +6187,6 @@
   ],
   "stop_all": false,
   "stop_file": false,
-  "ledger_updated_at": "2026-12-15 04:58"
+  "ledger_updated_at": "2026-12-15 05:00"
  }
 }
