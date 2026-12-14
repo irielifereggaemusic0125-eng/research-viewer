@@ -3553,9 +3553,9 @@ function bdCard(x){
   const link='';
   return `<div class="bd-card v-${v[1]}" id="bdk-${key}">
     <div class="bd-top">${img?`<div class="bd-imgw"><img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.parentNode.style.display='none'">${pill?`<span class="bd-imgp">${bdYen(pill[1])}</span>`:''}</div>`:''}
-      <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot)}${bdEsc(x.name)}</div>
+      <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</div>
       <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span>${(b=>b?`<span class="bd-bst ${b[0]}">${bdEsc(b[1])}</span>`:'')(bdBidState(x))}${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div></div>
-    <div class="bd-acts">${lotTitleBtn(x.lot,x.name)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
+    <div class="bd-acts">${lotTitleBtn(x.lot_label||x.lot,x.name)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
     <div class="bd-nums">
       <div class="bd-num cap"><div class="k">指値（上限）</div><div class="v">${bdYen(x.cap)}</div></div>
       <div class="bd-num"><div class="k">想定売値</div><div class="v">${bdYen(x.sale_price)}</div></div>
@@ -3603,10 +3603,10 @@ function bdEndCard(x){
   const dt=x.end_time?bdJst(x.end_time):'';
   return `<div class="bd-card bd-endc">
     <div class="bd-top">${img?`<div class="bd-imgw"><img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.parentNode.style.display='none'">${rv?`<span class="bd-imgp">${bdYen(rv.hammer)}</span>`:''}</div>`:''}
-      <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot)}${bdEsc(x.name)}</div>
+      <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</div>
       <div class="bd-sub"><span class="bd-out ${ob[1]}">${ob[0]}</span>${rv?`<span class="bd-rv ${BD_RV_CLS[rv.label]||'plain'}">${bdEsc(rv.label)}</span>`:''}<span>${bdEsc(dt)} 締切</span></div></div></div>
     ${tbl}${adv}
-    <div class="bd-acts">${lotTitleBtn(x.lot,x.name)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
+    <div class="bd-acts">${lotTitleBtn(x.lot_label||x.lot,x.name)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
   </div>`;
 }
 function bdEndedHtml(d){
@@ -3666,9 +3666,9 @@ function bdResultsHtml(d){
     const capVs=(o==='lost'&&r.final&&x.cap!=null)?(r.final>x.cap?`落札額は指値を${bdYen(r.final-x.cap)}上回った（指値で入れても負け）`:`指値まで入れていれば勝てた（指値−落札 ${bdYen(x.cap-r.final)}）`):'';
     const fin=x.private?'<span style="color:var(--muted2)">落札額は社内用</span>':`落札 <b>${bdYen(r.final)}</b>`;
     const dt=String(x.end_time||'').slice(5,10).replace('-','/');
-    return `<div class="bd-res"><div class="r1"><span class="bd-out ${o}">${OUT[o]||o}</span><span class="nm" style="flex:1">${lotPill(x.lot)}${bdEsc(x.name)}</span>${x.url?`<a class="bd-go res" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>開く</a>`:''}</div>
+    return `<div class="bd-res"><div class="r1"><span class="bd-out ${o}">${OUT[o]||o}</span><span class="nm" style="flex:1">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</span>${x.url?`<a class="bd-go res" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>開く</a>`:''}</div>
       <div class="r2"><span>自分 <b>${bdYen(r.my_bid)}</b></span><span>${fin}</span>${diff}</div>
-      <div class="r3">${lotTitleBtn(x.lot,x.name)}${bdEsc(dt)} 締切${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
+      <div class="r3">${lotTitleBtn(x.lot_label||x.lot,x.name)}${bdEsc(dt)} 締切${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
   };
   const byPlat={};
   xs.forEach(x=>{(byPlat[x.platform]=byPlat[x.platform]||[]).push(x);});
@@ -3814,7 +3814,7 @@ function bdRsvOpen(key,stub){
   const keyOk=bdRsvKeyOk();
   const o=bdRsvOv();
   o.innerHTML=`<div class="rsv-dlg">
-    <div class="rsv-h"><div style="min-width:0"><div class="rsv-t">${bdEsc(x.name||x.lot)}</div><div class="rsv-s">${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)} ${bdEsc(x.lot)}</div></div><button class="rsv-x" onclick="bdRsvClose()">×</button></div>
+    <div class="rsv-h"><div style="min-width:0"><div class="rsv-t">${bdEsc(x.name||x.lot)}</div><div class="rsv-s">${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)} ${bdEsc(x.lot_label||x.lot)}</div></div><button class="rsv-x" onclick="bdRsvClose()">×</button></div>
     ${!keyOk?'<div class="rsv-warn">この端末は署名キーが未登録です。入札タブの ⚙ から登録してください。</div>':''}
     ${r?`<div class="rsv-row">今の状態: ${bdRsvStatusHtml(r)}</div>`:''}
     <div class="rsv-info">
@@ -4033,8 +4033,8 @@ function bdReserveHtml(d){
     if(!['cancelled','firing','bid_placed','bid_manual'].includes(r.status)) b.push(`<button class="rsv-btn ng" onclick="bdRsvDo('cancel','${key}')" ${bdRsvKeyOk()?'':'disabled'}>取り消す</button>`);
     if(r.mode!=='auto'&&['enabled','notified'].includes(r.status)) b.push(`<button class="rsv-btn" onclick="bdRsvMarkBid('${key}')" ${bdRsvKeyOk()?'':'disabled'}>入れた</button>`);
     return `<div class="bd-card rsv-card ${bad?'bad':''}">
-      <div class="bd-top"><div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot)}${bdEsc(x.name||'')}</div>
-        <div class="bd-sub"><span>${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)}</span>${lotTitleBtn(x.lot,x.name)}</div></div>
+      <div class="bd-top"><div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name||'')}</div>
+        <div class="bd-sub"><span>${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)}</span>${lotTitleBtn(x.lot_label||x.lot,x.name)}</div></div>
         ${x.url?`<a class="bd-go${bad?' rsv-go':''}" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>商品ページ</a>`:''}</div>
       <div class="rsv-grid"><div><span class="k">締切</span> ${bdEsc(when.replace(' 締切',''))} <span class="${cls==='soon'?'bd-ng':''}">${bdEsc(left)}</span></div>
         <div><span class="k">予約額</span> <b>${bdYen(r.amount)}</b>（${diff}）</div>
