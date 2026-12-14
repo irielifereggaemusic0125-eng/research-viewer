@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 09:26",
+ "updated_at": "2026-12-14 14:18",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -9,11 +9,10 @@
  "platforms": {
   "ecoauc": {
    "label": "エコオク",
-   "upcoming": 30,
-   "go": 7,
-   "next_end": "2026-12-14T10:00:00+09:00",
+   "upcoming": 31,
+   "go": 8,
+   "next_end": "2026-12-15T10:00:00+09:00",
    "dates": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16"
    ],
@@ -86,9 +85,9 @@
   },
   "yahoo": {
    "label": "ヤフオク",
-   "upcoming": 48,
-   "go": 27,
-   "next_end": "2026-12-14T11:30:28+09:00",
+   "upcoming": 47,
+   "go": 26,
+   "next_end": "2026-12-14T17:08:28+09:00",
    "dates": [
     "2026-12-14",
     "2026-12-15",
@@ -105,32 +104,6 @@
   }
  },
  "upcoming": [
-  {
-   "platform": "yahoo",
-   "lot": "k1255296049",
-   "item_id": "k1255296049",
-   "url": "https://auctions.yahoo.co.jp/jp/auction/k1255296049",
-   "cap": 15700,
-   "bid_plan": 15700,
-   "sale_price": 24500,
-   "researched_at": "2026-12-13",
-   "task": "会話",
-   "note": "12/13 上限（入札する額＝税抜きの落札額）は、仕入総額に消費税10%を足して出し直した（仕入総額＝落札額×1.1＋送料）。仕入総額 ¥18,170・利益 約¥3,030",
-   "name": "ノースフェイス バルトロライトジャケット ND92340 XS ケルプタン（ストア）",
-   "brand": "THE NORTH FACE",
-   "end_time": "2026-12-13T18:00:00+09:00",
-   "genre": "apparel",
-   "sale_basis": "追跡台帳の実勢 ¥24,500（12/08 調べ）。送料¥850で計算",
-   "verdict": "maybe",
-   "key": "yahoo:k1255296049:2026-12-13",
-   "added_at": "2026-12-13 05:56",
-   "updated_at": "2026-12-13 06:19",
-   "pred_hammer": "¥20,000〜28,000。ヤフオク落札相場（180日・入札3件以上） 同じ型番 ND92340 15件・中央¥28,000（¥16,100〜37,500）。XS は小さいので安めに置いた。12/7 のウォッチの M は ¥19,432　→ 上限が予想落札より低いので、勝てる見込みは低い",
-   "tax_rate": 10,
-   "total_cost": 18470,
-   "profit": 2880,
-   "ended": true
-  },
   {
    "platform": "yahoo",
    "lot": "t1255710388",
@@ -703,7 +676,7 @@
    "my_bid_at": "2026-12-14 09:26",
    "total_cost": 31200,
    "profit": 4100,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -735,7 +708,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 16900,
    "profit": 3190,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -766,7 +739,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 92800,
    "profit": 10360,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -809,7 +782,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 67500,
    "profit": 6275,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -844,7 +817,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 13050,
    "profit": 3800,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -879,7 +852,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 18000,
    "profit": 3575,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -920,7 +893,7 @@
    "updated_at": "2026-12-14 04:23",
    "total_cost": 16900,
    "profit": 3550,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -960,7 +933,7 @@
    "updated_at": "2026-12-14 04:23",
    "total_cost": 16900,
    "profit": 3082,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1001,7 +974,7 @@
    "updated_at": "2026-12-14 04:23",
    "total_cost": 2050,
    "profit": 67450,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1043,7 +1016,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 2050,
    "profit": 41800,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1079,7 +1052,7 @@
    "updated_at": "2026-12-14 04:42",
    "total_cost": 2050,
    "profit": 20290,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1119,7 +1092,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 2050,
    "profit": 16960,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1154,7 +1127,7 @@
    "updated_at": "2026-12-14 04:42",
    "total_cost": 2050,
    "profit": 10750,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1186,7 +1159,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 89500,
    "profit": 10330,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1229,7 +1202,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 36700,
    "profit": 4900,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1260,7 +1233,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 13050,
    "profit": 4295,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1298,7 +1271,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 3150,
    "profit": 3800,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1330,7 +1303,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 15800,
    "profit": 3750,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1365,7 +1338,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 8650,
    "profit": 3700,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1396,7 +1369,7 @@
    "updated_at": "2026-12-14 01:28",
    "total_cost": 6450,
    "profit": 3650,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "ecoauc",
@@ -1434,7 +1407,7 @@
    "updated_at": "2026-12-14 05:08",
    "total_cost": 11950,
    "profit": 3100,
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1465,7 +1438,7 @@
    "tax_rate": 10,
    "total_cost": 18360,
    "url": "https://auctions.yahoo.co.jp/jp/auction/n1223906746",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -1495,7 +1468,7 @@
    "verdict": "maybe",
    "total_cost": 18250,
    "url": "https://auctions.yahoo.co.jp/jp/auction/r1212427342",
-   "ended": false
+   "ended": true
   },
   {
    "platform": "yahoo",
@@ -2177,6 +2150,46 @@
    "updated_at": "2026-12-13 14:16",
    "total_cost": 30950,
    "profit": 3990,
+   "ended": false
+  },
+  {
+   "platform": "ecoauc",
+   "lot": "14473_0015",
+   "item_id": "11175738",
+   "name": "HERMES Burberrys等 メガネケース等 おまとめ（ロレックスの緑のヴィンテージ時計ケース・冊子、フェラガモのシルクチャーム、バーバリー手帳カバーほか）",
+   "brand": "ROLEX",
+   "rank": "F",
+   "end_time": "2026-12-15T10:00:00+09:00",
+   "start_price": 100,
+   "cap": 4118,
+   "bid_plan": null,
+   "sale_price": 10900,
+   "sale_basis": "ばらして売る。1品ずつの売値の合計（¥4,000以上はロレックスの箱と冊子だけ。売れ残りの最安¥11,900（状態5・15日）−¥1,000）",
+   "pred_hammer": "推定 ¥3,000〜6,500。エコオクの想定落札¥3,000、ランクFは実勢の約6割で¥6,500。相場表は未確認 → 上限¥4,118は幅の下寄り（五分）",
+   "tier": "S",
+   "note": "中身: ロレックスの緑のヴィンテージ時計ケース（王冠の型押し）・ロレックスの冊子、フェラガモのシルクの犬のチャーム、バーバリーの手帳カバー、ポールスミスの手帳、ほか小箱。¥4,000以上で計算に入れたのはロレックスの箱と冊子だけ",
+   "researched_at": "2026-12-14",
+   "favorite": null,
+   "my_bid": null,
+   "source": "outputs/matome_scan_20261214.md",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11175738",
+   "event": "エコオク 12/15（火）",
+   "genre": "brand",
+   "sold_median": 21000,
+   "sold_count": 3,
+   "sold_window": "40日",
+   "unsold_min": 11900,
+   "unsold_note": "状態5・出品15日の ROLEX ヴィンテージ時計ケース",
+   "cond": 5,
+   "cond_note": "ケースの角に擦れと剥げ（写真8・9・10）。中は布の汚れが少しある（写真11）",
+   "verdict": "maybe",
+   "verdict_text": "◎（上限が開始¥100と想定落札¥3,000の両方以上）。目標粗利¥3,000の帯",
+   "task": "matome-lot-scan",
+   "key": "ecoauc:14473_0015:2026-12-15",
+   "added_at": "2026-12-14 14:18",
+   "updated_at": "2026-12-14 14:18",
+   "total_cost": 6580,
+   "profit": 2530,
    "ended": false
   },
   {
