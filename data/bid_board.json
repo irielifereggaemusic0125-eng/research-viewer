@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 06:04",
+ "updated_at": "2026-12-15 06:11",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -2205,6 +2205,31 @@
    "added_at": "2026-12-14 05:32",
    "updated_at": "2026-12-14 05:32",
    "lot_label": "B201-10",
+   "reserve": {
+    "amount": 30000,
+    "mode": "notify",
+    "lead_sec": null,
+    "fire_at": null,
+    "notify_before_min": [
+     60,
+     15
+    ],
+    "status": "draft",
+    "code": "",
+    "status_text": "下書き",
+    "dry": true,
+    "login_ok": null,
+    "last_op": "r_1797282632218_o8km",
+    "updated_at": "2026-12-15T06:11:13+09:00",
+    "tax_rate": null,
+    "enabled_at": null,
+    "ack": {
+     "over_cap": false,
+     "over_50k": false,
+     "no_cap": false
+    },
+    "manual_bid": null
+   },
    "total_cost": 38305,
    "profit": 5725,
    "url": "https://daikichi-auction.com/auction/detail/2026120501184.html",
@@ -9328,6 +9353,6 @@
   ],
   "stop_all": false,
   "stop_file": false,
-  "ledger_updated_at": "2026-12-15 05:16"
+  "ledger_updated_at": "2026-12-15 06:11"
  }
 }
