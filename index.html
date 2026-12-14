@@ -3644,11 +3644,11 @@ function bdRsvOpen(key,stub){
       ${BD_RSV_NOTIFY_CHOICES.map(v=>`<label class="rsv-rad"><input type="checkbox" name="rsv-nb" value="${v}" ${nb.includes(v)?'checked':''}> ${bdNbLabel(v)}</label>`).join('')}</div>
     <div class="rsv-btns">
       <button class="rsv-btn pri" onclick="bdRsvSave('${bdEsc(key)}')" ${(!keyOk||locked)?'disabled':''}>保存（下書き）</button>
-      ${r&&r.status==='draft'?`<button class="rsv-btn go" onclick="bdRsvConfirm('${bdEsc(key)}')" ${!keyOk?'disabled':''}>有効にする…</button>`:''}
+      ${r&&r.status==='draft'?`<button class="rsv-btn go" onclick="bdRsvConfirm('${bdEsc(key)}')" ${!keyOk?'disabled':''}>許可して入札…</button>`:''}
       ${r&&['enabled','notified','dry_ok'].includes(r.status)?`<button class="rsv-btn" onclick="bdRsvDo('disable','${bdEsc(key)}')" ${!keyOk?'disabled':''}>無効にする</button>`:''}
       ${r&&!['cancelled','firing','bid_placed'].includes(r.status)?`<button class="rsv-btn ng" onclick="bdRsvDo('cancel','${bdEsc(key)}')" ${!keyOk?'disabled':''}>取り消す</button>`:''}
     </div>
-    <div class="rsv-fix">保存しただけでは入札しません。「有効にする」を押して初めて動きます。${live?'<b style="color:var(--alert)">いまヤフオクは本番です。</b>':'いまは試しモードです（実際には入札しません）。'}</div>
+    <div class="rsv-fix">保存しただけでは入札しません。「許可して入札」を押した品だけが入札します。押していない品は入札しません。${live?'<b style="color:var(--alert)">いまヤフオクは本番です。</b>':'いまは試しモードです（実際には入札しません）。'}</div>
   </div>`;
   o.classList.add('on'); o.dataset.key=key;
   bdRsvModeUi(); bdRsvCalc(key);
@@ -3735,7 +3735,7 @@ function bdRsvConfirm(key){
     ${r.mode==='auto'?(live?'<div class="rsv-warn live">いまは本番です。実際に入札します。</div>':'<div class="rsv-mode">いまは試しモードです。実際には入札しません</div>'):'<div class="rsv-mode">知らせるだけです。入札はシンバさんが手で入れます</div>'}
     ${r.mode==='auto'&&x.platform==='yahoo'?'<div class="rsv-fix">ほかの予約ツール（オークファンなど）に同じ品を入れていませんか。両方から入札が入ります。</div>':''}
     ${blocked?`<div class="rsv-warn">${bdEsc(blocked)}。有効にできません。</div>`:warns.map(([k,t])=>`<label class="rsv-warn"><input type="checkbox" class="rsv-ack" data-k="${k}" onchange="bdRsvAckUi()"> ${bdEsc(t)}。承知しています</label>`).join('')}
-    <div class="rsv-btns"><button class="rsv-btn go" id="rsv-go" onclick="bdRsvEnable('${bdEsc(key)}')" ${(blocked||warns.length)?'disabled':''}>有効にする</button>
+    <div class="rsv-btns"><button class="rsv-btn go" id="rsv-go" onclick="bdRsvEnable('${bdEsc(key)}')" ${(blocked||warns.length)?'disabled':''}>許可して入札</button>
       <button class="rsv-btn" onclick="bdRsvOpen('${bdEsc(key)}')">戻る</button></div></div>`;
   o.classList.add('on');
 }
@@ -3830,7 +3830,7 @@ function bdReserveHtml(d){
     const bad=['skipped','failed','missed'].includes(r.status);
     const b=[];
     b.push(`<button class="rsv-btn" onclick="bdRsvOpen('${key}')">変更</button>`);
-    if(r.status==='draft') b.push(`<button class="rsv-btn go" onclick="bdRsvConfirm('${key}')" ${bdRsvKeyOk()?'':'disabled'}>有効にする…</button>`);
+    if(r.status==='draft') b.push(`<button class="rsv-btn go" onclick="bdRsvConfirm('${key}')" ${bdRsvKeyOk()?'':'disabled'}>許可して入札…</button>`);
     if(['enabled','notified','dry_ok'].includes(r.status)) b.push(`<button class="rsv-btn" onclick="bdRsvDo('disable','${key}')" ${bdRsvKeyOk()?'':'disabled'}>無効にする</button>`);
     if(!['cancelled','firing','bid_placed','bid_manual'].includes(r.status)) b.push(`<button class="rsv-btn ng" onclick="bdRsvDo('cancel','${key}')" ${bdRsvKeyOk()?'':'disabled'}>取り消す</button>`);
     if(r.mode!=='auto'&&['enabled','notified'].includes(r.status)) b.push(`<button class="rsv-btn" onclick="bdRsvMarkBid('${key}')" ${bdRsvKeyOk()?'':'disabled'}>入れた</button>`);
