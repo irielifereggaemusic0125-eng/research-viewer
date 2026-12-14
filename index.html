@@ -3931,7 +3931,7 @@ function bdRsvSettings(){
   o.innerHTML=`<div class="rsv-dlg"><div class="rsv-h"><div class="rsv-t">予約の設定</div><button class="rsv-x" onclick="bdRsvClose()">×</button></div>
     <div class="rsv-row"><div class="rsv-k">署名キー</div>
     ${ok?'<div class="rsv-fix"><b style="color:var(--t1)">登録済み</b>（中身は表示しません）</div><button class="rsv-btn ng" onclick="bdRsvKeyDel()">キーを消す</button>'
-      :'<div class="rsv-fix">この端末は署名キーが未登録です。Mac で <code>python3 ~/.claude/scripts/bid_reserve.py keygen</code> を打つと、キーがクリップボードに入ります。ここに貼り付けてください。</div><input type="password" id="rsv-keyin" autocomplete="off" placeholder="64文字のキー"><button class="rsv-btn pri" onclick="bdRsvKeySave()">登録</button>'}
+      :'<div class="rsv-fix">この端末は署名キーが未登録です。Mac で <code>python3 ~/.claude/scripts/bid_reserve.py keygen</code> を打つと、キーがクリップボードに入ります。ここに貼り付けてください。</div><input type="text" id="rsv-keyin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="64文字のキー（長押しでペースト）" style="font-size:16px;width:100%"><button class="rsv-btn" onclick="bdRsvKeyPaste()">貼り付け</button><button class="rsv-btn pri" onclick="bdRsvKeySave()">登録</button>'}
     </div><div class="rsv-fix">キーはこの端末の中だけに置き、送りません。予約の操作には、このキーで作った署名を付けます。</div></div>`;
   o.classList.add('on');
 }
@@ -3939,7 +3939,10 @@ function bdRsvKeySave(){ const v=(document.getElementById('rsv-keyin').value||''
   if(!/^[0-9a-fA-F]{64}$/.test(v)){ showToast('64文字の16進のキーではありません'); return; }
   try{ localStorage.setItem(BD_RSV_KEY,v.toLowerCase()); }catch(e){ showToast('保存できませんでした'); return; }
   bdRsvClose(); showToast('署名キーを登録しました'); showBid(); }
-function bdRsvKeyDel(){ if(!confirm('この端末の署名キーを消しますか')) return; try{localStorage.removeItem(BD_RSV_KEY);}catch(e){} bdRsvClose(); showBid(); }
+function bdRsvKeyDel(){ if(!confirm('この端末の署名キーを消しますか')) return; try{localStorage.removeItem(BD_RSV_KEY);}catch(e){} bdRsvSettings(); showToast('キーを消しました。新しいキーを貼り付けてください'); }
+async function bdRsvKeyPaste(){ try{ const t=(await navigator.clipboard.readText()||'').trim(); const el=document.getElementById('rsv-keyin'); if(el) el.value=t;
+  if(/^[0-9a-fA-F]{64}$/.test(t)) bdRsvKeySave(); else showToast('クリップボードの中身がキーの形ではありません'); }
+  catch(e){ showToast('貼り付けできませんでした。入力欄を長押しして「ペースト」を押してください'); } }
 // ---- ヤフオクの URL・出品IDを貼って予約する
 function bdRsvPaste(){
   const v=((document.getElementById('rsv-paste')||{}).value||'').trim();
