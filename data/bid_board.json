@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 01:24",
+ "updated_at": "2026-12-16 03:54",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -84,7 +84,7 @@
   },
   "yahoo": {
    "label": "ヤフオク",
-   "upcoming": 14,
+   "upcoming": 13,
    "go": 0,
    "next_end": "2026-12-16T11:41:00+09:00",
    "dates": [
@@ -101,41 +101,6 @@
   }
  },
  "upcoming": [
-  {
-   "platform": "yahoo",
-   "lot": "n1239348058",
-   "name": "小さく可愛いSV925マリアのペンダント SV925 ネックレス ペンダント チャーム 銀 送料無料 y1049",
-   "url": "https://auctions.yahoo.co.jp/jp/auction/n1239348058",
-   "end_time": "2026-12-15T05:25:59+09:00",
-   "reserve": {
-    "amount": 3500,
-    "mode": "auto",
-    "lead_sec": 600,
-    "fire_at": "2026-12-15T05:15:59+09:00",
-    "notify_before_min": [
-     30
-    ],
-    "status": "dry_ok",
-    "code": "",
-    "status_text": "試し済み",
-    "dry": true,
-    "login_ok": true,
-    "last_op": "clia39574a91f5c",
-    "updated_at": "2026-12-15T05:16:03+09:00",
-    "tax_rate": 0,
-    "enabled_at": "2026-12-15T04:58:19+09:00",
-    "ack": {
-     "over_cap": false,
-     "over_50k": false,
-     "no_cap": true
-    },
-    "manual_bid": null
-   },
-   "source": "bid_reservations.json",
-   "verdict": "watch",
-   "tax_rate": 0,
-   "ended": true
-  },
   {
    "platform": "yahoo",
    "lot": "v1228865575",
@@ -559,6 +524,31 @@
    "key": "ecoauc:14449_1053:2026-12-16",
    "added_at": "2026-12-15 20:50",
    "updated_at": "2026-12-15 20:50",
+   "reserve": {
+    "amount": 69000,
+    "mode": "notify",
+    "lead_sec": null,
+    "fire_at": null,
+    "notify_before_min": [
+     180,
+     60
+    ],
+    "status": "draft",
+    "code": "",
+    "status_text": "下書き",
+    "dry": true,
+    "login_ok": null,
+    "last_op": "r_1797360886644_g9e3",
+    "updated_at": "2026-12-16T03:54:55+09:00",
+    "tax_rate": null,
+    "enabled_at": null,
+    "ack": {
+     "over_cap": false,
+     "over_50k": false,
+     "no_cap": false
+    },
+    "manual_bid": null
+   },
    "total_cost": 79600,
    "profit": 36700,
    "ended": false
@@ -5820,40 +5810,6 @@
   },
   {
    "platform": "yahoo",
-   "lot": "n1239348058",
-   "name": "小さく可愛いSV925マリアのペンダント SV925 ネックレス ペンダント チャーム 銀 送料無料 y1049",
-   "url": "https://auctions.yahoo.co.jp/jp/auction/n1239348058",
-   "end_time": "2026-12-15T05:25:59+09:00",
-   "reserve": {
-    "amount": 3500,
-    "mode": "auto",
-    "lead_sec": 600,
-    "fire_at": "2026-12-15T05:15:59+09:00",
-    "notify_before_min": [
-     30
-    ],
-    "status": "dry_ok",
-    "code": "",
-    "status_text": "試し済み",
-    "dry": true,
-    "login_ok": true,
-    "last_op": "clia39574a91f5c",
-    "updated_at": "2026-12-15T05:16:03+09:00",
-    "tax_rate": 0,
-    "enabled_at": "2026-12-15T04:58:19+09:00",
-    "ack": {
-     "over_cap": false,
-     "over_50k": false,
-     "no_cap": true
-    },
-    "manual_bid": null
-   },
-   "source": "bid_reservations.json",
-   "verdict": "watch",
-   "tax_rate": 0
-  },
-  {
-   "platform": "yahoo",
    "lot": "f1255854047",
    "item_id": "f1255854047",
    "url": "https://auctions.yahoo.co.jp/jp/auction/f1255854047",
@@ -9682,6 +9638,6 @@
   ],
   "stop_all": false,
   "stop_file": false,
-  "ledger_updated_at": "2026-12-15 06:11"
+  "ledger_updated_at": "2026-12-16 03:54"
  }
 }
