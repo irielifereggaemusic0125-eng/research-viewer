@@ -10,7 +10,7 @@
   "ecoauc": {
    "label": "エコオク",
    "upcoming": 23,
-   "go": 5,
+   "go": 4,
    "next_end": "2026-12-18T10:00:00+09:00",
    "dates": [
     "2026-12-18"
@@ -2659,8 +2659,8 @@
   {
    "platform": "ecoauc",
    "lot": "14483_0108",
-   "item_id": null,
-   "name": "ティファニー ダブルロープ ハート ネックレス 925 31.8g 約44cm 箱 保存袋",
+   "item_id": "11189316",
+   "name": "Tiffany&Co. ダブルロープハート 925/31.8g ネックレス",
    "brand": null,
    "rank": "B",
    "end_time": "2026-12-18T10:00:00+09:00",
@@ -2675,10 +2675,17 @@
    "note": "チェーン全体が黒ずみ（写真2〜4）。磨きは保留中なのでこのまま売る前提",
    "researched_at": "2026-12-16",
    "favorite": null,
-   "my_bid": null,
+   "my_bid": 17000,
    "hammer": null,
    "source": "auction_watch.json",
-   "verdict": "maybe",
+   "my_bid_src": "site",
+   "my_bid_at": "2026-12-17 01:20",
+   "verdict": "watch",
+   "verdict_text": "シンバさんが入札済み（リサーチの一覧に無い品）",
+   "task": "mybids",
+   "key": "ecoauc:14483_0108:2026-12-18",
+   "added_at": "2026-12-17 01:20",
+   "updated_at": "2026-12-17 01:20",
    "total_cost": 21300,
    "url": "https://www.ecoauc.com/client/auction-items/view/11189316",
    "ended": false
@@ -3368,7 +3375,7 @@
    "added_at": "2026-12-13 06:07",
    "updated_at": "2026-12-15 20:50",
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "url": "https://www.ecoauc.com/client/auction-items/view/11160404",
    "event": "エコオク 2026-12-16 ブランド市",
    "genre": "silver",
@@ -3422,7 +3429,7 @@
    "added_at": "2026-12-15 20:50",
    "updated_at": "2026-12-16 01:24",
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "won_expected",
     "final": 69000,
@@ -3470,7 +3477,7 @@
    "added_at": "2026-12-15 20:50",
    "updated_at": "2026-12-15 20:50",
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "won_expected",
     "final": 33000,
@@ -3509,7 +3516,7 @@
    "updated_at": "2026-12-15 20:50",
    "my_bid": 45000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "won",
     "final": 34000,
@@ -3548,7 +3555,7 @@
    "updated_at": "2026-12-15 20:50",
    "my_bid": 90000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "won",
     "final": 88000,
@@ -3611,7 +3618,7 @@
    "updated_at": "2026-12-15 20:50",
    "my_bid": 4000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "lost",
     "final": 9000,
@@ -5974,7 +5981,7 @@
    "added_at": "2026-12-13 06:07",
    "updated_at": "2026-12-15 20:50",
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "url": "https://www.ecoauc.com/client/auction-items/view/11160404",
    "event": "エコオク 2026-12-16 ブランド市",
    "genre": "silver",
@@ -6143,7 +6150,7 @@
    "added_at": "2026-12-15 20:50",
    "updated_at": "2026-12-16 01:24",
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "won_expected",
     "final": 69000,
@@ -6199,7 +6206,7 @@
    "added_at": "2026-12-15 20:50",
    "updated_at": "2026-12-15 20:50",
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "won_expected",
     "final": 33000,
@@ -6539,7 +6546,7 @@
    "updated_at": "2026-12-15 20:50",
    "my_bid": 45000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "won",
     "final": 34000,
@@ -6586,7 +6593,7 @@
    "updated_at": "2026-12-15 20:50",
    "my_bid": 90000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "won",
     "final": 88000,
@@ -6657,7 +6664,7 @@
    "updated_at": "2026-12-15 20:50",
    "my_bid": 4000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-16 09:24",
+   "my_bid_at": "2026-12-17 01:20",
    "result": {
     "outcome": "lost",
     "final": 9000,
