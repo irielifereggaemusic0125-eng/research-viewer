@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 08:20",
+ "updated_at": "2026-12-16 13:20",
  "source": "買取ルデヤ（kaitori-rudeya.com）",
  "card_rate": 0.01,
  "cash_threshold": 4000,
@@ -12,27 +12,27 @@
   "cat_ok": 63,
   "cat_ng": 0,
   "items": 1849,
-  "fetched_at": "2026-12-16T08:25:30+09:00"
+  "fetched_at": "2026-12-16T13:25:30+09:00"
  },
  "ps5": [
   {
    "jan": "4948872417075",
    "name": "新型 プレイステーション5 プロ PlayStation5 Pro (CFI-7100B01)",
    "cat": "PlayStation5",
-   "price": 251600,
+   "price": 252100,
    "memo": "印有減額なし※新型です。JANまたは型番をご確認ください。",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/6511",
    "list_price": 137980,
    "list_asof": "2026-04-02",
    "edition": "通常版",
-   "cash": 112620,
+   "cash": 113120,
    "card_amt": 1380,
    "store_later_amt": 0,
-   "total": 114000,
+   "total": 114500,
    "tier": "normal",
-   "peak": 251600,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak": 252100,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -41,20 +41,20 @@
    "jan": "4948872416320",
    "name": "プレイステーション5 プロ PlayStation5 Pro (CFI-7000B01)",
    "cat": "PlayStation5",
-   "price": 251600,
+   "price": 252100,
    "memo": "印有減額なし※旧型です。JANまたは型番をご確認ください。",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/4845",
    "list_price": 137980,
    "list_asof": "2026-04-02",
    "edition": "通常版（旧型）",
-   "cash": 112620,
+   "cash": 113120,
    "card_amt": 1380,
    "store_later_amt": 0,
-   "total": 114000,
+   "total": 114500,
    "tier": "normal",
-   "peak": 251600,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak": 252100,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": true,
    "in_watch": false
@@ -100,7 +100,7 @@
    "total": 361274,
    "tier": "normal",
    "peak": 425000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -122,7 +122,7 @@
    "total": 332546,
    "tier": "normal",
    "peak": 390000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -144,7 +144,7 @@
    "total": 212874,
    "tier": "normal",
    "peak": 276600,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -166,7 +166,7 @@
    "total": 187674,
    "tier": "normal",
    "peak": 251400,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -188,7 +188,7 @@
    "total": 163546,
    "tier": "normal",
    "peak": 221000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -210,7 +210,7 @@
    "total": 149274,
    "tier": "normal",
    "peak": 213000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -232,7 +232,7 @@
    "total": 134546,
    "tier": "normal",
    "peak": 192000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -254,7 +254,7 @@
    "total": 129274,
    "tier": "normal",
    "peak": 193000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -276,7 +276,7 @@
    "total": 122874,
    "tier": "normal",
    "peak": 186600,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -285,20 +285,20 @@
    "jan": "4948872417075",
    "name": "新型 プレイステーション5 プロ PlayStation5 Pro (CFI-7100B01)",
    "cat": "PlayStation5",
-   "price": 251600,
+   "price": 252100,
    "memo": "印有減額なし※新型です。JANまたは型番をご確認ください。",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/6511",
    "list_price": 137980,
    "list_asof": "2026-04-02",
    "edition": "通常版",
-   "cash": 112620,
+   "cash": 113120,
    "card_amt": 1380,
    "store_later_amt": 0,
-   "total": 114000,
+   "total": 114500,
    "tier": "normal",
-   "peak": 251600,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak": 252100,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -307,20 +307,20 @@
    "jan": "4948872416320",
    "name": "プレイステーション5 プロ PlayStation5 Pro (CFI-7000B01)",
    "cat": "PlayStation5",
-   "price": 251600,
+   "price": 252100,
    "memo": "印有減額なし※旧型です。JANまたは型番をご確認ください。",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/4845",
    "list_price": 137980,
    "list_asof": "2026-04-02",
    "edition": "通常版（旧型）",
-   "cash": 112620,
+   "cash": 113120,
    "card_amt": 1380,
    "store_later_amt": 0,
-   "total": 114000,
+   "total": 114500,
    "tier": "normal",
-   "peak": 251600,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak": 252100,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": true,
    "in_watch": false
@@ -342,7 +342,7 @@
    "total": 85674,
    "tier": "normal",
    "peak": 149400,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -364,7 +364,7 @@
    "total": 83274,
    "tier": "normal",
    "peak": 147000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -408,7 +408,7 @@
    "total": 65274,
    "tier": "normal",
    "peak": 129000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -430,7 +430,7 @@
    "total": 60474,
    "tier": "normal",
    "peak": 124200,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -452,7 +452,7 @@
    "total": 54474,
    "tier": "normal",
    "peak": 118200,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -480,20 +480,20 @@
    "jan": "4948872850391",
    "name": "プレイステーション5 Ghost of Yotei ゴールド リミテッドエディション (CFIJ-10029)",
    "cat": "PlayStation5",
-   "price": 134100,
+   "price": 134600,
    "memo": "印有減額なし コード無効 -20000円 弊社側にてコードを全て控えております為、買取後にコードが無効となっている場合は警察に通報致します。",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/6169",
    "list_price": 86980,
    "list_asof": "2026-11-17",
    "edition": "",
-   "cash": 46120,
+   "cash": 46620,
    "card_amt": 870,
    "store_later_amt": 0,
-   "total": 46990,
+   "total": 47490,
    "tier": "normal",
-   "peak": 134100,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak": 134600,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -515,7 +515,7 @@
    "total": 44874,
    "tier": "normal",
    "peak": 108600,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -537,7 +537,7 @@
    "total": 43674,
    "tier": "normal",
    "peak": 107400,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -546,20 +546,20 @@
    "jan": "4948872415934",
    "name": "プレイステーション5 PlayStation5 Slimモデル (CFI-2000A01) 新型",
    "cat": "PlayStation5",
-   "price": 134100,
+   "price": 134600,
    "memo": "印有減額なし",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/3848",
    "list_price": 97980,
    "list_asof": "2026-11-17",
    "edition": "",
-   "cash": 35120,
+   "cash": 35620,
    "card_amt": 980,
    "store_later_amt": 0,
-   "total": 36100,
+   "total": 36600,
    "tier": "normal",
-   "peak": 134100,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak": 134600,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -568,23 +568,42 @@
    "jan": "4948872415910",
    "name": "プレイステーション5 PlayStation5 Slimモデル (CFI-2000B01)デジタル・エディション 新型",
    "cat": "PlayStation5",
-   "price": 126000,
+   "price": 126400,
    "memo": "印有減額なし",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/3849",
    "list_price": 89980,
    "list_asof": "2026-11-17",
    "edition": "",
-   "cash": 35020,
+   "cash": 35420,
    "card_amt": 900,
    "store_later_amt": 0,
-   "total": 35920,
+   "total": 36320,
    "tier": "normal",
-   "peak": 126000,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak": 126400,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
+  },
+  {
+   "jan": "4521329322568",
+   "name": "ポケモンカードゲーム S&S 拡張パック 25th ANNIVERSARY COLLECTION BOX [S8a]",
+   "cat": "ポケモンカード",
+   "price": 40000,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/7017",
+   "list_price": 4752,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 34248,
+   "card_amt": 48,
+   "store_later_amt": 0,
+   "total": 34296,
+   "tier": "normal",
+   "ended": false,
+   "in_watch": false
   },
   {
    "jan": "4948872416542",
@@ -606,6 +625,28 @@
    "in_watch": false
   },
   {
+   "jan": "4948872850995",
+   "name": "プレイステーション5 デジタル・エディション “Marvel’s Wolverine” バトルイエロー リミテッドエディション (CFIJ-10033)",
+   "cat": "PlayStation5",
+   "price": 126400,
+   "memo": "印有減額なし",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/7269",
+   "list_price": 96980,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 28420,
+   "card_amt": 970,
+   "store_later_amt": 0,
+   "total": 29390,
+   "tier": "normal",
+   "peak": 126400,
+   "peak_at": "2026-12-16T13:20:01+09:00",
+   "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
    "jan": "4521329346038",
    "name": "ポケモンカード S&V 強化拡張パック 151  BOX [SV2a]",
    "cat": "ポケモンカード",
@@ -622,29 +663,7 @@
    "total": 28258,
    "tier": "normal",
    "peak": 35000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
-   "drop_pct": 0.0,
-   "ended": false,
-   "in_watch": true
-  },
-  {
-   "jan": "4948872850995",
-   "name": "プレイステーション5 デジタル・エディション “Marvel’s Wolverine” バトルイエロー リミテッドエディション (CFIJ-10033)",
-   "cat": "PlayStation5",
-   "price": 126000,
-   "memo": "印有減額なし",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/7269",
-   "list_price": 96980,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 28020,
-   "card_amt": 970,
-   "store_later_amt": 0,
-   "total": 28990,
-   "tier": "normal",
-   "peak": 126000,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -710,7 +729,7 @@
    "total": 25596,
    "tier": "normal",
    "peak": 31300,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -732,7 +751,7 @@
    "total": 24474,
    "tier": "normal",
    "peak": 88200,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -754,7 +773,7 @@
    "total": 24220,
    "tier": "normal",
    "peak": 245000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -776,7 +795,7 @@
    "total": 18773,
    "tier": "normal",
    "peak": 25000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -798,7 +817,29 @@
    "total": 17773,
    "tier": "normal",
    "peak": 24000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
+   "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
+   "jan": "4521329361505",
+   "name": "ポケモンカード S&V 強化拡張パック  超電ブレイカー BOX [SV8]",
+   "cat": "ポケモンカード",
+   "price": 23000,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6317",
+   "list_price": 5400,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 16600,
+   "card_amt": 54,
+   "store_later_amt": 0,
+   "total": 16654,
+   "tier": "normal",
+   "peak": 23000,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -820,7 +861,29 @@
    "total": 16571,
    "tier": "normal",
    "peak": 84000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
+   "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
+   "jan": "4549576275383",
+   "name": "新型版 Xbox Series X 本体 ディスクモデル 1TB EP2-63835",
+   "cat": "Xbox",
+   "price": 134100,
+   "memo": "必ずJAN・型番をご確認ください。\n印有減額なし。\nシールが剥がれているものは買取不可。",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6651",
+   "list_price": 117980,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 15120,
+   "card_amt": 1180,
+   "store_later_amt": 0,
+   "total": 16300,
+   "tier": "normal",
+   "peak": 134100,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -842,30 +905,8 @@
    "total": 14773,
    "tier": "normal",
    "peak": 22800,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 7.9,
-   "ended": false,
-   "in_watch": true
-  },
-  {
-   "jan": "4549576275383",
-   "name": "新型版 Xbox Series X 本体 ディスクモデル 1TB EP2-63835",
-   "cat": "Xbox",
-   "price": 133300,
-   "memo": "必ずJAN・型番をご確認ください。\n印有減額なし。\nシールが剥がれているものは買取不可。",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6651",
-   "list_price": 117980,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 14320,
-   "card_amt": 1180,
-   "store_later_amt": 0,
-   "total": 15500,
-   "tier": "normal",
-   "peak": 133300,
-   "peak_at": "2026-12-15T20:20:01+09:00",
-   "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
   },
@@ -886,7 +927,7 @@
    "total": 14355,
    "tier": "normal",
    "peak": 20800,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -908,7 +949,7 @@
    "total": 14398,
    "tier": "normal",
    "peak": 35000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -930,52 +971,8 @@
    "total": 13973,
    "tier": "normal",
    "peak": 20700,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 2.4,
-   "ended": false,
-   "in_watch": true
-  },
-  {
-   "jan": "4521329427300",
-   "name": "ポケモンカード S&V 拡張パックデラックス ブラックボルト BOX [SV11B_DX]",
-   "cat": "ポケモンカード",
-   "price": 20500,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6321",
-   "list_price": 5800,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 13700,
-   "card_amt": 58,
-   "store_later_amt": 0,
-   "total": 13758,
-   "tier": "normal",
-   "peak": 20500,
-   "peak_at": "2026-12-02T13:20:01+09:00",
-   "drop_pct": 0.0,
-   "ended": false,
-   "in_watch": true
-  },
-  {
-   "jan": "4521329361505",
-   "name": "ポケモンカード S&V 強化拡張パック  超電ブレイカー BOX [SV8]",
-   "cat": "ポケモンカード",
-   "price": 20000,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6317",
-   "list_price": 5400,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 13600,
-   "card_amt": 54,
-   "store_later_amt": 0,
-   "total": 13654,
-   "tier": "normal",
-   "peak": 20000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
-   "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
   },
@@ -983,20 +980,20 @@
    "jan": "4549576247038",
    "name": "マイクロソフト Microsoft Xbox Series X 本体 1TB ホワイト デジタルエディション EP2-00708",
    "cat": "Xbox",
-   "price": 124300,
+   "price": 124600,
    "memo": "印有減額なし。\nシールが剥がれているものは買取不可。",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/4756",
    "list_price": 109980,
    "list_asof": "2026-11-17",
    "edition": "",
-   "cash": 13320,
+   "cash": 13620,
    "card_amt": 1100,
    "store_later_amt": 0,
-   "total": 14420,
+   "total": 14720,
    "tier": "normal",
-   "peak": 124300,
-   "peak_at": "2026-12-15T20:20:01+09:00",
+   "peak": 124600,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1018,7 +1015,7 @@
    "total": 13674,
    "tier": "normal",
    "peak": 77400,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1040,7 +1037,7 @@
    "total": 12496,
    "tier": "normal",
    "peak": 18200,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1062,7 +1059,29 @@
    "total": 12474,
    "tier": "normal",
    "peak": 76200,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
+   "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
+   "jan": "4521329374659",
+   "name": "ポケモンカード S&V 拡張パック ロケット団の栄光 BOX [SV10]",
+   "cat": "ポケモンカード",
+   "price": 18200,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6359",
+   "list_price": 5400,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 11800,
+   "card_amt": 54,
+   "store_later_amt": 0,
+   "total": 11854,
+   "tier": "normal",
+   "peak": 18200,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1084,8 +1103,30 @@
    "total": 11822,
    "tier": "normal",
    "peak": 15000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
+   "jan": "4521329427300",
+   "name": "ポケモンカード S&V 拡張パックデラックス ブラックボルト BOX [SV11B_DX]",
+   "cat": "ポケモンカード",
+   "price": 18500,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6321",
+   "list_price": 5800,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 11700,
+   "card_amt": 58,
+   "store_later_amt": 0,
+   "total": 11758,
+   "tier": "normal",
+   "peak": 20500,
+   "peak_at": "2026-12-02T20:20:01+09:00",
+   "drop_pct": 9.8,
    "ended": false,
    "in_watch": true
   },
@@ -1106,10 +1147,95 @@
    "total": 11273,
    "tier": "normal",
    "peak": 17500,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
+  },
+  {
+   "jan": "4521329427768",
+   "name": "ポケモンカード S&V 拡張パック ブラックボルト BOX [SV11B]",
+   "cat": "ポケモンカード",
+   "price": 18000,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6319",
+   "list_price": 5800,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 11200,
+   "card_amt": 58,
+   "store_later_amt": 0,
+   "total": 11258,
+   "tier": "normal",
+   "peak": 18000,
+   "peak_at": "2026-12-16T13:20:01+09:00",
+   "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
+   "jan": "4521329427324",
+   "name": "ポケモンカード S&V 拡張パックデラックス ホワイトフレア BOX [SV11W_DX]",
+   "cat": "ポケモンカード",
+   "price": 18000,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6322",
+   "list_price": 5800,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 11200,
+   "card_amt": 58,
+   "store_later_amt": 0,
+   "total": 11258,
+   "tier": "normal",
+   "peak": 18000,
+   "peak_at": "2026-12-16T13:20:01+09:00",
+   "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
+   "jan": "4521329427782",
+   "name": "ポケモンカード S&V 拡張パック ホワイトフレア BOX [SV11W]",
+   "cat": "ポケモンカード",
+   "price": 17800,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6320",
+   "list_price": 5800,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 11000,
+   "card_amt": 58,
+   "store_later_amt": 0,
+   "total": 11058,
+   "tier": "normal",
+   "peak": 17800,
+   "peak_at": "2026-12-16T13:20:01+09:00",
+   "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
+   "jan": "4901777359772",
+   "name": "山崎 LIMITED EDITION 2021 700ml 43％",
+   "cat": "山崎",
+   "price": 20500,
+   "memo": "箱なし、箱潰れ、ラベル欠損、買取不可、冊子必須\n外箱JANコード「4901777359772」のみ買取可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/1444",
+   "list_price": 8800,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 10700,
+   "card_amt": 88,
+   "store_later_amt": 0,
+   "total": 10788,
+   "tier": "normal",
+   "ended": true,
+   "in_watch": false
   },
   {
    "jan": "4582769965999",
@@ -1128,29 +1254,7 @@
    "total": 11274,
    "tier": "normal",
    "peak": 75000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
-   "drop_pct": 0.0,
-   "ended": false,
-   "in_watch": true
-  },
-  {
-   "jan": "4521329427768",
-   "name": "ポケモンカード S&V 拡張パック ブラックボルト BOX [SV11B]",
-   "cat": "ポケモンカード",
-   "price": 17400,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6319",
-   "list_price": 5800,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 10600,
-   "card_amt": 58,
-   "store_later_amt": 0,
-   "total": 10658,
-   "tier": "normal",
-   "peak": 17400,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1172,7 +1276,7 @@
    "total": 11220,
    "tier": "normal",
    "peak": 82500,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 1.2,
    "ended": false,
    "in_watch": true
@@ -1288,45 +1392,23 @@
    "in_watch": true
   },
   {
-   "jan": "4521329427324",
-   "name": "ポケモンカード S&V 拡張パックデラックス ホワイトフレア BOX [SV11W_DX]",
-   "cat": "ポケモンカード",
-   "price": 17000,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "jan": "4570118259509",
+   "name": "ONE PIECEカードゲーム プレミアムブースター THE BEST PRB-01 [BOX]",
+   "cat": "ワンピースカード",
+   "price": 16500,
+   "memo": "未開封BOXのみ買取可。",
    "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6322",
-   "list_price": 5800,
+   "url": "https://kaitori-rudeya.com/product/item/6501",
+   "list_price": 5500,
    "list_asof": "2026-11-17",
    "edition": "",
-   "cash": 10200,
-   "card_amt": 58,
+   "cash": 10000,
+   "card_amt": 55,
    "store_later_amt": 0,
-   "total": 10258,
+   "total": 10055,
    "tier": "normal",
-   "peak": 17000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
-   "drop_pct": 0.0,
-   "ended": false,
-   "in_watch": true
-  },
-  {
-   "jan": "4521329374659",
-   "name": "ポケモンカード S&V 拡張パック ロケット団の栄光 BOX [SV10]",
-   "cat": "ポケモンカード",
-   "price": 16600,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6359",
-   "list_price": 5400,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 10200,
-   "card_amt": 54,
-   "store_later_amt": 0,
-   "total": 10254,
-   "tier": "normal",
-   "peak": 16600,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak": 16500,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1348,7 +1430,48 @@
    "total": 9996,
    "tier": "normal",
    "peak": 15700,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
+   "drop_pct": 0.0,
+   "ended": false,
+   "in_watch": true
+  },
+  {
+   "jan": "4521329462424",
+   "name": "ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION BOX [M6a]",
+   "cat": "ポケモンカード",
+   "price": 18100,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/7373",
+   "list_price": 7200,
+   "list_asof": "2026-12-08",
+   "edition": "",
+   "cash": 9900,
+   "card_amt": 72,
+   "store_later_amt": 0,
+   "total": 9972,
+   "tier": "normal",
+   "ended": false,
+   "in_watch": false
+  },
+  {
+   "jan": "4521329374758",
+   "name": "ポケモンカードゲーム S&V 拡張パック 熱風のアリーナ BOX [SV9a]",
+   "cat": "ポケモンカード",
+   "price": 16000,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6414",
+   "list_price": 5400,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 9600,
+   "card_amt": 54,
+   "store_later_amt": 0,
+   "total": 9654,
+   "tier": "normal",
+   "peak": 16000,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1370,51 +1493,10 @@
    "total": 9573,
    "tier": "normal",
    "peak": 15800,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
-  },
-  {
-   "jan": "4521329427782",
-   "name": "ポケモンカード S&V 拡張パック ホワイトフレア BOX [SV11W]",
-   "cat": "ポケモンカード",
-   "price": 16200,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6320",
-   "list_price": 5800,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 9400,
-   "card_amt": 58,
-   "store_later_amt": 0,
-   "total": 9458,
-   "tier": "normal",
-   "peak": 16200,
-   "peak_at": "2026-12-02T13:20:01+09:00",
-   "drop_pct": 0.0,
-   "ended": false,
-   "in_watch": true
-  },
-  {
-   "jan": "4901777359772",
-   "name": "山崎 LIMITED EDITION 2021 700ml 43％",
-   "cat": "山崎",
-   "price": 19000,
-   "memo": "箱なし、箱潰れ、ラベル欠損、買取不可、冊子必須\n外箱JANコード「4901777359772」のみ買取可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/1444",
-   "list_price": 8800,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 9200,
-   "card_amt": 88,
-   "store_later_amt": 0,
-   "total": 9288,
-   "tier": "normal",
-   "ended": true,
-   "in_watch": false
   },
   {
    "jan": "4570118085047",
@@ -1433,29 +1515,29 @@
    "total": 9073,
    "tier": "normal",
    "peak": 15300,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
   },
   {
-   "jan": "4570118259509",
-   "name": "ONE PIECEカードゲーム プレミアムブースター THE BEST PRB-01 [BOX]",
-   "cat": "ワンピースカード",
-   "price": 15100,
-   "memo": "未開封BOXのみ買取可。",
+   "jan": "4521329362342",
+   "name": "ポケモンカード S&V ハイクラスパック テラスタルフェスex BOX [SV8a]",
+   "cat": "ポケモンカード",
+   "price": 15000,
+   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
    "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6501",
+   "url": "https://kaitori-rudeya.com/product/item/6318",
    "list_price": 5500,
-   "list_asof": "2026-11-17",
+   "list_asof": "2026-12-15",
    "edition": "",
-   "cash": 8600,
+   "cash": 8500,
    "card_amt": 55,
    "store_later_amt": 0,
-   "total": 8655,
+   "total": 8555,
    "tier": "normal",
-   "peak": 15100,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak": 15000,
+   "peak_at": "2026-12-16T13:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1477,7 +1559,7 @@
    "total": 8154,
    "tier": "normal",
    "peak": 14500,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1518,7 +1600,7 @@
    "total": 7020,
    "tier": "normal",
    "peak": 9000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1600,28 +1682,6 @@
    "in_watch": false
   },
   {
-   "jan": "4521329374758",
-   "name": "ポケモンカードゲーム S&V 拡張パック 熱風のアリーナ BOX [SV9a]",
-   "cat": "ポケモンカード",
-   "price": 13000,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6414",
-   "list_price": 5400,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 6600,
-   "card_amt": 54,
-   "store_later_amt": 0,
-   "total": 6654,
-   "tier": "normal",
-   "peak": 13000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
-   "drop_pct": 0.0,
-   "ended": false,
-   "in_watch": true
-  },
-  {
    "jan": "4521329346014",
    "name": "ポケモンカードゲーム S&V 拡張パック 黒炎の支配者 BOX [SV3]",
    "cat": "ポケモンカード",
@@ -1638,7 +1698,7 @@
    "total": 6654,
    "tier": "normal",
    "peak": 13000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1660,10 +1720,29 @@
    "total": 6654,
    "tier": "normal",
    "peak": 13000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
+  },
+  {
+   "jan": "4901777395459",
+   "name": "山崎 LIMITED EDITION 2023　700ml 43％",
+   "cat": "山崎",
+   "price": 18500,
+   "memo": "箱なし、箱潰れ、ラベル欠損、ホログラムシール無し買取不可、冊子必須\n外箱JANコード「4901777395459」のみ買取可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/3468",
+   "list_price": 11000,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 6500,
+   "card_amt": 110,
+   "store_later_amt": 0,
+   "total": 6610,
+   "tier": "normal",
+   "ended": true,
+   "in_watch": false
   },
   {
    "jan": "4521329463872",
@@ -1682,7 +1761,7 @@
    "total": 6775,
    "tier": "normal",
    "peak": 35000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1704,29 +1783,10 @@
    "total": 6515,
    "tier": "normal",
    "peak": 9000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
-  },
-  {
-   "jan": "4521329362342",
-   "name": "ポケモンカード S&V ハイクラスパック テラスタルフェスex BOX [SV8a]",
-   "cat": "ポケモンカード",
-   "price": 12700,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6318",
-   "list_price": 5500,
-   "list_asof": "2026-12-15",
-   "edition": "",
-   "cash": 6200,
-   "card_amt": 55,
-   "store_later_amt": 0,
-   "total": 6255,
-   "tier": "normal",
-   "ended": false,
-   "in_watch": false
   },
   {
    "jan": "9784089084632",
@@ -1745,7 +1805,7 @@
    "total": 6100,
    "tier": "normal",
    "peak": 12000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1767,7 +1827,7 @@
    "total": 5973,
    "tier": "normal",
    "peak": 12200,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1789,29 +1849,10 @@
    "total": 5773,
    "tier": "normal",
    "peak": 12000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
-  },
-  {
-   "jan": "4901777395459",
-   "name": "山崎 LIMITED EDITION 2023　700ml 43％",
-   "cat": "山崎",
-   "price": 17500,
-   "memo": "箱なし、箱潰れ、ラベル欠損、ホログラムシール無し買取不可、冊子必須\n外箱JANコード「4901777395459」のみ買取可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/3468",
-   "list_price": 11000,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 5500,
-   "card_amt": 110,
-   "store_later_amt": 0,
-   "total": 5610,
-   "tier": "normal",
-   "ended": true,
-   "in_watch": false
   },
   {
    "jan": "4521329431529",
@@ -1830,7 +1871,7 @@
    "total": 5454,
    "tier": "normal",
    "peak": 11800,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1852,10 +1893,29 @@
    "total": 5283,
    "tier": "normal",
    "peak": 12000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
+  },
+  {
+   "jan": "4901777395510",
+   "name": "響 ブロッサムハーモニー 2023 43% 700ml",
+   "cat": "響",
+   "price": 17000,
+   "memo": "箱なし、箱潰れ、ラベル欠損、ホログラムシール無し買取不可、冊子必須\n外箱JANコード「4901777395510」のみ買取可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/3469",
+   "list_price": 11000,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 5000,
+   "card_amt": 110,
+   "store_later_amt": 0,
+   "total": 5110,
+   "tier": "normal",
+   "ended": true,
+   "in_watch": false
   },
   {
    "jan": "4901777378124",
@@ -1893,7 +1953,7 @@
    "total": 4857,
    "tier": "normal",
    "peak": 11500,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1915,7 +1975,7 @@
    "total": 4773,
    "tier": "normal",
    "peak": 11000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1937,7 +1997,7 @@
    "total": 4555,
    "tier": "normal",
    "peak": 11000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1959,7 +2019,7 @@
    "total": 4431,
    "tier": "normal",
    "peak": 7500,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -1981,7 +2041,7 @@
    "total": 4366,
    "tier": "normal",
    "peak": 7000,
-   "peak_at": "2026-12-02T13:20:01+09:00",
+   "peak_at": "2026-12-02T20:20:01+09:00",
    "drop_pct": 0.0,
    "ended": false,
    "in_watch": true
@@ -2004,28 +2064,28 @@
    "tier": "normal",
    "ended": true,
    "in_watch": false
-  },
-  {
-   "jan": "4901777395510",
-   "name": "響 ブロッサムハーモニー 2023 43% 700ml",
-   "cat": "響",
-   "price": 16000,
-   "memo": "箱なし、箱潰れ、ラベル欠損、ホログラムシール無し買取不可、冊子必須\n外箱JANコード「4901777395510」のみ買取可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/3469",
-   "list_price": 11000,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 4000,
-   "card_amt": 110,
-   "store_later_amt": 0,
-   "total": 4110,
-   "tier": "normal",
-   "ended": true,
-   "in_watch": false
   }
  ],
  "point": [
+  {
+   "jan": "4901777415300",
+   "name": "サントリーウイスキー響 BLOSSOM HARMONY 2024EDITION  700mL",
+   "cat": "響",
+   "price": 18000,
+   "memo": "箱なし、箱潰れ、ラベル欠損、ホログラムシール無し買取不可、冊子必須",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/4452",
+   "list_price": 13200,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 3800,
+   "card_amt": 132,
+   "store_later_amt": 0,
+   "total": 3932,
+   "tier": "point",
+   "ended": true,
+   "in_watch": false
+  },
   {
    "jan": "4521329431277",
    "name": "ポケモンカードゲーム S&V スペシャルBOX ポケモンセンタートウホク",
@@ -2236,13 +2296,13 @@
    "in_watch": false
   },
   {
-   "jan": "4901777415300",
-   "name": "サントリーウイスキー響 BLOSSOM HARMONY 2024EDITION  700mL",
+   "jan": "4901777433502",
+   "name": "サントリーウイスキー 響 BLOSSOM HARMONY 2025 700ml",
    "cat": "響",
    "price": 17000,
    "memo": "箱なし、箱潰れ、ラベル欠損、ホログラムシール無し買取不可、冊子必須",
    "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/4452",
+   "url": "https://kaitori-rudeya.com/product/item/5839",
    "list_price": 13200,
    "list_asof": "2026-11-17",
    "edition": "",
@@ -2426,25 +2486,6 @@
    "in_watch": false
   },
   {
-   "jan": "4901777433502",
-   "name": "サントリーウイスキー 響 BLOSSOM HARMONY 2025 700ml",
-   "cat": "響",
-   "price": 16000,
-   "memo": "箱なし、箱潰れ、ラベル欠損、ホログラムシール無し買取不可、冊子必須",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/5839",
-   "list_price": 13200,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 1800,
-   "card_amt": 132,
-   "store_later_amt": 0,
-   "total": 1932,
-   "tier": "point",
-   "ended": true,
-   "in_watch": false
-  },
-  {
    "jan": "4521329394831",
    "name": "ポケモンカードゲーム S&V 拡張パック ワイルドフォース BOX [SV5K]",
    "cat": "ポケモンカード",
@@ -2616,6 +2657,25 @@
    "in_watch": false
   },
   {
+   "jan": "4901777188914",
+   "name": "山崎 12年 シングルモルト 700ml 43％",
+   "cat": "山崎",
+   "price": 19500,
+   "memo": "箱なし1500円減額、ラベル欠損、買取不可。\n100周年記念モデルもこちらでお申込みください。",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/1232",
+   "list_price": 17600,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 900,
+   "card_amt": 176,
+   "store_later_amt": 0,
+   "total": 1076,
+   "tier": "point",
+   "ended": false,
+   "in_watch": false
+  },
+  {
    "jan": "4582769865206",
    "name": "ONE PIECEカードゲーム プレミアムブースター ONE PIECE CARD THE BEST vol.2 PRB-02 [BOX]",
    "cat": "ワンピースカード",
@@ -2656,44 +2716,6 @@
  ],
  "loss": [
   {
-   "jan": "4521329322568",
-   "name": "ポケモンカードゲーム S&S 拡張パック 25th ANNIVERSARY COLLECTION BOX [S8a]",
-   "cat": "ポケモンカード",
-   "price": 35000,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": true,
-   "url": "https://kaitori-rudeya.com/product/item/7017",
-   "list_price": 4752,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 29248,
-   "card_amt": 48,
-   "store_later_amt": 0,
-   "total": 29296,
-   "tier": "stopped",
-   "ended": false,
-   "in_watch": false
-  },
-  {
-   "jan": "4521329462424",
-   "name": "ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION BOX [M6a]",
-   "cat": "ポケモンカード",
-   "price": 14500,
-   "memo": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可",
-   "stopped": true,
-   "url": "https://kaitori-rudeya.com/product/item/7373",
-   "list_price": 7200,
-   "list_asof": "2026-12-08",
-   "edition": "",
-   "cash": 6300,
-   "card_amt": 72,
-   "store_later_amt": 0,
-   "total": 6372,
-   "tier": "stopped",
-   "ended": false,
-   "in_watch": false
-  },
-  {
    "jan": "4904810085515",
    "name": "BEYBLADE X UX-00 スターター サムライセイバー5-60K メタルコート:サムライブルー サッカー日本代表Ver",
    "cat": "ベイブレード",
@@ -2713,25 +2735,6 @@
    "in_watch": false
   },
   {
-   "jan": "4901777188914",
-   "name": "山崎 12年 シングルモルト 700ml 43％",
-   "cat": "山崎",
-   "price": 19400,
-   "memo": "箱なし1500円減額、ラベル欠損、買取不可。\n100周年記念モデルもこちらでお申込みください。",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/1232",
-   "list_price": 17600,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 800,
-   "card_amt": 176,
-   "store_later_amt": 0,
-   "total": 976,
-   "tier": "loss",
-   "ended": false,
-   "in_watch": false
-  },
-  {
    "jan": "4521329394848",
    "name": "ポケモンカードゲーム S&V 拡張パック サイバージャッジ BOX [SV5M]",
    "cat": "ポケモンカード",
@@ -2746,6 +2749,25 @@
    "card_amt": 54,
    "store_later_amt": 0,
    "total": 954,
+   "tier": "loss",
+   "ended": false,
+   "in_watch": false
+  },
+  {
+   "jan": "4948872417419",
+   "name": "プレイステーション5 PlayStation5 デジタル・エディション 日本語専用 (CFI-2200B01)",
+   "cat": "PlayStation5",
+   "price": 56400,
+   "memo": "印有減額なし 2026年9月以降製造モデル -5,000円 (※製造時期の判別方法は注意事項を参照) 開封済みシール -3,000円 シリアルナンバーシールに欠損がある場合買取不可。",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6453",
+   "list_price": 55000,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 400,
+   "card_amt": 550,
+   "store_later_amt": 0,
+   "total": 950,
    "tier": "loss",
    "ended": false,
    "in_watch": false
@@ -2784,25 +2806,6 @@
    "card_amt": 62,
    "store_later_amt": 0,
    "total": 862,
-   "tier": "loss",
-   "ended": false,
-   "in_watch": false
-  },
-  {
-   "jan": "4948872417419",
-   "name": "プレイステーション5 PlayStation5 デジタル・エディション 日本語専用 (CFI-2200B01)",
-   "cat": "PlayStation5",
-   "price": 56100,
-   "memo": "印有減額なし 2026年9月以降製造モデル -5,000円 (※製造時期の判別方法は注意事項を参照) 開封済みシール -3,000円 シリアルナンバーシールに欠損がある場合買取不可。",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6453",
-   "list_price": 55000,
-   "list_asof": "2026-11-17",
-   "edition": "",
-   "cash": 100,
-   "card_amt": 550,
-   "store_later_amt": 0,
-   "total": 650,
    "tier": "loss",
    "ended": false,
    "in_watch": false
@@ -3052,6 +3055,25 @@
    "total": 176,
    "tier": "loss",
    "ended": false,
+   "in_watch": false
+  },
+  {
+   "jan": "4901777415096",
+   "name": "山崎 サントリーシングルモルトウイスキー 山崎 Story of the Distillery 2024EDITION  700ml",
+   "cat": "山崎",
+   "price": 17500,
+   "memo": "箱なし、箱潰れ、ラベル欠損、ホログラムシール無し買取不可、冊子必須",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/4451",
+   "list_price": 16500,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": 0,
+   "card_amt": 165,
+   "store_later_amt": 0,
+   "total": 165,
+   "tier": "loss",
+   "ended": true,
    "in_watch": false
   },
   {
@@ -3414,6 +3436,44 @@
    "tier": "loss",
    "ended": false,
    "in_watch": false
+  },
+  {
+   "jan": "4582770058390",
+   "name": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士 OP-17 [カートン]",
+   "cat": "ワンピースカード",
+   "price": 69000,
+   "memo": "未開封カートンのみ買取可。BOXではございませんのでご注意ください。",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/7326",
+   "list_price": 69120,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": -1120,
+   "card_amt": 691,
+   "store_later_amt": 0,
+   "total": -429,
+   "tier": "loss",
+   "ended": false,
+   "in_watch": false
+  },
+  {
+   "jan": "4904810098775",
+   "name": "BEYBLADE X CX-11 エンペラーマイトデッキセット",
+   "cat": "ベイブレード",
+   "price": 5500,
+   "memo": "新品未開封品のみ買取可。\n防犯シールは綺麗に剥がしていただいてのご売却をお願いします。",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/7160",
+   "list_price": 5000,
+   "list_asof": "2026-11-17",
+   "edition": "",
+   "cash": -500,
+   "card_amt": 50,
+   "store_later_amt": 0,
+   "total": -450,
+   "tier": "loss",
+   "ended": false,
+   "in_watch": false
   }
  ],
  "unpriced": [
@@ -3715,17 +3775,6 @@
    "in_watch": false
   },
   {
-   "jan": "4549292254594",
-   "name": "CANON(キヤノン) EOS C50 ボディ",
-   "cat": "デジタル一眼カメラ",
-   "price": 430000,
-   "memo": "店舗印あり買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/6349",
-   "tier": "unpriced",
-   "in_watch": false
-  },
-  {
    "jan": "4549292246339",
    "name": "CANON(キヤノン) EOS R6 Mark III RF24-105L IS USM レンズキット",
    "cat": "デジタル一眼カメラ",
@@ -3766,6 +3815,17 @@
    "memo": "保証書店舗印あり-20000円\nキャッシュバックキャンペーン登録済商品買取不可",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/5932",
+   "tier": "unpriced",
+   "in_watch": false
+  },
+  {
+   "jan": "4549292254594",
+   "name": "CANON(キヤノン) EOS C50 ボディ",
+   "cat": "デジタル一眼カメラ",
+   "price": 415000,
+   "memo": "店舗印あり買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/6349",
    "tier": "unpriced",
    "in_watch": false
   },
@@ -3979,17 +4039,6 @@
    "in_watch": false
   },
   {
-   "jan": "4549292157345",
-   "name": "CANON(キヤノン) EOS R5 ボディ",
-   "cat": "デジタル一眼カメラ",
-   "price": 325000,
-   "memo": "店舗印あり買取不可",
-   "stopped": false,
-   "url": "https://kaitori-rudeya.com/product/item/367",
-   "tier": "unpriced",
-   "in_watch": false
-  },
-  {
    "jan": "4548736181151",
    "name": "SONY(ソニー) α7 V ILCE-7M5M ズームレンズキット",
    "cat": "デジタル一眼カメラ",
@@ -4085,6 +4134,17 @@
    "memo": "店舗印あり買取不可",
    "stopped": false,
    "url": "https://kaitori-rudeya.com/product/item/4396",
+   "tier": "unpriced",
+   "in_watch": false
+  },
+  {
+   "jan": "4549292157345",
+   "name": "CANON(キヤノン) EOS R5 ボディ",
+   "cat": "デジタル一眼カメラ",
+   "price": 298000,
+   "memo": "店舗印あり買取不可",
+   "stopped": false,
+   "url": "https://kaitori-rudeya.com/product/item/367",
    "tier": "unpriced",
    "in_watch": false
   },
@@ -4748,6 +4808,12 @@
    "added_at": "2026-12-03T08:20:00+09:00",
    "tier": "normal",
    "cash_at_add": 4420
+  },
+  "4521329362342": {
+   "name": "ポケモンカード S&V ハイクラスパック テラスタルフェスex BOX [SV8a]",
+   "added_at": "2026-12-16T13:20:01+09:00",
+   "tier": "normal",
+   "cash_at_add": 8500
   }
  },
  "removed": [
@@ -5097,10 +5163,6 @@
  "series": {
   "4948872417075": [
    [
-    "2026-12-02T13:20",
-    231000
-   ],
-   [
     "2026-12-02T20:20",
     231000
    ],
@@ -5263,14 +5325,14 @@
    [
     "2026-12-16T08:20",
     251600
+   ],
+   [
+    "2026-12-16T13:20",
+    252100
    ]
   ],
   "4948872416320": [
    [
-    "2026-12-02T13:20",
-    231000
-   ],
-   [
     "2026-12-02T20:20",
     231000
    ],
@@ -5433,13 +5495,13 @@
    [
     "2026-12-16T08:20",
     251600
+   ],
+   [
+    "2026-12-16T13:20",
+    252100
    ]
   ],
   "4948872416580": [
-   [
-    "2026-12-02T13:20",
-    200000
-   ],
    [
     "2026-12-02T20:20",
     200000
@@ -5602,15 +5664,15 @@
    ],
    [
     "2026-12-16T08:20",
+    250000
+   ],
+   [
+    "2026-12-16T13:20",
     250000
    ]
   ],
   "4570118002167": [
    [
-    "2026-12-02T13:20",
-    425000
-   ],
-   [
     "2026-12-02T20:20",
     425000
    ],
@@ -5772,15 +5834,15 @@
    ],
    [
     "2026-12-16T08:20",
+    425000
+   ],
+   [
+    "2026-12-16T13:20",
     425000
    ]
   ],
   "4549660853268": [
    [
-    "2026-12-02T13:20",
-    390000
-   ],
-   [
     "2026-12-02T20:20",
     390000
    ],
@@ -5942,15 +6004,15 @@
    ],
    [
     "2026-12-16T08:20",
+    390000
+   ],
+   [
+    "2026-12-16T13:20",
     390000
    ]
   ],
   "4582769734311": [
    [
-    "2026-12-02T13:20",
-    276600
-   ],
-   [
     "2026-12-02T20:20",
     276600
    ],
@@ -6112,15 +6174,15 @@
    ],
    [
     "2026-12-16T08:20",
+    276600
+   ],
+   [
+    "2026-12-16T13:20",
     276600
    ]
   ],
   "4582769721816": [
    [
-    "2026-12-02T13:20",
-    251400
-   ],
-   [
     "2026-12-02T20:20",
     251400
    ],
@@ -6282,15 +6344,15 @@
    ],
    [
     "2026-12-16T08:20",
+    251400
+   ],
+   [
+    "2026-12-16T13:20",
     251400
    ]
   ],
   "4549660860488": [
    [
-    "2026-12-02T13:20",
-    221000
-   ],
-   [
     "2026-12-02T20:20",
     221000
    ],
@@ -6452,15 +6514,15 @@
    ],
    [
     "2026-12-16T08:20",
+    221000
+   ],
+   [
+    "2026-12-16T13:20",
     221000
    ]
   ],
   "4570118001900": [
    [
-    "2026-12-02T13:20",
-    213000
-   ],
-   [
     "2026-12-02T20:20",
     213000
    ],
@@ -6622,15 +6684,15 @@
    ],
    [
     "2026-12-16T08:20",
+    213000
+   ],
+   [
+    "2026-12-16T13:20",
     213000
    ]
   ],
   "4549660863182": [
    [
-    "2026-12-02T13:20",
-    192000
-   ],
-   [
     "2026-12-02T20:20",
     192000
    ],
@@ -6792,15 +6854,15 @@
    ],
    [
     "2026-12-16T08:20",
+    192000
+   ],
+   [
+    "2026-12-16T13:20",
     192000
    ]
   ],
   "4549660954941": [
    [
-    "2026-12-02T13:20",
-    193000
-   ],
-   [
     "2026-12-02T20:20",
     193000
    ],
@@ -6962,15 +7024,15 @@
    ],
    [
     "2026-12-16T08:20",
+    193000
+   ],
+   [
+    "2026-12-16T13:20",
     193000
    ]
   ],
   "4570118084910": [
    [
-    "2026-12-02T13:20",
-    186600
-   ],
-   [
     "2026-12-02T20:20",
     186600
    ],
@@ -7132,15 +7194,15 @@
    ],
    [
     "2026-12-16T08:20",
+    186600
+   ],
+   [
+    "2026-12-16T13:20",
     186600
    ]
   ],
   "4570118259370": [
    [
-    "2026-12-02T13:20",
-    149400
-   ],
-   [
     "2026-12-02T20:20",
     149400
    ],
@@ -7302,15 +7364,15 @@
    ],
    [
     "2026-12-16T08:20",
+    149400
+   ],
+   [
+    "2026-12-16T13:20",
     149400
    ]
   ],
   "4582769864865": [
    [
-    "2026-12-02T13:20",
-    147000
-   ],
-   [
     "2026-12-02T20:20",
     147000
    ],
@@ -7472,15 +7534,15 @@
    ],
    [
     "2026-12-16T08:20",
+    147000
+   ],
+   [
+    "2026-12-16T13:20",
     147000
    ]
   ],
   "4570118145529": [
    [
-    "2026-12-02T13:20",
-    129000
-   ],
-   [
     "2026-12-02T20:20",
     129000
    ],
@@ -7642,15 +7704,15 @@
    ],
    [
     "2026-12-16T08:20",
+    129000
+   ],
+   [
+    "2026-12-16T13:20",
     129000
    ]
   ],
   "4582769796821": [
    [
-    "2026-12-02T13:20",
-    124200
-   ],
-   [
     "2026-12-02T20:20",
     124200
    ],
@@ -7812,15 +7874,15 @@
    ],
    [
     "2026-12-16T08:20",
+    124200
+   ],
+   [
+    "2026-12-16T13:20",
     124200
    ]
   ],
   "4582769937613": [
    [
-    "2026-12-02T13:20",
-    118200
-   ],
-   [
     "2026-12-02T20:20",
     118200
    ],
@@ -7982,15 +8044,15 @@
    ],
    [
     "2026-12-16T08:20",
+    118200
+   ],
+   [
+    "2026-12-16T13:20",
     118200
    ]
   ],
   "0814585022513": [
    [
-    "2026-12-02T13:20",
-    165200
-   ],
-   [
     "2026-12-02T20:20",
     165200
    ],
@@ -8152,15 +8214,15 @@
    ],
    [
     "2026-12-16T08:20",
+    163900
+   ],
+   [
+    "2026-12-16T13:20",
     163900
    ]
   ],
   "4948872850391": [
    [
-    "2026-12-02T13:20",
-    123000
-   ],
-   [
     "2026-12-02T20:20",
     123600
    ],
@@ -8323,13 +8385,13 @@
    [
     "2026-12-16T08:20",
     134100
+   ],
+   [
+    "2026-12-16T13:20",
+    134600
    ]
   ],
   "4582769864872": [
-   [
-    "2026-12-02T13:20",
-    108600
-   ],
    [
     "2026-12-02T20:20",
     108600
@@ -8492,15 +8554,15 @@
    ],
    [
     "2026-12-16T08:20",
+    108600
+   ],
+   [
+    "2026-12-16T13:20",
     108600
    ]
   ],
   "4582769707100": [
    [
-    "2026-12-02T13:20",
-    107400
-   ],
-   [
     "2026-12-02T20:20",
     107400
    ],
@@ -8663,13 +8725,13 @@
    [
     "2026-12-16T08:20",
     107400
+   ],
+   [
+    "2026-12-16T13:20",
+    107400
    ]
   ],
   "4948872415934": [
-   [
-    "2026-12-02T13:20",
-    123000
-   ],
    [
     "2026-12-02T20:20",
     123600
@@ -8833,14 +8895,14 @@
    [
     "2026-12-16T08:20",
     134100
+   ],
+   [
+    "2026-12-16T13:20",
+    134600
    ]
   ],
   "4948872415910": [
    [
-    "2026-12-02T13:20",
-    115200
-   ],
-   [
     "2026-12-02T20:20",
     115600
    ],
@@ -9003,14 +9065,184 @@
    [
     "2026-12-16T08:20",
     126000
+   ],
+   [
+    "2026-12-16T13:20",
+    126400
+   ]
+  ],
+  "4521329322568": [
+   [
+    "2026-12-02T20:20",
+    35000
+   ],
+   [
+    "2026-12-03T08:20",
+    35000
+   ],
+   [
+    "2026-12-03T13:20",
+    35000
+   ],
+   [
+    "2026-12-03T20:20",
+    35000
+   ],
+   [
+    "2026-12-04T08:20",
+    35000
+   ],
+   [
+    "2026-12-04T13:20",
+    35000
+   ],
+   [
+    "2026-12-04T20:20",
+    35000
+   ],
+   [
+    "2026-12-05T08:20",
+    35000
+   ],
+   [
+    "2026-12-05T13:20",
+    35000
+   ],
+   [
+    "2026-12-05T20:20",
+    35000
+   ],
+   [
+    "2026-12-06T08:20",
+    35000
+   ],
+   [
+    "2026-12-06T13:20",
+    35000
+   ],
+   [
+    "2026-12-06T20:20",
+    35000
+   ],
+   [
+    "2026-12-07T08:20",
+    35000
+   ],
+   [
+    "2026-12-07T13:20",
+    35000
+   ],
+   [
+    "2026-12-07T20:20",
+    35000
+   ],
+   [
+    "2026-12-08T08:20",
+    35000
+   ],
+   [
+    "2026-12-08T13:20",
+    35000
+   ],
+   [
+    "2026-12-08T20:20",
+    35000
+   ],
+   [
+    "2026-12-09T08:20",
+    35000
+   ],
+   [
+    "2026-12-09T13:20",
+    35000
+   ],
+   [
+    "2026-12-09T20:20",
+    35000
+   ],
+   [
+    "2026-12-10T08:20",
+    35000
+   ],
+   [
+    "2026-12-10T13:20",
+    35000
+   ],
+   [
+    "2026-12-10T20:20",
+    35000
+   ],
+   [
+    "2026-12-11T08:20",
+    35000
+   ],
+   [
+    "2026-12-11T13:20",
+    35000
+   ],
+   [
+    "2026-12-11T20:20",
+    35000
+   ],
+   [
+    "2026-12-12T08:20",
+    35000
+   ],
+   [
+    "2026-12-12T13:20",
+    35000
+   ],
+   [
+    "2026-12-12T20:20",
+    35000
+   ],
+   [
+    "2026-12-13T08:20",
+    35000
+   ],
+   [
+    "2026-12-13T13:20",
+    35000
+   ],
+   [
+    "2026-12-13T20:20",
+    35000
+   ],
+   [
+    "2026-12-14T08:20",
+    35000
+   ],
+   [
+    "2026-12-14T13:20",
+    35000
+   ],
+   [
+    "2026-12-14T20:20",
+    35000
+   ],
+   [
+    "2026-12-15T08:20",
+    35000
+   ],
+   [
+    "2026-12-15T13:20",
+    35000
+   ],
+   [
+    "2026-12-15T20:20",
+    35000
+   ],
+   [
+    "2026-12-16T08:20",
+    35000
+   ],
+   [
+    "2026-12-16T13:20",
+    40000
    ]
   ],
   "4948872416542": [
    [
-    "2026-12-02T13:20",
-    81200
-   ],
-   [
     "2026-12-02T20:20",
     81200
    ],
@@ -9173,183 +9405,13 @@
    [
     "2026-12-16T08:20",
     112500
-   ]
-  ],
-  "4521329346038": [
-   [
-    "2026-12-02T13:20",
-    35000
    ],
    [
-    "2026-12-02T20:20",
-    35000
-   ],
-   [
-    "2026-12-03T08:20",
-    35000
-   ],
-   [
-    "2026-12-03T13:20",
-    35000
-   ],
-   [
-    "2026-12-03T20:20",
-    35000
-   ],
-   [
-    "2026-12-04T08:20",
-    35000
-   ],
-   [
-    "2026-12-04T13:20",
-    35000
-   ],
-   [
-    "2026-12-04T20:20",
-    35000
-   ],
-   [
-    "2026-12-05T08:20",
-    35000
-   ],
-   [
-    "2026-12-05T13:20",
-    35000
-   ],
-   [
-    "2026-12-05T20:20",
-    35000
-   ],
-   [
-    "2026-12-06T08:20",
-    35000
-   ],
-   [
-    "2026-12-06T13:20",
-    35000
-   ],
-   [
-    "2026-12-06T20:20",
-    35000
-   ],
-   [
-    "2026-12-07T08:20",
-    35000
-   ],
-   [
-    "2026-12-07T13:20",
-    35000
-   ],
-   [
-    "2026-12-07T20:20",
-    35000
-   ],
-   [
-    "2026-12-08T08:20",
-    35000
-   ],
-   [
-    "2026-12-08T13:20",
-    35000
-   ],
-   [
-    "2026-12-08T20:20",
-    35000
-   ],
-   [
-    "2026-12-09T08:20",
-    35000
-   ],
-   [
-    "2026-12-09T13:20",
-    35000
-   ],
-   [
-    "2026-12-09T20:20",
-    35000
-   ],
-   [
-    "2026-12-10T08:20",
-    35000
-   ],
-   [
-    "2026-12-10T13:20",
-    35000
-   ],
-   [
-    "2026-12-10T20:20",
-    35000
-   ],
-   [
-    "2026-12-11T08:20",
-    35000
-   ],
-   [
-    "2026-12-11T13:20",
-    35000
-   ],
-   [
-    "2026-12-11T20:20",
-    35000
-   ],
-   [
-    "2026-12-12T08:20",
-    35000
-   ],
-   [
-    "2026-12-12T13:20",
-    35000
-   ],
-   [
-    "2026-12-12T20:20",
-    35000
-   ],
-   [
-    "2026-12-13T08:20",
-    35000
-   ],
-   [
-    "2026-12-13T13:20",
-    35000
-   ],
-   [
-    "2026-12-13T20:20",
-    35000
-   ],
-   [
-    "2026-12-14T08:20",
-    35000
-   ],
-   [
-    "2026-12-14T13:20",
-    35000
-   ],
-   [
-    "2026-12-14T20:20",
-    35000
-   ],
-   [
-    "2026-12-15T08:20",
-    35000
-   ],
-   [
-    "2026-12-15T13:20",
-    35000
-   ],
-   [
-    "2026-12-15T20:20",
-    35000
-   ],
-   [
-    "2026-12-16T08:20",
-    35000
+    "2026-12-16T13:20",
+    112500
    ]
   ],
   "4948872850995": [
-   [
-    "2026-12-02T13:20",
-    115200
-   ],
    [
     "2026-12-02T20:20",
     115600
@@ -9513,13 +9575,183 @@
    [
     "2026-12-16T08:20",
     126000
+   ],
+   [
+    "2026-12-16T13:20",
+    126400
+   ]
+  ],
+  "4521329346038": [
+   [
+    "2026-12-02T20:20",
+    35000
+   ],
+   [
+    "2026-12-03T08:20",
+    35000
+   ],
+   [
+    "2026-12-03T13:20",
+    35000
+   ],
+   [
+    "2026-12-03T20:20",
+    35000
+   ],
+   [
+    "2026-12-04T08:20",
+    35000
+   ],
+   [
+    "2026-12-04T13:20",
+    35000
+   ],
+   [
+    "2026-12-04T20:20",
+    35000
+   ],
+   [
+    "2026-12-05T08:20",
+    35000
+   ],
+   [
+    "2026-12-05T13:20",
+    35000
+   ],
+   [
+    "2026-12-05T20:20",
+    35000
+   ],
+   [
+    "2026-12-06T08:20",
+    35000
+   ],
+   [
+    "2026-12-06T13:20",
+    35000
+   ],
+   [
+    "2026-12-06T20:20",
+    35000
+   ],
+   [
+    "2026-12-07T08:20",
+    35000
+   ],
+   [
+    "2026-12-07T13:20",
+    35000
+   ],
+   [
+    "2026-12-07T20:20",
+    35000
+   ],
+   [
+    "2026-12-08T08:20",
+    35000
+   ],
+   [
+    "2026-12-08T13:20",
+    35000
+   ],
+   [
+    "2026-12-08T20:20",
+    35000
+   ],
+   [
+    "2026-12-09T08:20",
+    35000
+   ],
+   [
+    "2026-12-09T13:20",
+    35000
+   ],
+   [
+    "2026-12-09T20:20",
+    35000
+   ],
+   [
+    "2026-12-10T08:20",
+    35000
+   ],
+   [
+    "2026-12-10T13:20",
+    35000
+   ],
+   [
+    "2026-12-10T20:20",
+    35000
+   ],
+   [
+    "2026-12-11T08:20",
+    35000
+   ],
+   [
+    "2026-12-11T13:20",
+    35000
+   ],
+   [
+    "2026-12-11T20:20",
+    35000
+   ],
+   [
+    "2026-12-12T08:20",
+    35000
+   ],
+   [
+    "2026-12-12T13:20",
+    35000
+   ],
+   [
+    "2026-12-12T20:20",
+    35000
+   ],
+   [
+    "2026-12-13T08:20",
+    35000
+   ],
+   [
+    "2026-12-13T13:20",
+    35000
+   ],
+   [
+    "2026-12-13T20:20",
+    35000
+   ],
+   [
+    "2026-12-14T08:20",
+    35000
+   ],
+   [
+    "2026-12-14T13:20",
+    35000
+   ],
+   [
+    "2026-12-14T20:20",
+    35000
+   ],
+   [
+    "2026-12-15T08:20",
+    35000
+   ],
+   [
+    "2026-12-15T13:20",
+    35000
+   ],
+   [
+    "2026-12-15T20:20",
+    35000
+   ],
+   [
+    "2026-12-16T08:20",
+    35000
+   ],
+   [
+    "2026-12-16T13:20",
+    35000
    ]
   ],
   "4948872016940": [
-   [
-    "2026-12-02T13:20",
-    125200
-   ],
    [
     "2026-12-02T20:20",
     126000
@@ -9683,13 +9915,13 @@
    [
     "2026-12-16T08:20",
     135500
+   ],
+   [
+    "2026-12-16T13:20",
+    135500
    ]
   ],
   "4948872016957": [
-   [
-    "2026-12-02T13:20",
-    115500
-   ],
    [
     "2026-12-02T20:20",
     117000
@@ -9853,13 +10085,13 @@
    [
     "2026-12-16T08:20",
     127500
+   ],
+   [
+    "2026-12-16T13:20",
+    127500
    ]
   ],
   "4549660853503": [
-   [
-    "2026-12-02T13:20",
-    31300
-   ],
    [
     "2026-12-02T20:20",
     31300
@@ -10022,15 +10254,15 @@
    ],
    [
     "2026-12-16T08:20",
+    31300
+   ],
+   [
+    "2026-12-16T13:20",
     31300
    ]
   ],
   "4570118213686": [
    [
-    "2026-12-02T13:20",
-    88200
-   ],
-   [
     "2026-12-02T20:20",
     88200
    ],
@@ -10192,15 +10424,15 @@
    ],
    [
     "2026-12-16T08:20",
+    88200
+   ],
+   [
+    "2026-12-16T13:20",
     88200
    ]
   ],
   "4549212311871": [
    [
-    "2026-12-02T13:20",
-    245000
-   ],
-   [
     "2026-12-02T20:20",
     245000
    ],
@@ -10362,15 +10594,15 @@
    ],
    [
     "2026-12-16T08:20",
+    245000
+   ],
+   [
+    "2026-12-16T13:20",
     245000
    ]
   ],
   "4570118002174": [
    [
-    "2026-12-02T13:20",
-    25000
-   ],
-   [
     "2026-12-02T20:20",
     25000
    ],
@@ -10532,15 +10764,15 @@
    ],
    [
     "2026-12-16T08:20",
+    25000
+   ],
+   [
+    "2026-12-16T13:20",
     25000
    ]
   ],
   "4582769893971": [
    [
-    "2026-12-02T13:20",
-    24000
-   ],
-   [
     "2026-12-02T20:20",
     24000
    ],
@@ -10703,14 +10935,184 @@
    [
     "2026-12-16T08:20",
     24000
+   ],
+   [
+    "2026-12-16T13:20",
+    24000
+   ]
+  ],
+  "4521329361505": [
+   [
+    "2026-12-02T20:20",
+    20000
+   ],
+   [
+    "2026-12-03T08:20",
+    20000
+   ],
+   [
+    "2026-12-03T13:20",
+    20000
+   ],
+   [
+    "2026-12-03T20:20",
+    20000
+   ],
+   [
+    "2026-12-04T08:20",
+    20000
+   ],
+   [
+    "2026-12-04T13:20",
+    20000
+   ],
+   [
+    "2026-12-04T20:20",
+    20000
+   ],
+   [
+    "2026-12-05T08:20",
+    20000
+   ],
+   [
+    "2026-12-05T13:20",
+    20000
+   ],
+   [
+    "2026-12-05T20:20",
+    20000
+   ],
+   [
+    "2026-12-06T08:20",
+    20000
+   ],
+   [
+    "2026-12-06T13:20",
+    20000
+   ],
+   [
+    "2026-12-06T20:20",
+    20000
+   ],
+   [
+    "2026-12-07T08:20",
+    20000
+   ],
+   [
+    "2026-12-07T13:20",
+    20000
+   ],
+   [
+    "2026-12-07T20:20",
+    20000
+   ],
+   [
+    "2026-12-08T08:20",
+    20000
+   ],
+   [
+    "2026-12-08T13:20",
+    20000
+   ],
+   [
+    "2026-12-08T20:20",
+    20000
+   ],
+   [
+    "2026-12-09T08:20",
+    20000
+   ],
+   [
+    "2026-12-09T13:20",
+    20000
+   ],
+   [
+    "2026-12-09T20:20",
+    20000
+   ],
+   [
+    "2026-12-10T08:20",
+    20000
+   ],
+   [
+    "2026-12-10T13:20",
+    20000
+   ],
+   [
+    "2026-12-10T20:20",
+    20000
+   ],
+   [
+    "2026-12-11T08:20",
+    20000
+   ],
+   [
+    "2026-12-11T13:20",
+    20000
+   ],
+   [
+    "2026-12-11T20:20",
+    20000
+   ],
+   [
+    "2026-12-12T08:20",
+    20000
+   ],
+   [
+    "2026-12-12T13:20",
+    20000
+   ],
+   [
+    "2026-12-12T20:20",
+    20000
+   ],
+   [
+    "2026-12-13T08:20",
+    20000
+   ],
+   [
+    "2026-12-13T13:20",
+    20000
+   ],
+   [
+    "2026-12-13T20:20",
+    20000
+   ],
+   [
+    "2026-12-14T08:20",
+    20000
+   ],
+   [
+    "2026-12-14T13:20",
+    20000
+   ],
+   [
+    "2026-12-14T20:20",
+    20000
+   ],
+   [
+    "2026-12-15T08:20",
+    20000
+   ],
+   [
+    "2026-12-15T13:20",
+    20000
+   ],
+   [
+    "2026-12-15T20:20",
+    20000
+   ],
+   [
+    "2026-12-16T08:20",
+    20000
+   ],
+   [
+    "2026-12-16T13:20",
+    23000
    ]
   ],
   "4901777188907": [
    [
-    "2026-12-02T13:20",
-    84000
-   ],
-   [
     "2026-12-02T20:20",
     84000
    ],
@@ -10873,183 +11275,13 @@
    [
     "2026-12-16T08:20",
     84000
-   ]
-  ],
-  "4582769774683": [
-   [
-    "2026-12-02T13:20",
-    22800
    ],
    [
-    "2026-12-02T20:20",
-    22800
-   ],
-   [
-    "2026-12-03T08:20",
-    22800
-   ],
-   [
-    "2026-12-03T13:20",
-    22800
-   ],
-   [
-    "2026-12-03T20:20",
-    22800
-   ],
-   [
-    "2026-12-04T08:20",
-    22800
-   ],
-   [
-    "2026-12-04T13:20",
-    22800
-   ],
-   [
-    "2026-12-04T20:20",
-    22800
-   ],
-   [
-    "2026-12-05T08:20",
-    22800
-   ],
-   [
-    "2026-12-05T13:20",
-    22800
-   ],
-   [
-    "2026-12-05T20:20",
-    22800
-   ],
-   [
-    "2026-12-06T08:20",
-    22800
-   ],
-   [
-    "2026-12-06T13:20",
-    22800
-   ],
-   [
-    "2026-12-06T20:20",
-    22800
-   ],
-   [
-    "2026-12-07T08:20",
-    22800
-   ],
-   [
-    "2026-12-07T13:20",
-    22800
-   ],
-   [
-    "2026-12-07T20:20",
-    22800
-   ],
-   [
-    "2026-12-08T08:20",
-    22800
-   ],
-   [
-    "2026-12-08T13:20",
-    22800
-   ],
-   [
-    "2026-12-08T20:20",
-    22800
-   ],
-   [
-    "2026-12-09T08:20",
-    22800
-   ],
-   [
-    "2026-12-09T13:20",
-    21000
-   ],
-   [
-    "2026-12-09T20:20",
-    21000
-   ],
-   [
-    "2026-12-10T08:20",
-    21000
-   ],
-   [
-    "2026-12-10T13:20",
-    21000
-   ],
-   [
-    "2026-12-10T20:20",
-    21000
-   ],
-   [
-    "2026-12-11T08:20",
-    21000
-   ],
-   [
-    "2026-12-11T13:20",
-    21000
-   ],
-   [
-    "2026-12-11T20:20",
-    21000
-   ],
-   [
-    "2026-12-12T08:20",
-    21000
-   ],
-   [
-    "2026-12-12T13:20",
-    21000
-   ],
-   [
-    "2026-12-12T20:20",
-    21000
-   ],
-   [
-    "2026-12-13T08:20",
-    21000
-   ],
-   [
-    "2026-12-13T13:20",
-    21000
-   ],
-   [
-    "2026-12-13T20:20",
-    21000
-   ],
-   [
-    "2026-12-14T08:20",
-    21000
-   ],
-   [
-    "2026-12-14T13:20",
-    21000
-   ],
-   [
-    "2026-12-14T20:20",
-    21000
-   ],
-   [
-    "2026-12-15T08:20",
-    21000
-   ],
-   [
-    "2026-12-15T13:20",
-    21000
-   ],
-   [
-    "2026-12-15T20:20",
-    21000
-   ],
-   [
-    "2026-12-16T08:20",
-    21000
+    "2026-12-16T13:20",
+    84000
    ]
   ],
   "4549576275383": [
-   [
-    "2026-12-02T13:20",
-    124700
-   ],
    [
     "2026-12-02T20:20",
     125400
@@ -11213,13 +11445,183 @@
    [
     "2026-12-16T08:20",
     133300
+   ],
+   [
+    "2026-12-16T13:20",
+    134100
+   ]
+  ],
+  "4582769774683": [
+   [
+    "2026-12-02T20:20",
+    22800
+   ],
+   [
+    "2026-12-03T08:20",
+    22800
+   ],
+   [
+    "2026-12-03T13:20",
+    22800
+   ],
+   [
+    "2026-12-03T20:20",
+    22800
+   ],
+   [
+    "2026-12-04T08:20",
+    22800
+   ],
+   [
+    "2026-12-04T13:20",
+    22800
+   ],
+   [
+    "2026-12-04T20:20",
+    22800
+   ],
+   [
+    "2026-12-05T08:20",
+    22800
+   ],
+   [
+    "2026-12-05T13:20",
+    22800
+   ],
+   [
+    "2026-12-05T20:20",
+    22800
+   ],
+   [
+    "2026-12-06T08:20",
+    22800
+   ],
+   [
+    "2026-12-06T13:20",
+    22800
+   ],
+   [
+    "2026-12-06T20:20",
+    22800
+   ],
+   [
+    "2026-12-07T08:20",
+    22800
+   ],
+   [
+    "2026-12-07T13:20",
+    22800
+   ],
+   [
+    "2026-12-07T20:20",
+    22800
+   ],
+   [
+    "2026-12-08T08:20",
+    22800
+   ],
+   [
+    "2026-12-08T13:20",
+    22800
+   ],
+   [
+    "2026-12-08T20:20",
+    22800
+   ],
+   [
+    "2026-12-09T08:20",
+    22800
+   ],
+   [
+    "2026-12-09T13:20",
+    21000
+   ],
+   [
+    "2026-12-09T20:20",
+    21000
+   ],
+   [
+    "2026-12-10T08:20",
+    21000
+   ],
+   [
+    "2026-12-10T13:20",
+    21000
+   ],
+   [
+    "2026-12-10T20:20",
+    21000
+   ],
+   [
+    "2026-12-11T08:20",
+    21000
+   ],
+   [
+    "2026-12-11T13:20",
+    21000
+   ],
+   [
+    "2026-12-11T20:20",
+    21000
+   ],
+   [
+    "2026-12-12T08:20",
+    21000
+   ],
+   [
+    "2026-12-12T13:20",
+    21000
+   ],
+   [
+    "2026-12-12T20:20",
+    21000
+   ],
+   [
+    "2026-12-13T08:20",
+    21000
+   ],
+   [
+    "2026-12-13T13:20",
+    21000
+   ],
+   [
+    "2026-12-13T20:20",
+    21000
+   ],
+   [
+    "2026-12-14T08:20",
+    21000
+   ],
+   [
+    "2026-12-14T13:20",
+    21000
+   ],
+   [
+    "2026-12-14T20:20",
+    21000
+   ],
+   [
+    "2026-12-15T08:20",
+    21000
+   ],
+   [
+    "2026-12-15T13:20",
+    21000
+   ],
+   [
+    "2026-12-15T20:20",
+    21000
+   ],
+   [
+    "2026-12-16T08:20",
+    21000
+   ],
+   [
+    "2026-12-16T13:20",
+    21000
    ]
   ],
   "4521329373362": [
-   [
-    "2026-12-02T13:20",
-    20800
-   ],
    [
     "2026-12-02T20:20",
     20800
@@ -11382,15 +11784,15 @@
    ],
    [
     "2026-12-16T08:20",
+    20800
+   ],
+   [
+    "2026-12-16T13:20",
     20800
    ]
   ],
   "4582769937651": [
    [
-    "2026-12-02T13:20",
-    35000
-   ],
-   [
     "2026-12-02T20:20",
     35000
    ],
@@ -11552,15 +11954,15 @@
    ],
    [
     "2026-12-16T08:20",
+    35000
+   ],
+   [
+    "2026-12-16T13:20",
     35000
    ]
   ],
   "4582769733727": [
    [
-    "2026-12-02T13:20",
-    20700
-   ],
-   [
     "2026-12-02T20:20",
     20700
    ],
@@ -11723,353 +12125,13 @@
    [
     "2026-12-16T08:20",
     20200
-   ]
-  ],
-  "4521329427300": [
-   [
-    "2026-12-02T13:20",
-    20500
-   ],
-   [
-    "2026-12-02T20:20",
-    20500
-   ],
-   [
-    "2026-12-03T08:20",
-    20500
-   ],
-   [
-    "2026-12-03T13:20",
-    20500
-   ],
-   [
-    "2026-12-03T20:20",
-    20500
-   ],
-   [
-    "2026-12-04T08:20",
-    20500
-   ],
-   [
-    "2026-12-04T13:20",
-    20500
-   ],
-   [
-    "2026-12-04T20:20",
-    20500
-   ],
-   [
-    "2026-12-05T08:20",
-    20500
-   ],
-   [
-    "2026-12-05T13:20",
-    20500
-   ],
-   [
-    "2026-12-05T20:20",
-    20500
-   ],
-   [
-    "2026-12-06T08:20",
-    20500
-   ],
-   [
-    "2026-12-06T13:20",
-    20500
-   ],
-   [
-    "2026-12-06T20:20",
-    20500
-   ],
-   [
-    "2026-12-07T08:20",
-    20500
-   ],
-   [
-    "2026-12-07T13:20",
-    20500
-   ],
-   [
-    "2026-12-07T20:20",
-    20500
-   ],
-   [
-    "2026-12-08T08:20",
-    20500
-   ],
-   [
-    "2026-12-08T13:20",
-    20500
-   ],
-   [
-    "2026-12-08T20:20",
-    20500
-   ],
-   [
-    "2026-12-09T08:20",
-    20500
-   ],
-   [
-    "2026-12-09T13:20",
-    20500
-   ],
-   [
-    "2026-12-09T20:20",
-    20500
-   ],
-   [
-    "2026-12-10T08:20",
-    20500
-   ],
-   [
-    "2026-12-10T13:20",
-    20500
-   ],
-   [
-    "2026-12-10T20:20",
-    20500
-   ],
-   [
-    "2026-12-11T08:20",
-    20500
-   ],
-   [
-    "2026-12-11T13:20",
-    20500
-   ],
-   [
-    "2026-12-11T20:20",
-    20500
-   ],
-   [
-    "2026-12-12T08:20",
-    20500
-   ],
-   [
-    "2026-12-12T13:20",
-    20500
-   ],
-   [
-    "2026-12-12T20:20",
-    20500
-   ],
-   [
-    "2026-12-13T08:20",
-    20500
-   ],
-   [
-    "2026-12-13T13:20",
-    20500
-   ],
-   [
-    "2026-12-13T20:20",
-    20500
-   ],
-   [
-    "2026-12-14T08:20",
-    20500
-   ],
-   [
-    "2026-12-14T13:20",
-    20500
-   ],
-   [
-    "2026-12-14T20:20",
-    20500
-   ],
-   [
-    "2026-12-15T08:20",
-    20500
-   ],
-   [
-    "2026-12-15T13:20",
-    20500
-   ],
-   [
-    "2026-12-15T20:20",
-    20500
-   ],
-   [
-    "2026-12-16T08:20",
-    20500
-   ]
-  ],
-  "4521329361505": [
-   [
-    "2026-12-02T13:20",
-    20000
-   ],
-   [
-    "2026-12-02T20:20",
-    20000
-   ],
-   [
-    "2026-12-03T08:20",
-    20000
-   ],
-   [
-    "2026-12-03T13:20",
-    20000
-   ],
-   [
-    "2026-12-03T20:20",
-    20000
-   ],
-   [
-    "2026-12-04T08:20",
-    20000
-   ],
-   [
-    "2026-12-04T13:20",
-    20000
-   ],
-   [
-    "2026-12-04T20:20",
-    20000
-   ],
-   [
-    "2026-12-05T08:20",
-    20000
-   ],
-   [
-    "2026-12-05T13:20",
-    20000
-   ],
-   [
-    "2026-12-05T20:20",
-    20000
-   ],
-   [
-    "2026-12-06T08:20",
-    20000
-   ],
-   [
-    "2026-12-06T13:20",
-    20000
-   ],
-   [
-    "2026-12-06T20:20",
-    20000
-   ],
-   [
-    "2026-12-07T08:20",
-    20000
-   ],
-   [
-    "2026-12-07T13:20",
-    20000
-   ],
-   [
-    "2026-12-07T20:20",
-    20000
-   ],
-   [
-    "2026-12-08T08:20",
-    20000
-   ],
-   [
-    "2026-12-08T13:20",
-    20000
-   ],
-   [
-    "2026-12-08T20:20",
-    20000
-   ],
-   [
-    "2026-12-09T08:20",
-    20000
-   ],
-   [
-    "2026-12-09T13:20",
-    20000
-   ],
-   [
-    "2026-12-09T20:20",
-    20000
-   ],
-   [
-    "2026-12-10T08:20",
-    20000
-   ],
-   [
-    "2026-12-10T13:20",
-    20000
-   ],
-   [
-    "2026-12-10T20:20",
-    20000
-   ],
-   [
-    "2026-12-11T08:20",
-    20000
-   ],
-   [
-    "2026-12-11T13:20",
-    20000
-   ],
-   [
-    "2026-12-11T20:20",
-    20000
-   ],
-   [
-    "2026-12-12T08:20",
-    20000
-   ],
-   [
-    "2026-12-12T13:20",
-    20000
-   ],
-   [
-    "2026-12-12T20:20",
-    20000
-   ],
-   [
-    "2026-12-13T08:20",
-    20000
-   ],
-   [
-    "2026-12-13T13:20",
-    20000
-   ],
-   [
-    "2026-12-13T20:20",
-    20000
-   ],
-   [
-    "2026-12-14T08:20",
-    20000
-   ],
-   [
-    "2026-12-14T13:20",
-    20000
-   ],
-   [
-    "2026-12-14T20:20",
-    20000
-   ],
-   [
-    "2026-12-15T08:20",
-    20000
-   ],
-   [
-    "2026-12-15T13:20",
-    20000
-   ],
-   [
-    "2026-12-15T20:20",
-    20000
    ],
    [
-    "2026-12-16T08:20",
-    20000
+    "2026-12-16T13:20",
+    20200
    ]
   ],
   "4549576247038": [
-   [
-    "2026-12-02T13:20",
-    114700
-   ],
    [
     "2026-12-02T20:20",
     115400
@@ -12233,13 +12295,13 @@
    [
     "2026-12-16T08:20",
     124300
+   ],
+   [
+    "2026-12-16T13:20",
+    124600
    ]
   ],
   "4582769982880": [
-   [
-    "2026-12-02T13:20",
-    77400
-   ],
    [
     "2026-12-02T20:20",
     77400
@@ -12402,15 +12464,15 @@
    ],
    [
     "2026-12-16T08:20",
+    77400
+   ],
+   [
+    "2026-12-16T13:20",
     77400
    ]
   ],
   "4549660862963": [
    [
-    "2026-12-02T13:20",
-    18200
-   ],
-   [
     "2026-12-02T20:20",
     18200
    ],
@@ -12572,15 +12634,15 @@
    ],
    [
     "2026-12-16T08:20",
+    18200
+   ],
+   [
+    "2026-12-16T13:20",
     18200
    ]
   ],
   "4582769922961": [
    [
-    "2026-12-02T13:20",
-    76200
-   ],
-   [
     "2026-12-02T20:20",
     76200
    ],
@@ -12743,14 +12805,184 @@
    [
     "2026-12-16T08:20",
     76200
+   ],
+   [
+    "2026-12-16T13:20",
+    76200
+   ]
+  ],
+  "4521329374659": [
+   [
+    "2026-12-02T20:20",
+    16600
+   ],
+   [
+    "2026-12-03T08:20",
+    16600
+   ],
+   [
+    "2026-12-03T13:20",
+    16600
+   ],
+   [
+    "2026-12-03T20:20",
+    16600
+   ],
+   [
+    "2026-12-04T08:20",
+    16600
+   ],
+   [
+    "2026-12-04T13:20",
+    16600
+   ],
+   [
+    "2026-12-04T20:20",
+    16600
+   ],
+   [
+    "2026-12-05T08:20",
+    16600
+   ],
+   [
+    "2026-12-05T13:20",
+    16600
+   ],
+   [
+    "2026-12-05T20:20",
+    16600
+   ],
+   [
+    "2026-12-06T08:20",
+    16600
+   ],
+   [
+    "2026-12-06T13:20",
+    16600
+   ],
+   [
+    "2026-12-06T20:20",
+    16600
+   ],
+   [
+    "2026-12-07T08:20",
+    16600
+   ],
+   [
+    "2026-12-07T13:20",
+    16600
+   ],
+   [
+    "2026-12-07T20:20",
+    16600
+   ],
+   [
+    "2026-12-08T08:20",
+    16600
+   ],
+   [
+    "2026-12-08T13:20",
+    16600
+   ],
+   [
+    "2026-12-08T20:20",
+    16600
+   ],
+   [
+    "2026-12-09T08:20",
+    16600
+   ],
+   [
+    "2026-12-09T13:20",
+    16600
+   ],
+   [
+    "2026-12-09T20:20",
+    16600
+   ],
+   [
+    "2026-12-10T08:20",
+    16600
+   ],
+   [
+    "2026-12-10T13:20",
+    16600
+   ],
+   [
+    "2026-12-10T20:20",
+    16600
+   ],
+   [
+    "2026-12-11T08:20",
+    16600
+   ],
+   [
+    "2026-12-11T13:20",
+    16600
+   ],
+   [
+    "2026-12-11T20:20",
+    16600
+   ],
+   [
+    "2026-12-12T08:20",
+    16600
+   ],
+   [
+    "2026-12-12T13:20",
+    16600
+   ],
+   [
+    "2026-12-12T20:20",
+    16600
+   ],
+   [
+    "2026-12-13T08:20",
+    16600
+   ],
+   [
+    "2026-12-13T13:20",
+    16600
+   ],
+   [
+    "2026-12-13T20:20",
+    16600
+   ],
+   [
+    "2026-12-14T08:20",
+    16600
+   ],
+   [
+    "2026-12-14T13:20",
+    16600
+   ],
+   [
+    "2026-12-14T20:20",
+    16600
+   ],
+   [
+    "2026-12-15T08:20",
+    16600
+   ],
+   [
+    "2026-12-15T13:20",
+    16600
+   ],
+   [
+    "2026-12-15T20:20",
+    16600
+   ],
+   [
+    "2026-12-16T08:20",
+    16600
+   ],
+   [
+    "2026-12-16T13:20",
+    18200
    ]
   ],
   "4582770012040": [
    [
-    "2026-12-02T13:20",
-    15000
-   ],
-   [
     "2026-12-02T20:20",
     15000
    ],
@@ -12913,14 +13145,184 @@
    [
     "2026-12-16T08:20",
     15000
+   ],
+   [
+    "2026-12-16T13:20",
+    15000
+   ]
+  ],
+  "4521329427300": [
+   [
+    "2026-12-02T20:20",
+    20500
+   ],
+   [
+    "2026-12-03T08:20",
+    20500
+   ],
+   [
+    "2026-12-03T13:20",
+    20500
+   ],
+   [
+    "2026-12-03T20:20",
+    20500
+   ],
+   [
+    "2026-12-04T08:20",
+    20500
+   ],
+   [
+    "2026-12-04T13:20",
+    20500
+   ],
+   [
+    "2026-12-04T20:20",
+    20500
+   ],
+   [
+    "2026-12-05T08:20",
+    20500
+   ],
+   [
+    "2026-12-05T13:20",
+    20500
+   ],
+   [
+    "2026-12-05T20:20",
+    20500
+   ],
+   [
+    "2026-12-06T08:20",
+    20500
+   ],
+   [
+    "2026-12-06T13:20",
+    20500
+   ],
+   [
+    "2026-12-06T20:20",
+    20500
+   ],
+   [
+    "2026-12-07T08:20",
+    20500
+   ],
+   [
+    "2026-12-07T13:20",
+    20500
+   ],
+   [
+    "2026-12-07T20:20",
+    20500
+   ],
+   [
+    "2026-12-08T08:20",
+    20500
+   ],
+   [
+    "2026-12-08T13:20",
+    20500
+   ],
+   [
+    "2026-12-08T20:20",
+    20500
+   ],
+   [
+    "2026-12-09T08:20",
+    20500
+   ],
+   [
+    "2026-12-09T13:20",
+    20500
+   ],
+   [
+    "2026-12-09T20:20",
+    20500
+   ],
+   [
+    "2026-12-10T08:20",
+    20500
+   ],
+   [
+    "2026-12-10T13:20",
+    20500
+   ],
+   [
+    "2026-12-10T20:20",
+    20500
+   ],
+   [
+    "2026-12-11T08:20",
+    20500
+   ],
+   [
+    "2026-12-11T13:20",
+    20500
+   ],
+   [
+    "2026-12-11T20:20",
+    20500
+   ],
+   [
+    "2026-12-12T08:20",
+    20500
+   ],
+   [
+    "2026-12-12T13:20",
+    20500
+   ],
+   [
+    "2026-12-12T20:20",
+    20500
+   ],
+   [
+    "2026-12-13T08:20",
+    20500
+   ],
+   [
+    "2026-12-13T13:20",
+    20500
+   ],
+   [
+    "2026-12-13T20:20",
+    20500
+   ],
+   [
+    "2026-12-14T08:20",
+    20500
+   ],
+   [
+    "2026-12-14T13:20",
+    20500
+   ],
+   [
+    "2026-12-14T20:20",
+    20500
+   ],
+   [
+    "2026-12-15T08:20",
+    20500
+   ],
+   [
+    "2026-12-15T13:20",
+    20500
+   ],
+   [
+    "2026-12-15T20:20",
+    20500
+   ],
+   [
+    "2026-12-16T08:20",
+    20500
+   ],
+   [
+    "2026-12-16T13:20",
+    18500
    ]
   ],
   "4570118001962": [
    [
-    "2026-12-02T13:20",
-    17500
-   ],
-   [
     "2026-12-02T20:20",
     17500
    ],
@@ -13083,184 +13485,14 @@
    [
     "2026-12-16T08:20",
     17500
-   ]
-  ],
-  "4582769965999": [
-   [
-    "2026-12-02T13:20",
-    75000
    ],
    [
-    "2026-12-02T20:20",
-    75000
-   ],
-   [
-    "2026-12-03T08:20",
-    75000
-   ],
-   [
-    "2026-12-03T13:20",
-    75000
-   ],
-   [
-    "2026-12-03T20:20",
-    75000
-   ],
-   [
-    "2026-12-04T08:20",
-    75000
-   ],
-   [
-    "2026-12-04T13:20",
-    75000
-   ],
-   [
-    "2026-12-04T20:20",
-    75000
-   ],
-   [
-    "2026-12-05T08:20",
-    75000
-   ],
-   [
-    "2026-12-05T13:20",
-    75000
-   ],
-   [
-    "2026-12-05T20:20",
-    75000
-   ],
-   [
-    "2026-12-06T08:20",
-    75000
-   ],
-   [
-    "2026-12-06T13:20",
-    75000
-   ],
-   [
-    "2026-12-06T20:20",
-    75000
-   ],
-   [
-    "2026-12-07T08:20",
-    75000
-   ],
-   [
-    "2026-12-07T13:20",
-    75000
-   ],
-   [
-    "2026-12-07T20:20",
-    75000
-   ],
-   [
-    "2026-12-08T08:20",
-    75000
-   ],
-   [
-    "2026-12-08T13:20",
-    75000
-   ],
-   [
-    "2026-12-08T20:20",
-    75000
-   ],
-   [
-    "2026-12-09T08:20",
-    75000
-   ],
-   [
-    "2026-12-09T13:20",
-    75000
-   ],
-   [
-    "2026-12-09T20:20",
-    75000
-   ],
-   [
-    "2026-12-10T08:20",
-    75000
-   ],
-   [
-    "2026-12-10T13:20",
-    75000
-   ],
-   [
-    "2026-12-10T20:20",
-    75000
-   ],
-   [
-    "2026-12-11T08:20",
-    75000
-   ],
-   [
-    "2026-12-11T13:20",
-    75000
-   ],
-   [
-    "2026-12-11T20:20",
-    75000
-   ],
-   [
-    "2026-12-12T08:20",
-    75000
-   ],
-   [
-    "2026-12-12T13:20",
-    75000
-   ],
-   [
-    "2026-12-12T20:20",
-    75000
-   ],
-   [
-    "2026-12-13T08:20",
-    75000
-   ],
-   [
-    "2026-12-13T13:20",
-    75000
-   ],
-   [
-    "2026-12-13T20:20",
-    75000
-   ],
-   [
-    "2026-12-14T08:20",
-    75000
-   ],
-   [
-    "2026-12-14T13:20",
-    75000
-   ],
-   [
-    "2026-12-14T20:20",
-    75000
-   ],
-   [
-    "2026-12-15T08:20",
-    75000
-   ],
-   [
-    "2026-12-15T13:20",
-    75000
-   ],
-   [
-    "2026-12-15T20:20",
-    75000
-   ],
-   [
-    "2026-12-16T08:20",
-    75000
+    "2026-12-16T13:20",
+    17500
    ]
   ],
   "4521329427768": [
    [
-    "2026-12-02T13:20",
-    17400
-   ],
-   [
     "2026-12-02T20:20",
     17400
    ],
@@ -13423,14 +13655,694 @@
    [
     "2026-12-16T08:20",
     17400
+   ],
+   [
+    "2026-12-16T13:20",
+    18000
+   ]
+  ],
+  "4521329427324": [
+   [
+    "2026-12-02T20:20",
+    17000
+   ],
+   [
+    "2026-12-03T08:20",
+    17000
+   ],
+   [
+    "2026-12-03T13:20",
+    17000
+   ],
+   [
+    "2026-12-03T20:20",
+    17000
+   ],
+   [
+    "2026-12-04T08:20",
+    17000
+   ],
+   [
+    "2026-12-04T13:20",
+    17000
+   ],
+   [
+    "2026-12-04T20:20",
+    17000
+   ],
+   [
+    "2026-12-05T08:20",
+    17000
+   ],
+   [
+    "2026-12-05T13:20",
+    17000
+   ],
+   [
+    "2026-12-05T20:20",
+    17000
+   ],
+   [
+    "2026-12-06T08:20",
+    17000
+   ],
+   [
+    "2026-12-06T13:20",
+    17000
+   ],
+   [
+    "2026-12-06T20:20",
+    17000
+   ],
+   [
+    "2026-12-07T08:20",
+    17000
+   ],
+   [
+    "2026-12-07T13:20",
+    17000
+   ],
+   [
+    "2026-12-07T20:20",
+    17000
+   ],
+   [
+    "2026-12-08T08:20",
+    17000
+   ],
+   [
+    "2026-12-08T13:20",
+    17000
+   ],
+   [
+    "2026-12-08T20:20",
+    17000
+   ],
+   [
+    "2026-12-09T08:20",
+    17000
+   ],
+   [
+    "2026-12-09T13:20",
+    17000
+   ],
+   [
+    "2026-12-09T20:20",
+    17000
+   ],
+   [
+    "2026-12-10T08:20",
+    17000
+   ],
+   [
+    "2026-12-10T13:20",
+    17000
+   ],
+   [
+    "2026-12-10T20:20",
+    17000
+   ],
+   [
+    "2026-12-11T08:20",
+    17000
+   ],
+   [
+    "2026-12-11T13:20",
+    17000
+   ],
+   [
+    "2026-12-11T20:20",
+    17000
+   ],
+   [
+    "2026-12-12T08:20",
+    17000
+   ],
+   [
+    "2026-12-12T13:20",
+    17000
+   ],
+   [
+    "2026-12-12T20:20",
+    17000
+   ],
+   [
+    "2026-12-13T08:20",
+    17000
+   ],
+   [
+    "2026-12-13T13:20",
+    17000
+   ],
+   [
+    "2026-12-13T20:20",
+    17000
+   ],
+   [
+    "2026-12-14T08:20",
+    17000
+   ],
+   [
+    "2026-12-14T13:20",
+    17000
+   ],
+   [
+    "2026-12-14T20:20",
+    17000
+   ],
+   [
+    "2026-12-15T08:20",
+    17000
+   ],
+   [
+    "2026-12-15T13:20",
+    17000
+   ],
+   [
+    "2026-12-15T20:20",
+    17000
+   ],
+   [
+    "2026-12-16T08:20",
+    17000
+   ],
+   [
+    "2026-12-16T13:20",
+    18000
+   ]
+  ],
+  "4521329427782": [
+   [
+    "2026-12-02T20:20",
+    16200
+   ],
+   [
+    "2026-12-03T08:20",
+    16200
+   ],
+   [
+    "2026-12-03T13:20",
+    16200
+   ],
+   [
+    "2026-12-03T20:20",
+    16200
+   ],
+   [
+    "2026-12-04T08:20",
+    16200
+   ],
+   [
+    "2026-12-04T13:20",
+    16200
+   ],
+   [
+    "2026-12-04T20:20",
+    16200
+   ],
+   [
+    "2026-12-05T08:20",
+    16200
+   ],
+   [
+    "2026-12-05T13:20",
+    16200
+   ],
+   [
+    "2026-12-05T20:20",
+    16200
+   ],
+   [
+    "2026-12-06T08:20",
+    16200
+   ],
+   [
+    "2026-12-06T13:20",
+    16200
+   ],
+   [
+    "2026-12-06T20:20",
+    16200
+   ],
+   [
+    "2026-12-07T08:20",
+    16200
+   ],
+   [
+    "2026-12-07T13:20",
+    16200
+   ],
+   [
+    "2026-12-07T20:20",
+    16200
+   ],
+   [
+    "2026-12-08T08:20",
+    16200
+   ],
+   [
+    "2026-12-08T13:20",
+    16200
+   ],
+   [
+    "2026-12-08T20:20",
+    16200
+   ],
+   [
+    "2026-12-09T08:20",
+    16200
+   ],
+   [
+    "2026-12-09T13:20",
+    16200
+   ],
+   [
+    "2026-12-09T20:20",
+    16200
+   ],
+   [
+    "2026-12-10T08:20",
+    16200
+   ],
+   [
+    "2026-12-10T13:20",
+    16200
+   ],
+   [
+    "2026-12-10T20:20",
+    16200
+   ],
+   [
+    "2026-12-11T08:20",
+    16200
+   ],
+   [
+    "2026-12-11T13:20",
+    16200
+   ],
+   [
+    "2026-12-11T20:20",
+    16200
+   ],
+   [
+    "2026-12-12T08:20",
+    16200
+   ],
+   [
+    "2026-12-12T13:20",
+    16200
+   ],
+   [
+    "2026-12-12T20:20",
+    16200
+   ],
+   [
+    "2026-12-13T08:20",
+    16200
+   ],
+   [
+    "2026-12-13T13:20",
+    16200
+   ],
+   [
+    "2026-12-13T20:20",
+    16200
+   ],
+   [
+    "2026-12-14T08:20",
+    16200
+   ],
+   [
+    "2026-12-14T13:20",
+    16200
+   ],
+   [
+    "2026-12-14T20:20",
+    16200
+   ],
+   [
+    "2026-12-15T08:20",
+    16200
+   ],
+   [
+    "2026-12-15T13:20",
+    16200
+   ],
+   [
+    "2026-12-15T20:20",
+    16200
+   ],
+   [
+    "2026-12-16T08:20",
+    16200
+   ],
+   [
+    "2026-12-16T13:20",
+    17800
+   ]
+  ],
+  "4901777359772": [
+   [
+    "2026-12-02T20:20",
+    16000
+   ],
+   [
+    "2026-12-03T08:20",
+    16000
+   ],
+   [
+    "2026-12-03T13:20",
+    16000
+   ],
+   [
+    "2026-12-03T20:20",
+    16000
+   ],
+   [
+    "2026-12-04T08:20",
+    16000
+   ],
+   [
+    "2026-12-04T13:20",
+    16000
+   ],
+   [
+    "2026-12-04T20:20",
+    16000
+   ],
+   [
+    "2026-12-05T08:20",
+    16000
+   ],
+   [
+    "2026-12-05T13:20",
+    16000
+   ],
+   [
+    "2026-12-05T20:20",
+    16000
+   ],
+   [
+    "2026-12-06T08:20",
+    16000
+   ],
+   [
+    "2026-12-06T13:20",
+    16000
+   ],
+   [
+    "2026-12-06T20:20",
+    16000
+   ],
+   [
+    "2026-12-07T08:20",
+    16000
+   ],
+   [
+    "2026-12-07T13:20",
+    16000
+   ],
+   [
+    "2026-12-07T20:20",
+    16000
+   ],
+   [
+    "2026-12-08T08:20",
+    16000
+   ],
+   [
+    "2026-12-08T13:20",
+    16000
+   ],
+   [
+    "2026-12-08T20:20",
+    16000
+   ],
+   [
+    "2026-12-09T08:20",
+    16000
+   ],
+   [
+    "2026-12-09T13:20",
+    19000
+   ],
+   [
+    "2026-12-09T20:20",
+    19000
+   ],
+   [
+    "2026-12-10T08:20",
+    19000
+   ],
+   [
+    "2026-12-10T13:20",
+    19000
+   ],
+   [
+    "2026-12-10T20:20",
+    19000
+   ],
+   [
+    "2026-12-11T08:20",
+    19000
+   ],
+   [
+    "2026-12-11T13:20",
+    19000
+   ],
+   [
+    "2026-12-11T20:20",
+    19000
+   ],
+   [
+    "2026-12-12T08:20",
+    19000
+   ],
+   [
+    "2026-12-12T13:20",
+    19000
+   ],
+   [
+    "2026-12-12T20:20",
+    19000
+   ],
+   [
+    "2026-12-13T08:20",
+    19000
+   ],
+   [
+    "2026-12-13T13:20",
+    19000
+   ],
+   [
+    "2026-12-13T20:20",
+    19000
+   ],
+   [
+    "2026-12-14T08:20",
+    19000
+   ],
+   [
+    "2026-12-14T13:20",
+    19000
+   ],
+   [
+    "2026-12-14T20:20",
+    19000
+   ],
+   [
+    "2026-12-15T08:20",
+    19000
+   ],
+   [
+    "2026-12-15T13:20",
+    19000
+   ],
+   [
+    "2026-12-15T20:20",
+    19000
+   ],
+   [
+    "2026-12-16T08:20",
+    19000
+   ],
+   [
+    "2026-12-16T13:20",
+    20500
+   ]
+  ],
+  "4582769965999": [
+   [
+    "2026-12-02T20:20",
+    75000
+   ],
+   [
+    "2026-12-03T08:20",
+    75000
+   ],
+   [
+    "2026-12-03T13:20",
+    75000
+   ],
+   [
+    "2026-12-03T20:20",
+    75000
+   ],
+   [
+    "2026-12-04T08:20",
+    75000
+   ],
+   [
+    "2026-12-04T13:20",
+    75000
+   ],
+   [
+    "2026-12-04T20:20",
+    75000
+   ],
+   [
+    "2026-12-05T08:20",
+    75000
+   ],
+   [
+    "2026-12-05T13:20",
+    75000
+   ],
+   [
+    "2026-12-05T20:20",
+    75000
+   ],
+   [
+    "2026-12-06T08:20",
+    75000
+   ],
+   [
+    "2026-12-06T13:20",
+    75000
+   ],
+   [
+    "2026-12-06T20:20",
+    75000
+   ],
+   [
+    "2026-12-07T08:20",
+    75000
+   ],
+   [
+    "2026-12-07T13:20",
+    75000
+   ],
+   [
+    "2026-12-07T20:20",
+    75000
+   ],
+   [
+    "2026-12-08T08:20",
+    75000
+   ],
+   [
+    "2026-12-08T13:20",
+    75000
+   ],
+   [
+    "2026-12-08T20:20",
+    75000
+   ],
+   [
+    "2026-12-09T08:20",
+    75000
+   ],
+   [
+    "2026-12-09T13:20",
+    75000
+   ],
+   [
+    "2026-12-09T20:20",
+    75000
+   ],
+   [
+    "2026-12-10T08:20",
+    75000
+   ],
+   [
+    "2026-12-10T13:20",
+    75000
+   ],
+   [
+    "2026-12-10T20:20",
+    75000
+   ],
+   [
+    "2026-12-11T08:20",
+    75000
+   ],
+   [
+    "2026-12-11T13:20",
+    75000
+   ],
+   [
+    "2026-12-11T20:20",
+    75000
+   ],
+   [
+    "2026-12-12T08:20",
+    75000
+   ],
+   [
+    "2026-12-12T13:20",
+    75000
+   ],
+   [
+    "2026-12-12T20:20",
+    75000
+   ],
+   [
+    "2026-12-13T08:20",
+    75000
+   ],
+   [
+    "2026-12-13T13:20",
+    75000
+   ],
+   [
+    "2026-12-13T20:20",
+    75000
+   ],
+   [
+    "2026-12-14T08:20",
+    75000
+   ],
+   [
+    "2026-12-14T13:20",
+    75000
+   ],
+   [
+    "2026-12-14T20:20",
+    75000
+   ],
+   [
+    "2026-12-15T08:20",
+    75000
+   ],
+   [
+    "2026-12-15T13:20",
+    75000
+   ],
+   [
+    "2026-12-15T20:20",
+    75000
+   ],
+   [
+    "2026-12-16T08:20",
+    75000
+   ],
+   [
+    "2026-12-16T13:20",
+    75000
    ]
   ],
   "4902370552683": [
    [
-    "2026-12-02T13:20",
-    82500
-   ],
-   [
     "2026-12-02T20:20",
     82500
    ],
@@ -13592,15 +14504,15 @@
    ],
    [
     "2026-12-16T08:20",
+    81500
+   ],
+   [
+    "2026-12-16T13:20",
     81500
    ]
   ],
   "4549995649185": [
    [
-    "2026-12-02T13:20",
-    140000
-   ],
-   [
     "2026-12-02T20:20",
     140000
    ],
@@ -13762,15 +14674,15 @@
    ],
    [
     "2026-12-16T08:20",
+    141000
+   ],
+   [
+    "2026-12-16T13:20",
     141000
    ]
   ],
   "4549995649192": [
    [
-    "2026-12-02T13:20",
-    140000
-   ],
-   [
     "2026-12-02T20:20",
     140000
    ],
@@ -13932,15 +14844,15 @@
    ],
    [
     "2026-12-16T08:20",
+    141000
+   ],
+   [
+    "2026-12-16T13:20",
     141000
    ]
   ],
   "4549995649154": [
    [
-    "2026-12-02T13:20",
-    140000
-   ],
-   [
     "2026-12-02T20:20",
     140000
    ],
@@ -14102,15 +15014,15 @@
    ],
    [
     "2026-12-16T08:20",
+    141000
+   ],
+   [
+    "2026-12-16T13:20",
     141000
    ]
   ],
   "4549995649161": [
    [
-    "2026-12-02T13:20",
-    140000
-   ],
-   [
     "2026-12-02T20:20",
     140000
    ],
@@ -14272,15 +15184,15 @@
    ],
    [
     "2026-12-16T08:20",
+    141000
+   ],
+   [
+    "2026-12-16T13:20",
     141000
    ]
   ],
   "4549995649178": [
    [
-    "2026-12-02T13:20",
-    140000
-   ],
-   [
     "2026-12-02T20:20",
     140000
    ],
@@ -14443,1204 +15355,14 @@
    [
     "2026-12-16T08:20",
     141000
-   ]
-  ],
-  "4521329427324": [
-   [
-    "2026-12-02T13:20",
-    17000
-   ],
-   [
-    "2026-12-02T20:20",
-    17000
-   ],
-   [
-    "2026-12-03T08:20",
-    17000
-   ],
-   [
-    "2026-12-03T13:20",
-    17000
-   ],
-   [
-    "2026-12-03T20:20",
-    17000
-   ],
-   [
-    "2026-12-04T08:20",
-    17000
-   ],
-   [
-    "2026-12-04T13:20",
-    17000
-   ],
-   [
-    "2026-12-04T20:20",
-    17000
-   ],
-   [
-    "2026-12-05T08:20",
-    17000
-   ],
-   [
-    "2026-12-05T13:20",
-    17000
-   ],
-   [
-    "2026-12-05T20:20",
-    17000
-   ],
-   [
-    "2026-12-06T08:20",
-    17000
-   ],
-   [
-    "2026-12-06T13:20",
-    17000
-   ],
-   [
-    "2026-12-06T20:20",
-    17000
-   ],
-   [
-    "2026-12-07T08:20",
-    17000
-   ],
-   [
-    "2026-12-07T13:20",
-    17000
-   ],
-   [
-    "2026-12-07T20:20",
-    17000
-   ],
-   [
-    "2026-12-08T08:20",
-    17000
-   ],
-   [
-    "2026-12-08T13:20",
-    17000
-   ],
-   [
-    "2026-12-08T20:20",
-    17000
-   ],
-   [
-    "2026-12-09T08:20",
-    17000
-   ],
-   [
-    "2026-12-09T13:20",
-    17000
-   ],
-   [
-    "2026-12-09T20:20",
-    17000
-   ],
-   [
-    "2026-12-10T08:20",
-    17000
-   ],
-   [
-    "2026-12-10T13:20",
-    17000
-   ],
-   [
-    "2026-12-10T20:20",
-    17000
-   ],
-   [
-    "2026-12-11T08:20",
-    17000
-   ],
-   [
-    "2026-12-11T13:20",
-    17000
-   ],
-   [
-    "2026-12-11T20:20",
-    17000
-   ],
-   [
-    "2026-12-12T08:20",
-    17000
-   ],
-   [
-    "2026-12-12T13:20",
-    17000
-   ],
-   [
-    "2026-12-12T20:20",
-    17000
-   ],
-   [
-    "2026-12-13T08:20",
-    17000
-   ],
-   [
-    "2026-12-13T13:20",
-    17000
-   ],
-   [
-    "2026-12-13T20:20",
-    17000
-   ],
-   [
-    "2026-12-14T08:20",
-    17000
-   ],
-   [
-    "2026-12-14T13:20",
-    17000
-   ],
-   [
-    "2026-12-14T20:20",
-    17000
-   ],
-   [
-    "2026-12-15T08:20",
-    17000
-   ],
-   [
-    "2026-12-15T13:20",
-    17000
-   ],
-   [
-    "2026-12-15T20:20",
-    17000
-   ],
-   [
-    "2026-12-16T08:20",
-    17000
-   ]
-  ],
-  "4521329374659": [
-   [
-    "2026-12-02T13:20",
-    16600
-   ],
-   [
-    "2026-12-02T20:20",
-    16600
-   ],
-   [
-    "2026-12-03T08:20",
-    16600
-   ],
-   [
-    "2026-12-03T13:20",
-    16600
-   ],
-   [
-    "2026-12-03T20:20",
-    16600
-   ],
-   [
-    "2026-12-04T08:20",
-    16600
-   ],
-   [
-    "2026-12-04T13:20",
-    16600
-   ],
-   [
-    "2026-12-04T20:20",
-    16600
-   ],
-   [
-    "2026-12-05T08:20",
-    16600
-   ],
-   [
-    "2026-12-05T13:20",
-    16600
-   ],
-   [
-    "2026-12-05T20:20",
-    16600
-   ],
-   [
-    "2026-12-06T08:20",
-    16600
-   ],
-   [
-    "2026-12-06T13:20",
-    16600
-   ],
-   [
-    "2026-12-06T20:20",
-    16600
-   ],
-   [
-    "2026-12-07T08:20",
-    16600
-   ],
-   [
-    "2026-12-07T13:20",
-    16600
-   ],
-   [
-    "2026-12-07T20:20",
-    16600
-   ],
-   [
-    "2026-12-08T08:20",
-    16600
-   ],
-   [
-    "2026-12-08T13:20",
-    16600
-   ],
-   [
-    "2026-12-08T20:20",
-    16600
-   ],
-   [
-    "2026-12-09T08:20",
-    16600
-   ],
-   [
-    "2026-12-09T13:20",
-    16600
-   ],
-   [
-    "2026-12-09T20:20",
-    16600
-   ],
-   [
-    "2026-12-10T08:20",
-    16600
-   ],
-   [
-    "2026-12-10T13:20",
-    16600
-   ],
-   [
-    "2026-12-10T20:20",
-    16600
-   ],
-   [
-    "2026-12-11T08:20",
-    16600
-   ],
-   [
-    "2026-12-11T13:20",
-    16600
-   ],
-   [
-    "2026-12-11T20:20",
-    16600
-   ],
-   [
-    "2026-12-12T08:20",
-    16600
-   ],
-   [
-    "2026-12-12T13:20",
-    16600
-   ],
-   [
-    "2026-12-12T20:20",
-    16600
-   ],
-   [
-    "2026-12-13T08:20",
-    16600
-   ],
-   [
-    "2026-12-13T13:20",
-    16600
-   ],
-   [
-    "2026-12-13T20:20",
-    16600
-   ],
-   [
-    "2026-12-14T08:20",
-    16600
-   ],
-   [
-    "2026-12-14T13:20",
-    16600
-   ],
-   [
-    "2026-12-14T20:20",
-    16600
-   ],
-   [
-    "2026-12-15T08:20",
-    16600
-   ],
-   [
-    "2026-12-15T13:20",
-    16600
-   ],
-   [
-    "2026-12-15T20:20",
-    16600
-   ],
-   [
-    "2026-12-16T08:20",
-    16600
-   ]
-  ],
-  "4549660863373": [
-   [
-    "2026-12-02T13:20",
-    15700
-   ],
-   [
-    "2026-12-02T20:20",
-    15700
-   ],
-   [
-    "2026-12-03T08:20",
-    15700
-   ],
-   [
-    "2026-12-03T13:20",
-    15700
-   ],
-   [
-    "2026-12-03T20:20",
-    15700
-   ],
-   [
-    "2026-12-04T08:20",
-    15700
-   ],
-   [
-    "2026-12-04T13:20",
-    15700
-   ],
-   [
-    "2026-12-04T20:20",
-    15700
-   ],
-   [
-    "2026-12-05T08:20",
-    15700
-   ],
-   [
-    "2026-12-05T13:20",
-    15700
-   ],
-   [
-    "2026-12-05T20:20",
-    15700
-   ],
-   [
-    "2026-12-06T08:20",
-    15700
-   ],
-   [
-    "2026-12-06T13:20",
-    15700
-   ],
-   [
-    "2026-12-06T20:20",
-    15700
-   ],
-   [
-    "2026-12-07T08:20",
-    15700
-   ],
-   [
-    "2026-12-07T13:20",
-    15700
-   ],
-   [
-    "2026-12-07T20:20",
-    15700
-   ],
-   [
-    "2026-12-08T08:20",
-    15700
-   ],
-   [
-    "2026-12-08T13:20",
-    15700
-   ],
-   [
-    "2026-12-08T20:20",
-    15700
-   ],
-   [
-    "2026-12-09T08:20",
-    15700
-   ],
-   [
-    "2026-12-09T13:20",
-    15700
-   ],
-   [
-    "2026-12-09T20:20",
-    15700
-   ],
-   [
-    "2026-12-10T08:20",
-    15700
-   ],
-   [
-    "2026-12-10T13:20",
-    15700
-   ],
-   [
-    "2026-12-10T20:20",
-    15700
-   ],
-   [
-    "2026-12-11T08:20",
-    15700
-   ],
-   [
-    "2026-12-11T13:20",
-    15700
-   ],
-   [
-    "2026-12-11T20:20",
-    15700
-   ],
-   [
-    "2026-12-12T08:20",
-    15700
-   ],
-   [
-    "2026-12-12T13:20",
-    15700
-   ],
-   [
-    "2026-12-12T20:20",
-    15700
-   ],
-   [
-    "2026-12-13T08:20",
-    15700
-   ],
-   [
-    "2026-12-13T13:20",
-    15700
-   ],
-   [
-    "2026-12-13T20:20",
-    15700
-   ],
-   [
-    "2026-12-14T08:20",
-    15700
-   ],
-   [
-    "2026-12-14T13:20",
-    15700
-   ],
-   [
-    "2026-12-14T20:20",
-    15700
-   ],
-   [
-    "2026-12-15T08:20",
-    15700
-   ],
-   [
-    "2026-12-15T13:20",
-    15700
-   ],
-   [
-    "2026-12-15T20:20",
-    15700
-   ],
-   [
-    "2026-12-16T08:20",
-    15700
-   ]
-  ],
-  "4549660954958": [
-   [
-    "2026-12-02T13:20",
-    15800
-   ],
-   [
-    "2026-12-02T20:20",
-    15800
-   ],
-   [
-    "2026-12-03T08:20",
-    15800
-   ],
-   [
-    "2026-12-03T13:20",
-    15800
-   ],
-   [
-    "2026-12-03T20:20",
-    15800
-   ],
-   [
-    "2026-12-04T08:20",
-    15800
-   ],
-   [
-    "2026-12-04T13:20",
-    15800
-   ],
-   [
-    "2026-12-04T20:20",
-    15800
-   ],
-   [
-    "2026-12-05T08:20",
-    15800
-   ],
-   [
-    "2026-12-05T13:20",
-    15800
-   ],
-   [
-    "2026-12-05T20:20",
-    15800
-   ],
-   [
-    "2026-12-06T08:20",
-    15800
-   ],
-   [
-    "2026-12-06T13:20",
-    15800
-   ],
-   [
-    "2026-12-06T20:20",
-    15800
-   ],
-   [
-    "2026-12-07T08:20",
-    15800
-   ],
-   [
-    "2026-12-07T13:20",
-    15800
-   ],
-   [
-    "2026-12-07T20:20",
-    15800
-   ],
-   [
-    "2026-12-08T08:20",
-    15800
-   ],
-   [
-    "2026-12-08T13:20",
-    15800
-   ],
-   [
-    "2026-12-08T20:20",
-    15800
-   ],
-   [
-    "2026-12-09T08:20",
-    15800
-   ],
-   [
-    "2026-12-09T13:20",
-    15800
-   ],
-   [
-    "2026-12-09T20:20",
-    15800
-   ],
-   [
-    "2026-12-10T08:20",
-    15800
-   ],
-   [
-    "2026-12-10T13:20",
-    15800
-   ],
-   [
-    "2026-12-10T20:20",
-    15800
-   ],
-   [
-    "2026-12-11T08:20",
-    15800
-   ],
-   [
-    "2026-12-11T13:20",
-    15800
-   ],
-   [
-    "2026-12-11T20:20",
-    15800
-   ],
-   [
-    "2026-12-12T08:20",
-    15800
-   ],
-   [
-    "2026-12-12T13:20",
-    15800
-   ],
-   [
-    "2026-12-12T20:20",
-    15800
-   ],
-   [
-    "2026-12-13T08:20",
-    15800
-   ],
-   [
-    "2026-12-13T13:20",
-    15800
-   ],
-   [
-    "2026-12-13T20:20",
-    15800
-   ],
-   [
-    "2026-12-14T08:20",
-    15800
-   ],
-   [
-    "2026-12-14T13:20",
-    15800
-   ],
-   [
-    "2026-12-14T20:20",
-    15800
-   ],
-   [
-    "2026-12-15T08:20",
-    15800
-   ],
-   [
-    "2026-12-15T13:20",
-    15800
-   ],
-   [
-    "2026-12-15T20:20",
-    15800
-   ],
-   [
-    "2026-12-16T08:20",
-    15800
-   ]
-  ],
-  "4521329427782": [
-   [
-    "2026-12-02T13:20",
-    16200
-   ],
-   [
-    "2026-12-02T20:20",
-    16200
-   ],
-   [
-    "2026-12-03T08:20",
-    16200
-   ],
-   [
-    "2026-12-03T13:20",
-    16200
-   ],
-   [
-    "2026-12-03T20:20",
-    16200
-   ],
-   [
-    "2026-12-04T08:20",
-    16200
-   ],
-   [
-    "2026-12-04T13:20",
-    16200
-   ],
-   [
-    "2026-12-04T20:20",
-    16200
-   ],
-   [
-    "2026-12-05T08:20",
-    16200
-   ],
-   [
-    "2026-12-05T13:20",
-    16200
-   ],
-   [
-    "2026-12-05T20:20",
-    16200
-   ],
-   [
-    "2026-12-06T08:20",
-    16200
-   ],
-   [
-    "2026-12-06T13:20",
-    16200
-   ],
-   [
-    "2026-12-06T20:20",
-    16200
-   ],
-   [
-    "2026-12-07T08:20",
-    16200
-   ],
-   [
-    "2026-12-07T13:20",
-    16200
-   ],
-   [
-    "2026-12-07T20:20",
-    16200
-   ],
-   [
-    "2026-12-08T08:20",
-    16200
-   ],
-   [
-    "2026-12-08T13:20",
-    16200
-   ],
-   [
-    "2026-12-08T20:20",
-    16200
-   ],
-   [
-    "2026-12-09T08:20",
-    16200
-   ],
-   [
-    "2026-12-09T13:20",
-    16200
-   ],
-   [
-    "2026-12-09T20:20",
-    16200
-   ],
-   [
-    "2026-12-10T08:20",
-    16200
-   ],
-   [
-    "2026-12-10T13:20",
-    16200
-   ],
-   [
-    "2026-12-10T20:20",
-    16200
-   ],
-   [
-    "2026-12-11T08:20",
-    16200
-   ],
-   [
-    "2026-12-11T13:20",
-    16200
-   ],
-   [
-    "2026-12-11T20:20",
-    16200
-   ],
-   [
-    "2026-12-12T08:20",
-    16200
-   ],
-   [
-    "2026-12-12T13:20",
-    16200
-   ],
-   [
-    "2026-12-12T20:20",
-    16200
-   ],
-   [
-    "2026-12-13T08:20",
-    16200
-   ],
-   [
-    "2026-12-13T13:20",
-    16200
-   ],
-   [
-    "2026-12-13T20:20",
-    16200
-   ],
-   [
-    "2026-12-14T08:20",
-    16200
-   ],
-   [
-    "2026-12-14T13:20",
-    16200
-   ],
-   [
-    "2026-12-14T20:20",
-    16200
-   ],
-   [
-    "2026-12-15T08:20",
-    16200
-   ],
-   [
-    "2026-12-15T13:20",
-    16200
-   ],
-   [
-    "2026-12-15T20:20",
-    16200
-   ],
-   [
-    "2026-12-16T08:20",
-    16200
-   ]
-  ],
-  "4901777359772": [
-   [
-    "2026-12-02T13:20",
-    16000
-   ],
-   [
-    "2026-12-02T20:20",
-    16000
-   ],
-   [
-    "2026-12-03T08:20",
-    16000
-   ],
-   [
-    "2026-12-03T13:20",
-    16000
-   ],
-   [
-    "2026-12-03T20:20",
-    16000
-   ],
-   [
-    "2026-12-04T08:20",
-    16000
-   ],
-   [
-    "2026-12-04T13:20",
-    16000
-   ],
-   [
-    "2026-12-04T20:20",
-    16000
-   ],
-   [
-    "2026-12-05T08:20",
-    16000
-   ],
-   [
-    "2026-12-05T13:20",
-    16000
-   ],
-   [
-    "2026-12-05T20:20",
-    16000
-   ],
-   [
-    "2026-12-06T08:20",
-    16000
-   ],
-   [
-    "2026-12-06T13:20",
-    16000
-   ],
-   [
-    "2026-12-06T20:20",
-    16000
-   ],
-   [
-    "2026-12-07T08:20",
-    16000
-   ],
-   [
-    "2026-12-07T13:20",
-    16000
-   ],
-   [
-    "2026-12-07T20:20",
-    16000
-   ],
-   [
-    "2026-12-08T08:20",
-    16000
-   ],
-   [
-    "2026-12-08T13:20",
-    16000
-   ],
-   [
-    "2026-12-08T20:20",
-    16000
-   ],
-   [
-    "2026-12-09T08:20",
-    16000
-   ],
-   [
-    "2026-12-09T13:20",
-    19000
-   ],
-   [
-    "2026-12-09T20:20",
-    19000
-   ],
-   [
-    "2026-12-10T08:20",
-    19000
-   ],
-   [
-    "2026-12-10T13:20",
-    19000
-   ],
-   [
-    "2026-12-10T20:20",
-    19000
-   ],
-   [
-    "2026-12-11T08:20",
-    19000
-   ],
-   [
-    "2026-12-11T13:20",
-    19000
-   ],
-   [
-    "2026-12-11T20:20",
-    19000
-   ],
-   [
-    "2026-12-12T08:20",
-    19000
-   ],
-   [
-    "2026-12-12T13:20",
-    19000
-   ],
-   [
-    "2026-12-12T20:20",
-    19000
-   ],
-   [
-    "2026-12-13T08:20",
-    19000
-   ],
-   [
-    "2026-12-13T13:20",
-    19000
-   ],
-   [
-    "2026-12-13T20:20",
-    19000
-   ],
-   [
-    "2026-12-14T08:20",
-    19000
-   ],
-   [
-    "2026-12-14T13:20",
-    19000
-   ],
-   [
-    "2026-12-14T20:20",
-    19000
-   ],
-   [
-    "2026-12-15T08:20",
-    19000
-   ],
-   [
-    "2026-12-15T13:20",
-    19000
-   ],
-   [
-    "2026-12-15T20:20",
-    19000
-   ],
-   [
-    "2026-12-16T08:20",
-    19000
-   ]
-  ],
-  "4570118085047": [
-   [
-    "2026-12-02T13:20",
-    15300
-   ],
-   [
-    "2026-12-02T20:20",
-    15300
-   ],
-   [
-    "2026-12-03T08:20",
-    15300
-   ],
-   [
-    "2026-12-03T13:20",
-    15300
-   ],
-   [
-    "2026-12-03T20:20",
-    15300
-   ],
-   [
-    "2026-12-04T08:20",
-    15300
-   ],
-   [
-    "2026-12-04T13:20",
-    15300
-   ],
-   [
-    "2026-12-04T20:20",
-    15300
-   ],
-   [
-    "2026-12-05T08:20",
-    15300
-   ],
-   [
-    "2026-12-05T13:20",
-    15300
-   ],
-   [
-    "2026-12-05T20:20",
-    15300
-   ],
-   [
-    "2026-12-06T08:20",
-    15300
-   ],
-   [
-    "2026-12-06T13:20",
-    15300
-   ],
-   [
-    "2026-12-06T20:20",
-    15300
-   ],
-   [
-    "2026-12-07T08:20",
-    15300
-   ],
-   [
-    "2026-12-07T13:20",
-    15300
-   ],
-   [
-    "2026-12-07T20:20",
-    15300
-   ],
-   [
-    "2026-12-08T08:20",
-    15300
-   ],
-   [
-    "2026-12-08T13:20",
-    15300
-   ],
-   [
-    "2026-12-08T20:20",
-    15300
-   ],
-   [
-    "2026-12-09T08:20",
-    15300
-   ],
-   [
-    "2026-12-09T13:20",
-    15300
-   ],
-   [
-    "2026-12-09T20:20",
-    15300
-   ],
-   [
-    "2026-12-10T08:20",
-    15300
-   ],
-   [
-    "2026-12-10T13:20",
-    15300
-   ],
-   [
-    "2026-12-10T20:20",
-    15300
-   ],
-   [
-    "2026-12-11T08:20",
-    15300
-   ],
-   [
-    "2026-12-11T13:20",
-    15300
-   ],
-   [
-    "2026-12-11T20:20",
-    15300
-   ],
-   [
-    "2026-12-12T08:20",
-    15300
-   ],
-   [
-    "2026-12-12T13:20",
-    15300
-   ],
-   [
-    "2026-12-12T20:20",
-    15300
-   ],
-   [
-    "2026-12-13T08:20",
-    15300
-   ],
-   [
-    "2026-12-13T13:20",
-    15300
-   ],
-   [
-    "2026-12-13T20:20",
-    15300
-   ],
-   [
-    "2026-12-14T08:20",
-    15300
-   ],
-   [
-    "2026-12-14T13:20",
-    15300
-   ],
-   [
-    "2026-12-14T20:20",
-    15300
-   ],
-   [
-    "2026-12-15T08:20",
-    15300
-   ],
-   [
-    "2026-12-15T13:20",
-    15300
-   ],
-   [
-    "2026-12-15T20:20",
-    15300
    ],
    [
-    "2026-12-16T08:20",
-    15300
+    "2026-12-16T13:20",
+    141000
    ]
   ],
   "4570118259509": [
    [
-    "2026-12-02T13:20",
-    15100
-   ],
-   [
     "2026-12-02T20:20",
     15100
    ],
@@ -15803,1204 +15525,354 @@
    [
     "2026-12-16T08:20",
     15100
+   ],
+   [
+    "2026-12-16T13:20",
+    16500
    ]
   ],
-  "4521329361352": [
-   [
-    "2026-12-02T13:20",
-    14500
-   ],
+  "4549660863373": [
    [
     "2026-12-02T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-03T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-03T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-03T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-04T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-04T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-04T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-05T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-05T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-05T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-06T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-06T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-06T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-07T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-07T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-07T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-08T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-08T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-08T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-09T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-09T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-09T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-10T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-10T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-10T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-11T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-11T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-11T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-12T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-12T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-12T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-13T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-13T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-13T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-14T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-14T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-14T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-15T08:20",
-    14500
+    15700
    ],
    [
     "2026-12-15T13:20",
-    14500
+    15700
    ],
    [
     "2026-12-15T20:20",
-    14500
+    15700
    ],
    [
     "2026-12-16T08:20",
-    14500
+    15700
+   ],
+   [
+    "2026-12-16T13:20",
+    15700
    ]
   ],
-  "4901777359895": [
-   [
-    "2026-12-02T13:20",
-    16500
-   ],
+  "4521329462424": [
    [
     "2026-12-02T20:20",
-    16500
+    13200
    ],
    [
     "2026-12-03T08:20",
-    16500
+    13200
    ],
    [
     "2026-12-03T13:20",
-    16500
+    12800
    ],
    [
     "2026-12-03T20:20",
-    16500
+    12800
    ],
    [
     "2026-12-04T08:20",
-    16500
+    12800
    ],
    [
     "2026-12-04T13:20",
-    16500
+    12800
    ],
    [
     "2026-12-04T20:20",
-    16500
+    12800
    ],
    [
     "2026-12-05T08:20",
-    16500
+    12800
    ],
    [
     "2026-12-05T13:20",
-    16500
+    12800
    ],
    [
     "2026-12-05T20:20",
-    16500
+    12800
    ],
    [
     "2026-12-06T08:20",
-    16500
+    12800
    ],
    [
     "2026-12-06T13:20",
-    16500
+    12800
    ],
    [
     "2026-12-06T20:20",
-    16500
+    12800
    ],
    [
     "2026-12-07T08:20",
-    16500
+    12800
    ],
    [
     "2026-12-07T13:20",
-    16500
+    12800
    ],
    [
     "2026-12-07T20:20",
-    16500
+    12800
    ],
    [
     "2026-12-08T08:20",
-    16500
+    12800
    ],
    [
     "2026-12-08T13:20",
-    16500
+    12800
    ],
    [
     "2026-12-08T20:20",
-    16500
+    12800
    ],
    [
     "2026-12-09T08:20",
-    16500
+    12800
    ],
    [
     "2026-12-09T13:20",
-    17000
+    12800
    ],
    [
     "2026-12-09T20:20",
-    17000
+    12800
    ],
    [
     "2026-12-10T08:20",
-    17000
+    12800
    ],
    [
     "2026-12-10T13:20",
-    17000
+    12800
    ],
    [
     "2026-12-10T20:20",
-    17000
+    12800
    ],
    [
     "2026-12-11T08:20",
-    17000
+    12800
    ],
    [
     "2026-12-11T13:20",
-    17000
+    12800
    ],
    [
     "2026-12-11T20:20",
-    17000
+    12800
    ],
    [
     "2026-12-12T08:20",
-    17000
+    12800
    ],
    [
     "2026-12-12T13:20",
-    17000
+    14500
    ],
    [
     "2026-12-12T20:20",
-    17000
+    14500
    ],
    [
     "2026-12-13T08:20",
-    17000
+    14500
    ],
    [
     "2026-12-13T13:20",
-    17000
+    14500
    ],
    [
     "2026-12-13T20:20",
-    17000
+    14500
    ],
    [
     "2026-12-14T08:20",
-    17000
+    14500
    ],
    [
     "2026-12-14T13:20",
-    17000
+    14500
    ],
    [
     "2026-12-14T20:20",
-    17000
+    14500
    ],
    [
     "2026-12-15T08:20",
-    17000
+    14500
    ],
    [
     "2026-12-15T13:20",
-    17000
+    14500
    ],
    [
     "2026-12-15T20:20",
-    17000
+    14500
    ],
    [
     "2026-12-16T08:20",
-    17000
-   ]
-  ],
-  "4582769937194": [
-   [
-    "2026-12-02T13:20",
-    9000
-   ],
-   [
-    "2026-12-02T20:20",
-    9000
-   ],
-   [
-    "2026-12-03T08:20",
-    9000
-   ],
-   [
-    "2026-12-03T13:20",
-    9000
-   ],
-   [
-    "2026-12-03T20:20",
-    9000
-   ],
-   [
-    "2026-12-04T08:20",
-    9000
-   ],
-   [
-    "2026-12-04T13:20",
-    9000
-   ],
-   [
-    "2026-12-04T20:20",
-    9000
-   ],
-   [
-    "2026-12-05T08:20",
-    9000
-   ],
-   [
-    "2026-12-05T13:20",
-    9000
-   ],
-   [
-    "2026-12-05T20:20",
-    9000
-   ],
-   [
-    "2026-12-06T08:20",
-    9000
-   ],
-   [
-    "2026-12-06T13:20",
-    9000
-   ],
-   [
-    "2026-12-06T20:20",
-    9000
-   ],
-   [
-    "2026-12-07T08:20",
-    9000
-   ],
-   [
-    "2026-12-07T13:20",
-    9000
-   ],
-   [
-    "2026-12-07T20:20",
-    9000
-   ],
-   [
-    "2026-12-08T08:20",
-    9000
-   ],
-   [
-    "2026-12-08T13:20",
-    9000
-   ],
-   [
-    "2026-12-08T20:20",
-    9000
-   ],
-   [
-    "2026-12-09T08:20",
-    9000
-   ],
-   [
-    "2026-12-09T13:20",
-    9000
-   ],
-   [
-    "2026-12-09T20:20",
-    9000
-   ],
-   [
-    "2026-12-10T08:20",
-    9000
-   ],
-   [
-    "2026-12-10T13:20",
-    9000
-   ],
-   [
-    "2026-12-10T20:20",
-    9000
-   ],
-   [
-    "2026-12-11T08:20",
-    9000
-   ],
-   [
-    "2026-12-11T13:20",
-    9000
-   ],
-   [
-    "2026-12-11T20:20",
-    9000
-   ],
-   [
-    "2026-12-12T08:20",
-    9000
-   ],
-   [
-    "2026-12-12T13:20",
-    9000
-   ],
-   [
-    "2026-12-12T20:20",
-    9000
-   ],
-   [
-    "2026-12-13T08:20",
-    9000
-   ],
-   [
-    "2026-12-13T13:20",
-    9000
-   ],
-   [
-    "2026-12-13T20:20",
-    9000
-   ],
-   [
-    "2026-12-14T08:20",
-    9000
-   ],
-   [
-    "2026-12-14T13:20",
-    9000
-   ],
-   [
-    "2026-12-14T20:20",
-    9000
-   ],
-   [
-    "2026-12-15T08:20",
-    9000
-   ],
-   [
-    "2026-12-15T13:20",
-    9000
-   ],
-   [
-    "2026-12-15T20:20",
-    9000
-   ],
-   [
-    "2026-12-16T08:20",
-    9000
-   ]
-  ],
-  "4901777377127": [
-   [
-    "2026-12-02T13:20",
-    19000
-   ],
-   [
-    "2026-12-02T20:20",
-    19000
-   ],
-   [
-    "2026-12-03T08:20",
-    19000
-   ],
-   [
-    "2026-12-03T13:20",
-    19000
-   ],
-   [
-    "2026-12-03T20:20",
-    19000
-   ],
-   [
-    "2026-12-04T08:20",
-    19000
-   ],
-   [
-    "2026-12-04T13:20",
-    19000
-   ],
-   [
-    "2026-12-04T20:20",
-    19000
-   ],
-   [
-    "2026-12-05T08:20",
-    19000
-   ],
-   [
-    "2026-12-05T13:20",
-    19000
-   ],
-   [
-    "2026-12-05T20:20",
-    19000
-   ],
-   [
-    "2026-12-06T08:20",
-    19000
-   ],
-   [
-    "2026-12-06T13:20",
-    19000
-   ],
-   [
-    "2026-12-06T20:20",
-    19000
-   ],
-   [
-    "2026-12-07T08:20",
-    19000
-   ],
-   [
-    "2026-12-07T13:20",
-    19000
-   ],
-   [
-    "2026-12-07T20:20",
-    19000
-   ],
-   [
-    "2026-12-08T08:20",
-    19000
-   ],
-   [
-    "2026-12-08T13:20",
-    19000
-   ],
-   [
-    "2026-12-08T20:20",
-    19000
-   ],
-   [
-    "2026-12-09T08:20",
-    19000
-   ],
-   [
-    "2026-12-09T13:20",
-    19000
-   ],
-   [
-    "2026-12-09T20:20",
-    19000
-   ],
-   [
-    "2026-12-10T08:20",
-    19000
-   ],
-   [
-    "2026-12-10T13:20",
-    19000
-   ],
-   [
-    "2026-12-10T20:20",
-    19000
-   ],
-   [
-    "2026-12-11T08:20",
-    19000
-   ],
-   [
-    "2026-12-11T13:20",
-    19000
-   ],
-   [
-    "2026-12-11T20:20",
-    19000
-   ],
-   [
-    "2026-12-12T08:20",
-    19000
-   ],
-   [
-    "2026-12-12T13:20",
-    19000
-   ],
-   [
-    "2026-12-12T20:20",
-    19000
-   ],
-   [
-    "2026-12-13T08:20",
-    19000
-   ],
-   [
-    "2026-12-13T13:20",
-    19000
-   ],
-   [
-    "2026-12-13T20:20",
-    19000
-   ],
-   [
-    "2026-12-14T08:20",
-    19000
-   ],
-   [
-    "2026-12-14T13:20",
-    19000
-   ],
-   [
-    "2026-12-14T20:20",
-    19000
-   ],
-   [
-    "2026-12-15T08:20",
-    19000
-   ],
-   [
-    "2026-12-15T13:20",
-    19000
-   ],
-   [
-    "2026-12-15T20:20",
-    19000
-   ],
-   [
-    "2026-12-16T08:20",
-    19000
-   ]
-  ],
-  "4902370552232": [
-   [
-    "2026-12-02T13:20",
-    30000
-   ],
-   [
-    "2026-12-02T20:20",
-    30000
-   ],
-   [
-    "2026-12-03T08:20",
-    30000
-   ],
-   [
-    "2026-12-03T13:20",
-    30000
-   ],
-   [
-    "2026-12-03T20:20",
-    30000
-   ],
-   [
-    "2026-12-04T08:20",
-    30000
-   ],
-   [
-    "2026-12-04T13:20",
-    30000
-   ],
-   [
-    "2026-12-04T20:20",
-    30000
-   ],
-   [
-    "2026-12-05T08:20",
-    30000
-   ],
-   [
-    "2026-12-05T13:20",
-    30000
-   ],
-   [
-    "2026-12-05T20:20",
-    30600
-   ],
-   [
-    "2026-12-06T08:20",
-    30600
-   ],
-   [
-    "2026-12-06T13:20",
-    30600
-   ],
-   [
-    "2026-12-06T20:20",
-    30600
-   ],
-   [
-    "2026-12-07T08:20",
-    30600
-   ],
-   [
-    "2026-12-07T13:20",
-    30600
-   ],
-   [
-    "2026-12-07T20:20",
-    30600
-   ],
-   [
-    "2026-12-08T08:20",
-    30600
-   ],
-   [
-    "2026-12-08T13:20",
-    30600
-   ],
-   [
-    "2026-12-08T20:20",
-    30000
-   ],
-   [
-    "2026-12-09T08:20",
-    30000
-   ],
-   [
-    "2026-12-09T13:20",
-    30000
-   ],
-   [
-    "2026-12-09T20:20",
-    30000
-   ],
-   [
-    "2026-12-10T08:20",
-    30000
-   ],
-   [
-    "2026-12-10T13:20",
-    30000
-   ],
-   [
-    "2026-12-10T20:20",
-    30000
-   ],
-   [
-    "2026-12-11T08:20",
-    30000
-   ],
-   [
-    "2026-12-11T13:20",
-    30000
-   ],
-   [
-    "2026-12-11T20:20",
-    30000
-   ],
-   [
-    "2026-12-12T08:20",
-    30000
-   ],
-   [
-    "2026-12-12T13:20",
-    30000
-   ],
-   [
-    "2026-12-12T20:20",
-    30000
-   ],
-   [
-    "2026-12-13T08:20",
-    30000
-   ],
-   [
-    "2026-12-13T13:20",
-    30000
-   ],
-   [
-    "2026-12-13T20:20",
-    30000
-   ],
-   [
-    "2026-12-14T08:20",
-    30000
-   ],
-   [
-    "2026-12-14T13:20",
-    30000
-   ],
-   [
-    "2026-12-14T20:20",
-    30600
-   ],
-   [
-    "2026-12-15T08:20",
-    30600
-   ],
-   [
-    "2026-12-15T13:20",
-    30600
-   ],
-   [
-    "2026-12-15T20:20",
-    30600
-   ],
-   [
-    "2026-12-16T08:20",
-    30600
-   ]
-  ],
-  "4902370551457": [
-   [
-    "2026-12-02T13:20",
-    30000
-   ],
-   [
-    "2026-12-02T20:20",
-    30000
-   ],
-   [
-    "2026-12-03T08:20",
-    30000
-   ],
-   [
-    "2026-12-03T13:20",
-    30000
-   ],
-   [
-    "2026-12-03T20:20",
-    30000
-   ],
-   [
-    "2026-12-04T08:20",
-    30000
-   ],
-   [
-    "2026-12-04T13:20",
-    30000
-   ],
-   [
-    "2026-12-04T20:20",
-    30000
-   ],
-   [
-    "2026-12-05T08:20",
-    30000
-   ],
-   [
-    "2026-12-05T13:20",
-    30000
-   ],
-   [
-    "2026-12-05T20:20",
-    30600
-   ],
-   [
-    "2026-12-06T08:20",
-    30600
-   ],
-   [
-    "2026-12-06T13:20",
-    30600
-   ],
-   [
-    "2026-12-06T20:20",
-    30600
-   ],
-   [
-    "2026-12-07T08:20",
-    30600
-   ],
-   [
-    "2026-12-07T13:20",
-    30600
-   ],
-   [
-    "2026-12-07T20:20",
-    30600
-   ],
-   [
-    "2026-12-08T08:20",
-    30600
-   ],
-   [
-    "2026-12-08T13:20",
-    30600
-   ],
-   [
-    "2026-12-08T20:20",
-    30000
-   ],
-   [
-    "2026-12-09T08:20",
-    30000
-   ],
-   [
-    "2026-12-09T13:20",
-    30000
-   ],
-   [
-    "2026-12-09T20:20",
-    30000
-   ],
-   [
-    "2026-12-10T08:20",
-    30000
-   ],
-   [
-    "2026-12-10T13:20",
-    30000
-   ],
-   [
-    "2026-12-10T20:20",
-    30000
-   ],
-   [
-    "2026-12-11T08:20",
-    30000
-   ],
-   [
-    "2026-12-11T13:20",
-    30000
-   ],
-   [
-    "2026-12-11T20:20",
-    30000
-   ],
-   [
-    "2026-12-12T08:20",
-    30000
-   ],
-   [
-    "2026-12-12T13:20",
-    30000
-   ],
-   [
-    "2026-12-12T20:20",
-    30000
-   ],
-   [
-    "2026-12-13T08:20",
-    30000
-   ],
-   [
-    "2026-12-13T13:20",
-    30000
-   ],
-   [
-    "2026-12-13T20:20",
-    30000
-   ],
-   [
-    "2026-12-14T08:20",
-    30000
-   ],
-   [
-    "2026-12-14T13:20",
-    30000
-   ],
-   [
-    "2026-12-14T20:20",
-    30600
-   ],
-   [
-    "2026-12-15T08:20",
-    30600
-   ],
-   [
-    "2026-12-15T13:20",
-    30600
-   ],
-   [
-    "2026-12-15T20:20",
-    30600
-   ],
-   [
-    "2026-12-16T08:20",
-    30600
-   ]
-  ],
-  "4902370551471": [
-   [
-    "2026-12-02T13:20",
-    30000
-   ],
-   [
-    "2026-12-02T20:20",
-    30000
-   ],
-   [
-    "2026-12-03T08:20",
-    30000
-   ],
-   [
-    "2026-12-03T13:20",
-    30000
-   ],
-   [
-    "2026-12-03T20:20",
-    30000
-   ],
-   [
-    "2026-12-04T08:20",
-    30000
-   ],
-   [
-    "2026-12-04T13:20",
-    30000
-   ],
-   [
-    "2026-12-04T20:20",
-    30000
-   ],
-   [
-    "2026-12-05T08:20",
-    30000
-   ],
-   [
-    "2026-12-05T13:20",
-    30000
-   ],
-   [
-    "2026-12-05T20:20",
-    30600
-   ],
-   [
-    "2026-12-06T08:20",
-    30600
-   ],
-   [
-    "2026-12-06T13:20",
-    30600
-   ],
-   [
-    "2026-12-06T20:20",
-    30600
-   ],
-   [
-    "2026-12-07T08:20",
-    30600
-   ],
-   [
-    "2026-12-07T13:20",
-    30600
-   ],
-   [
-    "2026-12-07T20:20",
-    30600
-   ],
-   [
-    "2026-12-08T08:20",
-    30600
-   ],
-   [
-    "2026-12-08T13:20",
-    30600
-   ],
-   [
-    "2026-12-08T20:20",
-    30000
-   ],
-   [
-    "2026-12-09T08:20",
-    30000
-   ],
-   [
-    "2026-12-09T13:20",
-    30000
-   ],
-   [
-    "2026-12-09T20:20",
-    30000
-   ],
-   [
-    "2026-12-10T08:20",
-    30000
-   ],
-   [
-    "2026-12-10T13:20",
-    30000
-   ],
-   [
-    "2026-12-10T20:20",
-    30000
-   ],
-   [
-    "2026-12-11T08:20",
-    30000
-   ],
-   [
-    "2026-12-11T13:20",
-    30000
-   ],
-   [
-    "2026-12-11T20:20",
-    30000
-   ],
-   [
-    "2026-12-12T08:20",
-    30000
-   ],
-   [
-    "2026-12-12T13:20",
-    30000
-   ],
-   [
-    "2026-12-12T20:20",
-    30000
-   ],
-   [
-    "2026-12-13T08:20",
-    30000
-   ],
-   [
-    "2026-12-13T13:20",
-    30000
-   ],
-   [
-    "2026-12-13T20:20",
-    30000
-   ],
-   [
-    "2026-12-14T08:20",
-    30000
-   ],
-   [
-    "2026-12-14T13:20",
-    30000
-   ],
-   [
-    "2026-12-14T20:20",
-    30600
-   ],
-   [
-    "2026-12-15T08:20",
-    30600
-   ],
-   [
-    "2026-12-15T13:20",
-    30600
-   ],
-   [
-    "2026-12-15T20:20",
-    30600
+    14500
    ],
    [
-    "2026-12-16T08:20",
-    30600
+    "2026-12-16T13:20",
+    18100
    ]
   ],
   "4521329374758": [
    [
-    "2026-12-02T13:20",
-    13000
-   ],
-   [
     "2026-12-02T20:20",
     13000
    ],
@@ -17163,699 +16035,2403 @@
    [
     "2026-12-16T08:20",
     13000
+   ],
+   [
+    "2026-12-16T13:20",
+    16000
    ]
   ],
-  "4521329346014": [
-   [
-    "2026-12-02T13:20",
-    13000
-   ],
+  "4549660954958": [
    [
     "2026-12-02T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-03T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-03T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-03T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-04T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-04T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-04T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-05T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-05T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-05T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-06T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-06T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-06T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-07T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-07T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-07T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-08T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-08T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-08T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-09T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-09T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-09T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-10T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-10T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-10T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-11T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-11T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-11T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-12T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-12T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-12T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-13T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-13T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-13T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-14T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-14T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-14T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-15T08:20",
-    13000
+    15800
    ],
    [
     "2026-12-15T13:20",
-    13000
+    15800
    ],
    [
     "2026-12-15T20:20",
-    13000
+    15800
    ],
    [
     "2026-12-16T08:20",
-    13000
+    15800
+   ],
+   [
+    "2026-12-16T13:20",
+    15800
    ]
   ],
-  "4521329346274": [
-   [
-    "2026-12-02T13:20",
-    13000
-   ],
+  "4570118085047": [
    [
     "2026-12-02T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-03T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-03T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-03T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-04T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-04T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-04T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-05T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-05T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-05T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-06T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-06T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-06T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-07T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-07T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-07T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-08T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-08T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-08T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-09T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-09T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-09T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-10T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-10T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-10T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-11T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-11T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-11T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-12T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-12T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-12T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-13T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-13T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-13T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-14T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-14T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-14T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-15T08:20",
-    13000
+    15300
    ],
    [
     "2026-12-15T13:20",
-    13000
+    15300
    ],
    [
     "2026-12-15T20:20",
-    13000
+    15300
    ],
    [
     "2026-12-16T08:20",
-    13000
-   ]
-  ],
-  "4521329463872": [
-   [
-    "2026-12-02T13:20",
-    35000
-   ],
-   [
-    "2026-12-02T20:20",
-    35000
-   ],
-   [
-    "2026-12-03T08:20",
-    35000
-   ],
-   [
-    "2026-12-03T13:20",
-    35000
-   ],
-   [
-    "2026-12-03T20:20",
-    35000
-   ],
-   [
-    "2026-12-04T08:20",
-    35000
-   ],
-   [
-    "2026-12-04T13:20",
-    35000
-   ],
-   [
-    "2026-12-04T20:20",
-    35000
-   ],
-   [
-    "2026-12-05T08:20",
-    35000
-   ],
-   [
-    "2026-12-05T13:20",
-    35000
-   ],
-   [
-    "2026-12-05T20:20",
-    35000
-   ],
-   [
-    "2026-12-06T08:20",
-    35000
-   ],
-   [
-    "2026-12-06T13:20",
-    35000
-   ],
-   [
-    "2026-12-06T20:20",
-    35000
-   ],
-   [
-    "2026-12-07T08:20",
-    35000
-   ],
-   [
-    "2026-12-07T13:20",
-    35000
-   ],
-   [
-    "2026-12-07T20:20",
-    35000
-   ],
-   [
-    "2026-12-08T08:20",
-    35000
-   ],
-   [
-    "2026-12-08T13:20",
-    35000
-   ],
-   [
-    "2026-12-08T20:20",
-    35000
-   ],
-   [
-    "2026-12-09T08:20",
-    35000
-   ],
-   [
-    "2026-12-09T13:20",
-    35000
-   ],
-   [
-    "2026-12-09T20:20",
-    35000
-   ],
-   [
-    "2026-12-10T08:20",
-    35000
-   ],
-   [
-    "2026-12-10T13:20",
-    35000
-   ],
-   [
-    "2026-12-10T20:20",
-    35000
-   ],
-   [
-    "2026-12-11T08:20",
-    35000
-   ],
-   [
-    "2026-12-11T13:20",
-    35000
-   ],
-   [
-    "2026-12-11T20:20",
-    35000
-   ],
-   [
-    "2026-12-12T08:20",
-    35000
-   ],
-   [
-    "2026-12-12T13:20",
-    35000
-   ],
-   [
-    "2026-12-12T20:20",
-    35000
-   ],
-   [
-    "2026-12-13T08:20",
-    35000
-   ],
-   [
-    "2026-12-13T13:20",
-    35000
-   ],
-   [
-    "2026-12-13T20:20",
-    35000
-   ],
-   [
-    "2026-12-14T08:20",
-    35000
-   ],
-   [
-    "2026-12-14T13:20",
-    35000
-   ],
-   [
-    "2026-12-14T20:20",
-    35000
-   ],
-   [
-    "2026-12-15T08:20",
-    35000
-   ],
-   [
-    "2026-12-15T13:20",
-    35000
-   ],
-   [
-    "2026-12-15T20:20",
-    35000
-   ],
-   [
-    "2026-12-16T08:20",
-    35000
-   ]
-  ],
-  "4582769734441": [
-   [
-    "2026-12-02T13:20",
-    9000
-   ],
-   [
-    "2026-12-02T20:20",
-    9000
-   ],
-   [
-    "2026-12-03T08:20",
-    9000
-   ],
-   [
-    "2026-12-03T13:20",
-    9000
-   ],
-   [
-    "2026-12-03T20:20",
-    9000
-   ],
-   [
-    "2026-12-04T08:20",
-    9000
-   ],
-   [
-    "2026-12-04T13:20",
-    9000
-   ],
-   [
-    "2026-12-04T20:20",
-    9000
-   ],
-   [
-    "2026-12-05T08:20",
-    9000
-   ],
-   [
-    "2026-12-05T13:20",
-    9000
-   ],
-   [
-    "2026-12-05T20:20",
-    9000
-   ],
-   [
-    "2026-12-06T08:20",
-    9000
-   ],
-   [
-    "2026-12-06T13:20",
-    9000
-   ],
-   [
-    "2026-12-06T20:20",
-    9000
-   ],
-   [
-    "2026-12-07T08:20",
-    9000
-   ],
-   [
-    "2026-12-07T13:20",
-    9000
-   ],
-   [
-    "2026-12-07T20:20",
-    9000
-   ],
-   [
-    "2026-12-08T08:20",
-    9000
-   ],
-   [
-    "2026-12-08T13:20",
-    9000
-   ],
-   [
-    "2026-12-08T20:20",
-    9000
-   ],
-   [
-    "2026-12-09T08:20",
-    9000
-   ],
-   [
-    "2026-12-09T13:20",
-    9000
-   ],
-   [
-    "2026-12-09T20:20",
-    9000
-   ],
-   [
-    "2026-12-10T08:20",
-    9000
-   ],
-   [
-    "2026-12-10T13:20",
-    9000
-   ],
-   [
-    "2026-12-10T20:20",
-    9000
-   ],
-   [
-    "2026-12-11T08:20",
-    9000
-   ],
-   [
-    "2026-12-11T13:20",
-    9000
-   ],
-   [
-    "2026-12-11T20:20",
-    9000
-   ],
-   [
-    "2026-12-12T08:20",
-    9000
-   ],
-   [
-    "2026-12-12T13:20",
-    9000
-   ],
-   [
-    "2026-12-12T20:20",
-    9000
-   ],
-   [
-    "2026-12-13T08:20",
-    9000
-   ],
-   [
-    "2026-12-13T13:20",
-    9000
-   ],
-   [
-    "2026-12-13T20:20",
-    9000
-   ],
-   [
-    "2026-12-14T08:20",
-    9000
-   ],
-   [
-    "2026-12-14T13:20",
-    9000
-   ],
-   [
-    "2026-12-14T20:20",
-    9000
-   ],
-   [
-    "2026-12-15T08:20",
-    9000
-   ],
-   [
-    "2026-12-15T13:20",
-    9000
-   ],
-   [
-    "2026-12-15T20:20",
-    9000
+    15300
    ],
    [
-    "2026-12-16T08:20",
-    9000
+    "2026-12-16T13:20",
+    15300
    ]
   ],
   "4521329362342": [
    [
     "2026-12-16T08:20",
     12700
+   ],
+   [
+    "2026-12-16T13:20",
+    15000
+   ]
+  ],
+  "4521329361352": [
+   [
+    "2026-12-02T20:20",
+    14500
+   ],
+   [
+    "2026-12-03T08:20",
+    14500
+   ],
+   [
+    "2026-12-03T13:20",
+    14500
+   ],
+   [
+    "2026-12-03T20:20",
+    14500
+   ],
+   [
+    "2026-12-04T08:20",
+    14500
+   ],
+   [
+    "2026-12-04T13:20",
+    14500
+   ],
+   [
+    "2026-12-04T20:20",
+    14500
+   ],
+   [
+    "2026-12-05T08:20",
+    14500
+   ],
+   [
+    "2026-12-05T13:20",
+    14500
+   ],
+   [
+    "2026-12-05T20:20",
+    14500
+   ],
+   [
+    "2026-12-06T08:20",
+    14500
+   ],
+   [
+    "2026-12-06T13:20",
+    14500
+   ],
+   [
+    "2026-12-06T20:20",
+    14500
+   ],
+   [
+    "2026-12-07T08:20",
+    14500
+   ],
+   [
+    "2026-12-07T13:20",
+    14500
+   ],
+   [
+    "2026-12-07T20:20",
+    14500
+   ],
+   [
+    "2026-12-08T08:20",
+    14500
+   ],
+   [
+    "2026-12-08T13:20",
+    14500
+   ],
+   [
+    "2026-12-08T20:20",
+    14500
+   ],
+   [
+    "2026-12-09T08:20",
+    14500
+   ],
+   [
+    "2026-12-09T13:20",
+    14500
+   ],
+   [
+    "2026-12-09T20:20",
+    14500
+   ],
+   [
+    "2026-12-10T08:20",
+    14500
+   ],
+   [
+    "2026-12-10T13:20",
+    14500
+   ],
+   [
+    "2026-12-10T20:20",
+    14500
+   ],
+   [
+    "2026-12-11T08:20",
+    14500
+   ],
+   [
+    "2026-12-11T13:20",
+    14500
+   ],
+   [
+    "2026-12-11T20:20",
+    14500
+   ],
+   [
+    "2026-12-12T08:20",
+    14500
+   ],
+   [
+    "2026-12-12T13:20",
+    14500
+   ],
+   [
+    "2026-12-12T20:20",
+    14500
+   ],
+   [
+    "2026-12-13T08:20",
+    14500
+   ],
+   [
+    "2026-12-13T13:20",
+    14500
+   ],
+   [
+    "2026-12-13T20:20",
+    14500
+   ],
+   [
+    "2026-12-14T08:20",
+    14500
+   ],
+   [
+    "2026-12-14T13:20",
+    14500
+   ],
+   [
+    "2026-12-14T20:20",
+    14500
+   ],
+   [
+    "2026-12-15T08:20",
+    14500
+   ],
+   [
+    "2026-12-15T13:20",
+    14500
+   ],
+   [
+    "2026-12-15T20:20",
+    14500
+   ],
+   [
+    "2026-12-16T08:20",
+    14500
+   ],
+   [
+    "2026-12-16T13:20",
+    14500
+   ]
+  ],
+  "4901777359895": [
+   [
+    "2026-12-02T20:20",
+    16500
+   ],
+   [
+    "2026-12-03T08:20",
+    16500
+   ],
+   [
+    "2026-12-03T13:20",
+    16500
+   ],
+   [
+    "2026-12-03T20:20",
+    16500
+   ],
+   [
+    "2026-12-04T08:20",
+    16500
+   ],
+   [
+    "2026-12-04T13:20",
+    16500
+   ],
+   [
+    "2026-12-04T20:20",
+    16500
+   ],
+   [
+    "2026-12-05T08:20",
+    16500
+   ],
+   [
+    "2026-12-05T13:20",
+    16500
+   ],
+   [
+    "2026-12-05T20:20",
+    16500
+   ],
+   [
+    "2026-12-06T08:20",
+    16500
+   ],
+   [
+    "2026-12-06T13:20",
+    16500
+   ],
+   [
+    "2026-12-06T20:20",
+    16500
+   ],
+   [
+    "2026-12-07T08:20",
+    16500
+   ],
+   [
+    "2026-12-07T13:20",
+    16500
+   ],
+   [
+    "2026-12-07T20:20",
+    16500
+   ],
+   [
+    "2026-12-08T08:20",
+    16500
+   ],
+   [
+    "2026-12-08T13:20",
+    16500
+   ],
+   [
+    "2026-12-08T20:20",
+    16500
+   ],
+   [
+    "2026-12-09T08:20",
+    16500
+   ],
+   [
+    "2026-12-09T13:20",
+    17000
+   ],
+   [
+    "2026-12-09T20:20",
+    17000
+   ],
+   [
+    "2026-12-10T08:20",
+    17000
+   ],
+   [
+    "2026-12-10T13:20",
+    17000
+   ],
+   [
+    "2026-12-10T20:20",
+    17000
+   ],
+   [
+    "2026-12-11T08:20",
+    17000
+   ],
+   [
+    "2026-12-11T13:20",
+    17000
+   ],
+   [
+    "2026-12-11T20:20",
+    17000
+   ],
+   [
+    "2026-12-12T08:20",
+    17000
+   ],
+   [
+    "2026-12-12T13:20",
+    17000
+   ],
+   [
+    "2026-12-12T20:20",
+    17000
+   ],
+   [
+    "2026-12-13T08:20",
+    17000
+   ],
+   [
+    "2026-12-13T13:20",
+    17000
+   ],
+   [
+    "2026-12-13T20:20",
+    17000
+   ],
+   [
+    "2026-12-14T08:20",
+    17000
+   ],
+   [
+    "2026-12-14T13:20",
+    17000
+   ],
+   [
+    "2026-12-14T20:20",
+    17000
+   ],
+   [
+    "2026-12-15T08:20",
+    17000
+   ],
+   [
+    "2026-12-15T13:20",
+    17000
+   ],
+   [
+    "2026-12-15T20:20",
+    17000
+   ],
+   [
+    "2026-12-16T08:20",
+    17000
+   ],
+   [
+    "2026-12-16T13:20",
+    17000
+   ]
+  ],
+  "4582769937194": [
+   [
+    "2026-12-02T20:20",
+    9000
+   ],
+   [
+    "2026-12-03T08:20",
+    9000
+   ],
+   [
+    "2026-12-03T13:20",
+    9000
+   ],
+   [
+    "2026-12-03T20:20",
+    9000
+   ],
+   [
+    "2026-12-04T08:20",
+    9000
+   ],
+   [
+    "2026-12-04T13:20",
+    9000
+   ],
+   [
+    "2026-12-04T20:20",
+    9000
+   ],
+   [
+    "2026-12-05T08:20",
+    9000
+   ],
+   [
+    "2026-12-05T13:20",
+    9000
+   ],
+   [
+    "2026-12-05T20:20",
+    9000
+   ],
+   [
+    "2026-12-06T08:20",
+    9000
+   ],
+   [
+    "2026-12-06T13:20",
+    9000
+   ],
+   [
+    "2026-12-06T20:20",
+    9000
+   ],
+   [
+    "2026-12-07T08:20",
+    9000
+   ],
+   [
+    "2026-12-07T13:20",
+    9000
+   ],
+   [
+    "2026-12-07T20:20",
+    9000
+   ],
+   [
+    "2026-12-08T08:20",
+    9000
+   ],
+   [
+    "2026-12-08T13:20",
+    9000
+   ],
+   [
+    "2026-12-08T20:20",
+    9000
+   ],
+   [
+    "2026-12-09T08:20",
+    9000
+   ],
+   [
+    "2026-12-09T13:20",
+    9000
+   ],
+   [
+    "2026-12-09T20:20",
+    9000
+   ],
+   [
+    "2026-12-10T08:20",
+    9000
+   ],
+   [
+    "2026-12-10T13:20",
+    9000
+   ],
+   [
+    "2026-12-10T20:20",
+    9000
+   ],
+   [
+    "2026-12-11T08:20",
+    9000
+   ],
+   [
+    "2026-12-11T13:20",
+    9000
+   ],
+   [
+    "2026-12-11T20:20",
+    9000
+   ],
+   [
+    "2026-12-12T08:20",
+    9000
+   ],
+   [
+    "2026-12-12T13:20",
+    9000
+   ],
+   [
+    "2026-12-12T20:20",
+    9000
+   ],
+   [
+    "2026-12-13T08:20",
+    9000
+   ],
+   [
+    "2026-12-13T13:20",
+    9000
+   ],
+   [
+    "2026-12-13T20:20",
+    9000
+   ],
+   [
+    "2026-12-14T08:20",
+    9000
+   ],
+   [
+    "2026-12-14T13:20",
+    9000
+   ],
+   [
+    "2026-12-14T20:20",
+    9000
+   ],
+   [
+    "2026-12-15T08:20",
+    9000
+   ],
+   [
+    "2026-12-15T13:20",
+    9000
+   ],
+   [
+    "2026-12-15T20:20",
+    9000
+   ],
+   [
+    "2026-12-16T08:20",
+    9000
+   ],
+   [
+    "2026-12-16T13:20",
+    9000
+   ]
+  ],
+  "4901777377127": [
+   [
+    "2026-12-02T20:20",
+    19000
+   ],
+   [
+    "2026-12-03T08:20",
+    19000
+   ],
+   [
+    "2026-12-03T13:20",
+    19000
+   ],
+   [
+    "2026-12-03T20:20",
+    19000
+   ],
+   [
+    "2026-12-04T08:20",
+    19000
+   ],
+   [
+    "2026-12-04T13:20",
+    19000
+   ],
+   [
+    "2026-12-04T20:20",
+    19000
+   ],
+   [
+    "2026-12-05T08:20",
+    19000
+   ],
+   [
+    "2026-12-05T13:20",
+    19000
+   ],
+   [
+    "2026-12-05T20:20",
+    19000
+   ],
+   [
+    "2026-12-06T08:20",
+    19000
+   ],
+   [
+    "2026-12-06T13:20",
+    19000
+   ],
+   [
+    "2026-12-06T20:20",
+    19000
+   ],
+   [
+    "2026-12-07T08:20",
+    19000
+   ],
+   [
+    "2026-12-07T13:20",
+    19000
+   ],
+   [
+    "2026-12-07T20:20",
+    19000
+   ],
+   [
+    "2026-12-08T08:20",
+    19000
+   ],
+   [
+    "2026-12-08T13:20",
+    19000
+   ],
+   [
+    "2026-12-08T20:20",
+    19000
+   ],
+   [
+    "2026-12-09T08:20",
+    19000
+   ],
+   [
+    "2026-12-09T13:20",
+    19000
+   ],
+   [
+    "2026-12-09T20:20",
+    19000
+   ],
+   [
+    "2026-12-10T08:20",
+    19000
+   ],
+   [
+    "2026-12-10T13:20",
+    19000
+   ],
+   [
+    "2026-12-10T20:20",
+    19000
+   ],
+   [
+    "2026-12-11T08:20",
+    19000
+   ],
+   [
+    "2026-12-11T13:20",
+    19000
+   ],
+   [
+    "2026-12-11T20:20",
+    19000
+   ],
+   [
+    "2026-12-12T08:20",
+    19000
+   ],
+   [
+    "2026-12-12T13:20",
+    19000
+   ],
+   [
+    "2026-12-12T20:20",
+    19000
+   ],
+   [
+    "2026-12-13T08:20",
+    19000
+   ],
+   [
+    "2026-12-13T13:20",
+    19000
+   ],
+   [
+    "2026-12-13T20:20",
+    19000
+   ],
+   [
+    "2026-12-14T08:20",
+    19000
+   ],
+   [
+    "2026-12-14T13:20",
+    19000
+   ],
+   [
+    "2026-12-14T20:20",
+    19000
+   ],
+   [
+    "2026-12-15T08:20",
+    19000
+   ],
+   [
+    "2026-12-15T13:20",
+    19000
+   ],
+   [
+    "2026-12-15T20:20",
+    19000
+   ],
+   [
+    "2026-12-16T08:20",
+    19000
+   ],
+   [
+    "2026-12-16T13:20",
+    19000
+   ]
+  ],
+  "4902370552232": [
+   [
+    "2026-12-02T20:20",
+    30000
+   ],
+   [
+    "2026-12-03T08:20",
+    30000
+   ],
+   [
+    "2026-12-03T13:20",
+    30000
+   ],
+   [
+    "2026-12-03T20:20",
+    30000
+   ],
+   [
+    "2026-12-04T08:20",
+    30000
+   ],
+   [
+    "2026-12-04T13:20",
+    30000
+   ],
+   [
+    "2026-12-04T20:20",
+    30000
+   ],
+   [
+    "2026-12-05T08:20",
+    30000
+   ],
+   [
+    "2026-12-05T13:20",
+    30000
+   ],
+   [
+    "2026-12-05T20:20",
+    30600
+   ],
+   [
+    "2026-12-06T08:20",
+    30600
+   ],
+   [
+    "2026-12-06T13:20",
+    30600
+   ],
+   [
+    "2026-12-06T20:20",
+    30600
+   ],
+   [
+    "2026-12-07T08:20",
+    30600
+   ],
+   [
+    "2026-12-07T13:20",
+    30600
+   ],
+   [
+    "2026-12-07T20:20",
+    30600
+   ],
+   [
+    "2026-12-08T08:20",
+    30600
+   ],
+   [
+    "2026-12-08T13:20",
+    30600
+   ],
+   [
+    "2026-12-08T20:20",
+    30000
+   ],
+   [
+    "2026-12-09T08:20",
+    30000
+   ],
+   [
+    "2026-12-09T13:20",
+    30000
+   ],
+   [
+    "2026-12-09T20:20",
+    30000
+   ],
+   [
+    "2026-12-10T08:20",
+    30000
+   ],
+   [
+    "2026-12-10T13:20",
+    30000
+   ],
+   [
+    "2026-12-10T20:20",
+    30000
+   ],
+   [
+    "2026-12-11T08:20",
+    30000
+   ],
+   [
+    "2026-12-11T13:20",
+    30000
+   ],
+   [
+    "2026-12-11T20:20",
+    30000
+   ],
+   [
+    "2026-12-12T08:20",
+    30000
+   ],
+   [
+    "2026-12-12T13:20",
+    30000
+   ],
+   [
+    "2026-12-12T20:20",
+    30000
+   ],
+   [
+    "2026-12-13T08:20",
+    30000
+   ],
+   [
+    "2026-12-13T13:20",
+    30000
+   ],
+   [
+    "2026-12-13T20:20",
+    30000
+   ],
+   [
+    "2026-12-14T08:20",
+    30000
+   ],
+   [
+    "2026-12-14T13:20",
+    30000
+   ],
+   [
+    "2026-12-14T20:20",
+    30600
+   ],
+   [
+    "2026-12-15T08:20",
+    30600
+   ],
+   [
+    "2026-12-15T13:20",
+    30600
+   ],
+   [
+    "2026-12-15T20:20",
+    30600
+   ],
+   [
+    "2026-12-16T08:20",
+    30600
+   ],
+   [
+    "2026-12-16T13:20",
+    30600
+   ]
+  ],
+  "4902370551457": [
+   [
+    "2026-12-02T20:20",
+    30000
+   ],
+   [
+    "2026-12-03T08:20",
+    30000
+   ],
+   [
+    "2026-12-03T13:20",
+    30000
+   ],
+   [
+    "2026-12-03T20:20",
+    30000
+   ],
+   [
+    "2026-12-04T08:20",
+    30000
+   ],
+   [
+    "2026-12-04T13:20",
+    30000
+   ],
+   [
+    "2026-12-04T20:20",
+    30000
+   ],
+   [
+    "2026-12-05T08:20",
+    30000
+   ],
+   [
+    "2026-12-05T13:20",
+    30000
+   ],
+   [
+    "2026-12-05T20:20",
+    30600
+   ],
+   [
+    "2026-12-06T08:20",
+    30600
+   ],
+   [
+    "2026-12-06T13:20",
+    30600
+   ],
+   [
+    "2026-12-06T20:20",
+    30600
+   ],
+   [
+    "2026-12-07T08:20",
+    30600
+   ],
+   [
+    "2026-12-07T13:20",
+    30600
+   ],
+   [
+    "2026-12-07T20:20",
+    30600
+   ],
+   [
+    "2026-12-08T08:20",
+    30600
+   ],
+   [
+    "2026-12-08T13:20",
+    30600
+   ],
+   [
+    "2026-12-08T20:20",
+    30000
+   ],
+   [
+    "2026-12-09T08:20",
+    30000
+   ],
+   [
+    "2026-12-09T13:20",
+    30000
+   ],
+   [
+    "2026-12-09T20:20",
+    30000
+   ],
+   [
+    "2026-12-10T08:20",
+    30000
+   ],
+   [
+    "2026-12-10T13:20",
+    30000
+   ],
+   [
+    "2026-12-10T20:20",
+    30000
+   ],
+   [
+    "2026-12-11T08:20",
+    30000
+   ],
+   [
+    "2026-12-11T13:20",
+    30000
+   ],
+   [
+    "2026-12-11T20:20",
+    30000
+   ],
+   [
+    "2026-12-12T08:20",
+    30000
+   ],
+   [
+    "2026-12-12T13:20",
+    30000
+   ],
+   [
+    "2026-12-12T20:20",
+    30000
+   ],
+   [
+    "2026-12-13T08:20",
+    30000
+   ],
+   [
+    "2026-12-13T13:20",
+    30000
+   ],
+   [
+    "2026-12-13T20:20",
+    30000
+   ],
+   [
+    "2026-12-14T08:20",
+    30000
+   ],
+   [
+    "2026-12-14T13:20",
+    30000
+   ],
+   [
+    "2026-12-14T20:20",
+    30600
+   ],
+   [
+    "2026-12-15T08:20",
+    30600
+   ],
+   [
+    "2026-12-15T13:20",
+    30600
+   ],
+   [
+    "2026-12-15T20:20",
+    30600
+   ],
+   [
+    "2026-12-16T08:20",
+    30600
+   ],
+   [
+    "2026-12-16T13:20",
+    30600
+   ]
+  ],
+  "4902370551471": [
+   [
+    "2026-12-02T20:20",
+    30000
+   ],
+   [
+    "2026-12-03T08:20",
+    30000
+   ],
+   [
+    "2026-12-03T13:20",
+    30000
+   ],
+   [
+    "2026-12-03T20:20",
+    30000
+   ],
+   [
+    "2026-12-04T08:20",
+    30000
+   ],
+   [
+    "2026-12-04T13:20",
+    30000
+   ],
+   [
+    "2026-12-04T20:20",
+    30000
+   ],
+   [
+    "2026-12-05T08:20",
+    30000
+   ],
+   [
+    "2026-12-05T13:20",
+    30000
+   ],
+   [
+    "2026-12-05T20:20",
+    30600
+   ],
+   [
+    "2026-12-06T08:20",
+    30600
+   ],
+   [
+    "2026-12-06T13:20",
+    30600
+   ],
+   [
+    "2026-12-06T20:20",
+    30600
+   ],
+   [
+    "2026-12-07T08:20",
+    30600
+   ],
+   [
+    "2026-12-07T13:20",
+    30600
+   ],
+   [
+    "2026-12-07T20:20",
+    30600
+   ],
+   [
+    "2026-12-08T08:20",
+    30600
+   ],
+   [
+    "2026-12-08T13:20",
+    30600
+   ],
+   [
+    "2026-12-08T20:20",
+    30000
+   ],
+   [
+    "2026-12-09T08:20",
+    30000
+   ],
+   [
+    "2026-12-09T13:20",
+    30000
+   ],
+   [
+    "2026-12-09T20:20",
+    30000
+   ],
+   [
+    "2026-12-10T08:20",
+    30000
+   ],
+   [
+    "2026-12-10T13:20",
+    30000
+   ],
+   [
+    "2026-12-10T20:20",
+    30000
+   ],
+   [
+    "2026-12-11T08:20",
+    30000
+   ],
+   [
+    "2026-12-11T13:20",
+    30000
+   ],
+   [
+    "2026-12-11T20:20",
+    30000
+   ],
+   [
+    "2026-12-12T08:20",
+    30000
+   ],
+   [
+    "2026-12-12T13:20",
+    30000
+   ],
+   [
+    "2026-12-12T20:20",
+    30000
+   ],
+   [
+    "2026-12-13T08:20",
+    30000
+   ],
+   [
+    "2026-12-13T13:20",
+    30000
+   ],
+   [
+    "2026-12-13T20:20",
+    30000
+   ],
+   [
+    "2026-12-14T08:20",
+    30000
+   ],
+   [
+    "2026-12-14T13:20",
+    30000
+   ],
+   [
+    "2026-12-14T20:20",
+    30600
+   ],
+   [
+    "2026-12-15T08:20",
+    30600
+   ],
+   [
+    "2026-12-15T13:20",
+    30600
+   ],
+   [
+    "2026-12-15T20:20",
+    30600
+   ],
+   [
+    "2026-12-16T08:20",
+    30600
+   ],
+   [
+    "2026-12-16T13:20",
+    30600
+   ]
+  ],
+  "4521329346014": [
+   [
+    "2026-12-02T20:20",
+    13000
+   ],
+   [
+    "2026-12-03T08:20",
+    13000
+   ],
+   [
+    "2026-12-03T13:20",
+    13000
+   ],
+   [
+    "2026-12-03T20:20",
+    13000
+   ],
+   [
+    "2026-12-04T08:20",
+    13000
+   ],
+   [
+    "2026-12-04T13:20",
+    13000
+   ],
+   [
+    "2026-12-04T20:20",
+    13000
+   ],
+   [
+    "2026-12-05T08:20",
+    13000
+   ],
+   [
+    "2026-12-05T13:20",
+    13000
+   ],
+   [
+    "2026-12-05T20:20",
+    13000
+   ],
+   [
+    "2026-12-06T08:20",
+    13000
+   ],
+   [
+    "2026-12-06T13:20",
+    13000
+   ],
+   [
+    "2026-12-06T20:20",
+    13000
+   ],
+   [
+    "2026-12-07T08:20",
+    13000
+   ],
+   [
+    "2026-12-07T13:20",
+    13000
+   ],
+   [
+    "2026-12-07T20:20",
+    13000
+   ],
+   [
+    "2026-12-08T08:20",
+    13000
+   ],
+   [
+    "2026-12-08T13:20",
+    13000
+   ],
+   [
+    "2026-12-08T20:20",
+    13000
+   ],
+   [
+    "2026-12-09T08:20",
+    13000
+   ],
+   [
+    "2026-12-09T13:20",
+    13000
+   ],
+   [
+    "2026-12-09T20:20",
+    13000
+   ],
+   [
+    "2026-12-10T08:20",
+    13000
+   ],
+   [
+    "2026-12-10T13:20",
+    13000
+   ],
+   [
+    "2026-12-10T20:20",
+    13000
+   ],
+   [
+    "2026-12-11T08:20",
+    13000
+   ],
+   [
+    "2026-12-11T13:20",
+    13000
+   ],
+   [
+    "2026-12-11T20:20",
+    13000
+   ],
+   [
+    "2026-12-12T08:20",
+    13000
+   ],
+   [
+    "2026-12-12T13:20",
+    13000
+   ],
+   [
+    "2026-12-12T20:20",
+    13000
+   ],
+   [
+    "2026-12-13T08:20",
+    13000
+   ],
+   [
+    "2026-12-13T13:20",
+    13000
+   ],
+   [
+    "2026-12-13T20:20",
+    13000
+   ],
+   [
+    "2026-12-14T08:20",
+    13000
+   ],
+   [
+    "2026-12-14T13:20",
+    13000
+   ],
+   [
+    "2026-12-14T20:20",
+    13000
+   ],
+   [
+    "2026-12-15T08:20",
+    13000
+   ],
+   [
+    "2026-12-15T13:20",
+    13000
+   ],
+   [
+    "2026-12-15T20:20",
+    13000
+   ],
+   [
+    "2026-12-16T08:20",
+    13000
+   ],
+   [
+    "2026-12-16T13:20",
+    13000
+   ]
+  ],
+  "4521329346274": [
+   [
+    "2026-12-02T20:20",
+    13000
+   ],
+   [
+    "2026-12-03T08:20",
+    13000
+   ],
+   [
+    "2026-12-03T13:20",
+    13000
+   ],
+   [
+    "2026-12-03T20:20",
+    13000
+   ],
+   [
+    "2026-12-04T08:20",
+    13000
+   ],
+   [
+    "2026-12-04T13:20",
+    13000
+   ],
+   [
+    "2026-12-04T20:20",
+    13000
+   ],
+   [
+    "2026-12-05T08:20",
+    13000
+   ],
+   [
+    "2026-12-05T13:20",
+    13000
+   ],
+   [
+    "2026-12-05T20:20",
+    13000
+   ],
+   [
+    "2026-12-06T08:20",
+    13000
+   ],
+   [
+    "2026-12-06T13:20",
+    13000
+   ],
+   [
+    "2026-12-06T20:20",
+    13000
+   ],
+   [
+    "2026-12-07T08:20",
+    13000
+   ],
+   [
+    "2026-12-07T13:20",
+    13000
+   ],
+   [
+    "2026-12-07T20:20",
+    13000
+   ],
+   [
+    "2026-12-08T08:20",
+    13000
+   ],
+   [
+    "2026-12-08T13:20",
+    13000
+   ],
+   [
+    "2026-12-08T20:20",
+    13000
+   ],
+   [
+    "2026-12-09T08:20",
+    13000
+   ],
+   [
+    "2026-12-09T13:20",
+    13000
+   ],
+   [
+    "2026-12-09T20:20",
+    13000
+   ],
+   [
+    "2026-12-10T08:20",
+    13000
+   ],
+   [
+    "2026-12-10T13:20",
+    13000
+   ],
+   [
+    "2026-12-10T20:20",
+    13000
+   ],
+   [
+    "2026-12-11T08:20",
+    13000
+   ],
+   [
+    "2026-12-11T13:20",
+    13000
+   ],
+   [
+    "2026-12-11T20:20",
+    13000
+   ],
+   [
+    "2026-12-12T08:20",
+    13000
+   ],
+   [
+    "2026-12-12T13:20",
+    13000
+   ],
+   [
+    "2026-12-12T20:20",
+    13000
+   ],
+   [
+    "2026-12-13T08:20",
+    13000
+   ],
+   [
+    "2026-12-13T13:20",
+    13000
+   ],
+   [
+    "2026-12-13T20:20",
+    13000
+   ],
+   [
+    "2026-12-14T08:20",
+    13000
+   ],
+   [
+    "2026-12-14T13:20",
+    13000
+   ],
+   [
+    "2026-12-14T20:20",
+    13000
+   ],
+   [
+    "2026-12-15T08:20",
+    13000
+   ],
+   [
+    "2026-12-15T13:20",
+    13000
+   ],
+   [
+    "2026-12-15T20:20",
+    13000
+   ],
+   [
+    "2026-12-16T08:20",
+    13000
+   ],
+   [
+    "2026-12-16T13:20",
+    13000
+   ]
+  ],
+  "4901777395459": [
+   [
+    "2026-12-02T20:20",
+    14500
+   ],
+   [
+    "2026-12-03T08:20",
+    14500
+   ],
+   [
+    "2026-12-03T13:20",
+    14500
+   ],
+   [
+    "2026-12-03T20:20",
+    14500
+   ],
+   [
+    "2026-12-04T08:20",
+    14500
+   ],
+   [
+    "2026-12-04T13:20",
+    14500
+   ],
+   [
+    "2026-12-04T20:20",
+    14500
+   ],
+   [
+    "2026-12-05T08:20",
+    14500
+   ],
+   [
+    "2026-12-05T13:20",
+    14500
+   ],
+   [
+    "2026-12-05T20:20",
+    14500
+   ],
+   [
+    "2026-12-06T08:20",
+    14500
+   ],
+   [
+    "2026-12-06T13:20",
+    14500
+   ],
+   [
+    "2026-12-06T20:20",
+    14500
+   ],
+   [
+    "2026-12-07T08:20",
+    14500
+   ],
+   [
+    "2026-12-07T13:20",
+    14500
+   ],
+   [
+    "2026-12-07T20:20",
+    14500
+   ],
+   [
+    "2026-12-08T08:20",
+    14500
+   ],
+   [
+    "2026-12-08T13:20",
+    14500
+   ],
+   [
+    "2026-12-08T20:20",
+    14500
+   ],
+   [
+    "2026-12-09T08:20",
+    14500
+   ],
+   [
+    "2026-12-09T13:20",
+    17500
+   ],
+   [
+    "2026-12-09T20:20",
+    17500
+   ],
+   [
+    "2026-12-10T08:20",
+    17500
+   ],
+   [
+    "2026-12-10T13:20",
+    17500
+   ],
+   [
+    "2026-12-10T20:20",
+    17500
+   ],
+   [
+    "2026-12-11T08:20",
+    17500
+   ],
+   [
+    "2026-12-11T13:20",
+    17500
+   ],
+   [
+    "2026-12-11T20:20",
+    17500
+   ],
+   [
+    "2026-12-12T08:20",
+    17500
+   ],
+   [
+    "2026-12-12T13:20",
+    17500
+   ],
+   [
+    "2026-12-12T20:20",
+    17500
+   ],
+   [
+    "2026-12-13T08:20",
+    17500
+   ],
+   [
+    "2026-12-13T13:20",
+    17500
+   ],
+   [
+    "2026-12-13T20:20",
+    17500
+   ],
+   [
+    "2026-12-14T08:20",
+    17500
+   ],
+   [
+    "2026-12-14T13:20",
+    17500
+   ],
+   [
+    "2026-12-14T20:20",
+    17500
+   ],
+   [
+    "2026-12-15T08:20",
+    17500
+   ],
+   [
+    "2026-12-15T13:20",
+    17500
+   ],
+   [
+    "2026-12-15T20:20",
+    17500
+   ],
+   [
+    "2026-12-16T08:20",
+    17500
+   ],
+   [
+    "2026-12-16T13:20",
+    18500
+   ]
+  ],
+  "4521329463872": [
+   [
+    "2026-12-02T20:20",
+    35000
+   ],
+   [
+    "2026-12-03T08:20",
+    35000
+   ],
+   [
+    "2026-12-03T13:20",
+    35000
+   ],
+   [
+    "2026-12-03T20:20",
+    35000
+   ],
+   [
+    "2026-12-04T08:20",
+    35000
+   ],
+   [
+    "2026-12-04T13:20",
+    35000
+   ],
+   [
+    "2026-12-04T20:20",
+    35000
+   ],
+   [
+    "2026-12-05T08:20",
+    35000
+   ],
+   [
+    "2026-12-05T13:20",
+    35000
+   ],
+   [
+    "2026-12-05T20:20",
+    35000
+   ],
+   [
+    "2026-12-06T08:20",
+    35000
+   ],
+   [
+    "2026-12-06T13:20",
+    35000
+   ],
+   [
+    "2026-12-06T20:20",
+    35000
+   ],
+   [
+    "2026-12-07T08:20",
+    35000
+   ],
+   [
+    "2026-12-07T13:20",
+    35000
+   ],
+   [
+    "2026-12-07T20:20",
+    35000
+   ],
+   [
+    "2026-12-08T08:20",
+    35000
+   ],
+   [
+    "2026-12-08T13:20",
+    35000
+   ],
+   [
+    "2026-12-08T20:20",
+    35000
+   ],
+   [
+    "2026-12-09T08:20",
+    35000
+   ],
+   [
+    "2026-12-09T13:20",
+    35000
+   ],
+   [
+    "2026-12-09T20:20",
+    35000
+   ],
+   [
+    "2026-12-10T08:20",
+    35000
+   ],
+   [
+    "2026-12-10T13:20",
+    35000
+   ],
+   [
+    "2026-12-10T20:20",
+    35000
+   ],
+   [
+    "2026-12-11T08:20",
+    35000
+   ],
+   [
+    "2026-12-11T13:20",
+    35000
+   ],
+   [
+    "2026-12-11T20:20",
+    35000
+   ],
+   [
+    "2026-12-12T08:20",
+    35000
+   ],
+   [
+    "2026-12-12T13:20",
+    35000
+   ],
+   [
+    "2026-12-12T20:20",
+    35000
+   ],
+   [
+    "2026-12-13T08:20",
+    35000
+   ],
+   [
+    "2026-12-13T13:20",
+    35000
+   ],
+   [
+    "2026-12-13T20:20",
+    35000
+   ],
+   [
+    "2026-12-14T08:20",
+    35000
+   ],
+   [
+    "2026-12-14T13:20",
+    35000
+   ],
+   [
+    "2026-12-14T20:20",
+    35000
+   ],
+   [
+    "2026-12-15T08:20",
+    35000
+   ],
+   [
+    "2026-12-15T13:20",
+    35000
+   ],
+   [
+    "2026-12-15T20:20",
+    35000
+   ],
+   [
+    "2026-12-16T08:20",
+    35000
+   ],
+   [
+    "2026-12-16T13:20",
+    35000
+   ]
+  ],
+  "4582769734441": [
+   [
+    "2026-12-02T20:20",
+    9000
+   ],
+   [
+    "2026-12-03T08:20",
+    9000
+   ],
+   [
+    "2026-12-03T13:20",
+    9000
+   ],
+   [
+    "2026-12-03T20:20",
+    9000
+   ],
+   [
+    "2026-12-04T08:20",
+    9000
+   ],
+   [
+    "2026-12-04T13:20",
+    9000
+   ],
+   [
+    "2026-12-04T20:20",
+    9000
+   ],
+   [
+    "2026-12-05T08:20",
+    9000
+   ],
+   [
+    "2026-12-05T13:20",
+    9000
+   ],
+   [
+    "2026-12-05T20:20",
+    9000
+   ],
+   [
+    "2026-12-06T08:20",
+    9000
+   ],
+   [
+    "2026-12-06T13:20",
+    9000
+   ],
+   [
+    "2026-12-06T20:20",
+    9000
+   ],
+   [
+    "2026-12-07T08:20",
+    9000
+   ],
+   [
+    "2026-12-07T13:20",
+    9000
+   ],
+   [
+    "2026-12-07T20:20",
+    9000
+   ],
+   [
+    "2026-12-08T08:20",
+    9000
+   ],
+   [
+    "2026-12-08T13:20",
+    9000
+   ],
+   [
+    "2026-12-08T20:20",
+    9000
+   ],
+   [
+    "2026-12-09T08:20",
+    9000
+   ],
+   [
+    "2026-12-09T13:20",
+    9000
+   ],
+   [
+    "2026-12-09T20:20",
+    9000
+   ],
+   [
+    "2026-12-10T08:20",
+    9000
+   ],
+   [
+    "2026-12-10T13:20",
+    9000
+   ],
+   [
+    "2026-12-10T20:20",
+    9000
+   ],
+   [
+    "2026-12-11T08:20",
+    9000
+   ],
+   [
+    "2026-12-11T13:20",
+    9000
+   ],
+   [
+    "2026-12-11T20:20",
+    9000
+   ],
+   [
+    "2026-12-12T08:20",
+    9000
+   ],
+   [
+    "2026-12-12T13:20",
+    9000
+   ],
+   [
+    "2026-12-12T20:20",
+    9000
+   ],
+   [
+    "2026-12-13T08:20",
+    9000
+   ],
+   [
+    "2026-12-13T13:20",
+    9000
+   ],
+   [
+    "2026-12-13T20:20",
+    9000
+   ],
+   [
+    "2026-12-14T08:20",
+    9000
+   ],
+   [
+    "2026-12-14T13:20",
+    9000
+   ],
+   [
+    "2026-12-14T20:20",
+    9000
+   ],
+   [
+    "2026-12-15T08:20",
+    9000
+   ],
+   [
+    "2026-12-15T13:20",
+    9000
+   ],
+   [
+    "2026-12-15T20:20",
+    9000
+   ],
+   [
+    "2026-12-16T08:20",
+    9000
+   ],
+   [
+    "2026-12-16T13:20",
+    9000
    ]
   ],
   "9784089084632": [
-   [
-    "2026-12-02T13:20",
-    12000
-   ],
    [
     "2026-12-02T20:20",
     12000
@@ -18018,15 +18594,15 @@
    ],
    [
     "2026-12-16T08:20",
+    12000
+   ],
+   [
+    "2026-12-16T13:20",
     12000
    ]
   ],
   "4570118259493": [
    [
-    "2026-12-02T13:20",
-    12200
-   ],
-   [
     "2026-12-02T20:20",
     12200
    ],
@@ -18188,15 +18764,15 @@
    ],
    [
     "2026-12-16T08:20",
+    12200
+   ],
+   [
+    "2026-12-16T13:20",
     12200
    ]
   ],
   "4582769865213": [
    [
-    "2026-12-02T13:20",
-    12000
-   ],
-   [
     "2026-12-02T20:20",
     12000
    ],
@@ -18359,184 +18935,14 @@
    [
     "2026-12-16T08:20",
     12000
-   ]
-  ],
-  "4901777395459": [
-   [
-    "2026-12-02T13:20",
-    14500
    ],
    [
-    "2026-12-02T20:20",
-    14500
-   ],
-   [
-    "2026-12-03T08:20",
-    14500
-   ],
-   [
-    "2026-12-03T13:20",
-    14500
-   ],
-   [
-    "2026-12-03T20:20",
-    14500
-   ],
-   [
-    "2026-12-04T08:20",
-    14500
-   ],
-   [
-    "2026-12-04T13:20",
-    14500
-   ],
-   [
-    "2026-12-04T20:20",
-    14500
-   ],
-   [
-    "2026-12-05T08:20",
-    14500
-   ],
-   [
-    "2026-12-05T13:20",
-    14500
-   ],
-   [
-    "2026-12-05T20:20",
-    14500
-   ],
-   [
-    "2026-12-06T08:20",
-    14500
-   ],
-   [
-    "2026-12-06T13:20",
-    14500
-   ],
-   [
-    "2026-12-06T20:20",
-    14500
-   ],
-   [
-    "2026-12-07T08:20",
-    14500
-   ],
-   [
-    "2026-12-07T13:20",
-    14500
-   ],
-   [
-    "2026-12-07T20:20",
-    14500
-   ],
-   [
-    "2026-12-08T08:20",
-    14500
-   ],
-   [
-    "2026-12-08T13:20",
-    14500
-   ],
-   [
-    "2026-12-08T20:20",
-    14500
-   ],
-   [
-    "2026-12-09T08:20",
-    14500
-   ],
-   [
-    "2026-12-09T13:20",
-    17500
-   ],
-   [
-    "2026-12-09T20:20",
-    17500
-   ],
-   [
-    "2026-12-10T08:20",
-    17500
-   ],
-   [
-    "2026-12-10T13:20",
-    17500
-   ],
-   [
-    "2026-12-10T20:20",
-    17500
-   ],
-   [
-    "2026-12-11T08:20",
-    17500
-   ],
-   [
-    "2026-12-11T13:20",
-    17500
-   ],
-   [
-    "2026-12-11T20:20",
-    17500
-   ],
-   [
-    "2026-12-12T08:20",
-    17500
-   ],
-   [
-    "2026-12-12T13:20",
-    17500
-   ],
-   [
-    "2026-12-12T20:20",
-    17500
-   ],
-   [
-    "2026-12-13T08:20",
-    17500
-   ],
-   [
-    "2026-12-13T13:20",
-    17500
-   ],
-   [
-    "2026-12-13T20:20",
-    17500
-   ],
-   [
-    "2026-12-14T08:20",
-    17500
-   ],
-   [
-    "2026-12-14T13:20",
-    17500
-   ],
-   [
-    "2026-12-14T20:20",
-    17500
-   ],
-   [
-    "2026-12-15T08:20",
-    17500
-   ],
-   [
-    "2026-12-15T13:20",
-    17500
-   ],
-   [
-    "2026-12-15T20:20",
-    17500
-   ],
-   [
-    "2026-12-16T08:20",
-    17500
+    "2026-12-16T13:20",
+    12000
    ]
   ],
   "4521329431529": [
    [
-    "2026-12-02T13:20",
-    11800
-   ],
-   [
     "2026-12-02T20:20",
     11800
    ],
@@ -18698,15 +19104,15 @@
    ],
    [
     "2026-12-16T08:20",
+    11800
+   ],
+   [
+    "2026-12-16T13:20",
     11800
    ]
   ],
   "4988602179507": [
    [
-    "2026-12-02T13:20",
-    12000
-   ],
-   [
     "2026-12-02T20:20",
     12000
    ],
@@ -18869,14 +19275,184 @@
    [
     "2026-12-16T08:20",
     12000
+   ],
+   [
+    "2026-12-16T13:20",
+    12000
+   ]
+  ],
+  "4901777395510": [
+   [
+    "2026-12-02T20:20",
+    13000
+   ],
+   [
+    "2026-12-03T08:20",
+    13000
+   ],
+   [
+    "2026-12-03T13:20",
+    13000
+   ],
+   [
+    "2026-12-03T20:20",
+    13000
+   ],
+   [
+    "2026-12-04T08:20",
+    13000
+   ],
+   [
+    "2026-12-04T13:20",
+    13000
+   ],
+   [
+    "2026-12-04T20:20",
+    13000
+   ],
+   [
+    "2026-12-05T08:20",
+    13000
+   ],
+   [
+    "2026-12-05T13:20",
+    13000
+   ],
+   [
+    "2026-12-05T20:20",
+    13000
+   ],
+   [
+    "2026-12-06T08:20",
+    13000
+   ],
+   [
+    "2026-12-06T13:20",
+    13000
+   ],
+   [
+    "2026-12-06T20:20",
+    13000
+   ],
+   [
+    "2026-12-07T08:20",
+    13000
+   ],
+   [
+    "2026-12-07T13:20",
+    13000
+   ],
+   [
+    "2026-12-07T20:20",
+    13000
+   ],
+   [
+    "2026-12-08T08:20",
+    13000
+   ],
+   [
+    "2026-12-08T13:20",
+    13000
+   ],
+   [
+    "2026-12-08T20:20",
+    13000
+   ],
+   [
+    "2026-12-09T08:20",
+    13000
+   ],
+   [
+    "2026-12-09T13:20",
+    16000
+   ],
+   [
+    "2026-12-09T20:20",
+    16000
+   ],
+   [
+    "2026-12-10T08:20",
+    16000
+   ],
+   [
+    "2026-12-10T13:20",
+    16000
+   ],
+   [
+    "2026-12-10T20:20",
+    16000
+   ],
+   [
+    "2026-12-11T08:20",
+    16000
+   ],
+   [
+    "2026-12-11T13:20",
+    16000
+   ],
+   [
+    "2026-12-11T20:20",
+    16000
+   ],
+   [
+    "2026-12-12T08:20",
+    16000
+   ],
+   [
+    "2026-12-12T13:20",
+    16000
+   ],
+   [
+    "2026-12-12T20:20",
+    16000
+   ],
+   [
+    "2026-12-13T08:20",
+    16000
+   ],
+   [
+    "2026-12-13T13:20",
+    16000
+   ],
+   [
+    "2026-12-13T20:20",
+    16000
+   ],
+   [
+    "2026-12-14T08:20",
+    16000
+   ],
+   [
+    "2026-12-14T13:20",
+    16000
+   ],
+   [
+    "2026-12-14T20:20",
+    16000
+   ],
+   [
+    "2026-12-15T08:20",
+    16000
+   ],
+   [
+    "2026-12-15T13:20",
+    16000
+   ],
+   [
+    "2026-12-15T20:20",
+    16000
+   ],
+   [
+    "2026-12-16T08:20",
+    16000
+   ],
+   [
+    "2026-12-16T13:20",
+    17000
    ]
   ],
   "4901777378124": [
    [
-    "2026-12-02T13:20",
-    14500
-   ],
-   [
     "2026-12-02T20:20",
     14500
    ],
@@ -19038,15 +19614,15 @@
    ],
    [
     "2026-12-16T08:20",
+    17000
+   ],
+   [
+    "2026-12-16T13:20",
     17000
    ]
   ],
   "4904810939542": [
    [
-    "2026-12-02T13:20",
-    11500
-   ],
-   [
     "2026-12-02T20:20",
     11500
    ],
@@ -19208,15 +19784,15 @@
    ],
    [
     "2026-12-16T08:20",
+    11500
+   ],
+   [
+    "2026-12-16T13:20",
     11500
    ]
   ],
   "4570118145765": [
    [
-    "2026-12-02T13:20",
-    11000
-   ],
-   [
     "2026-12-02T20:20",
     11000
    ],
@@ -19378,15 +19954,15 @@
    ],
    [
     "2026-12-16T08:20",
+    11000
+   ],
+   [
+    "2026-12-16T13:20",
     11000
    ]
   ],
   "4521329394824": [
    [
-    "2026-12-02T13:20",
-    11000
-   ],
-   [
     "2026-12-02T20:20",
     11000
    ],
@@ -19548,15 +20124,15 @@
    ],
    [
     "2026-12-16T08:20",
+    11000
+   ],
+   [
+    "2026-12-16T13:20",
     11000
    ]
   ],
   "4521329427669": [
    [
-    "2026-12-02T13:20",
-    7500
-   ],
-   [
     "2026-12-02T20:20",
     7500
    ],
@@ -19718,15 +20294,15 @@
    ],
    [
     "2026-12-16T08:20",
+    7500
+   ],
+   [
+    "2026-12-16T13:20",
     7500
    ]
   ],
   "9784081024391": [
    [
-    "2026-12-02T13:20",
-    7000
-   ],
-   [
     "2026-12-02T20:20",
     7000
    ],
@@ -19888,15 +20464,15 @@
    ],
    [
     "2026-12-16T08:20",
+    7000
+   ],
+   [
+    "2026-12-16T13:20",
     7000
    ]
   ],
   "4902370551495": [
    [
-    "2026-12-02T13:20",
-    43000
-   ],
-   [
     "2026-12-02T20:20",
     43000
    ],
@@ -20058,185 +20634,185 @@
    ],
    [
     "2026-12-16T08:20",
+    43000
+   ],
+   [
+    "2026-12-16T13:20",
     43000
    ]
   ],
-  "4901777395510": [
-   [
-    "2026-12-02T13:20",
-    13000
-   ],
+  "4901777415300": [
    [
     "2026-12-02T20:20",
-    13000
+    15000
    ],
    [
     "2026-12-03T08:20",
-    13000
+    15000
    ],
    [
     "2026-12-03T13:20",
-    13000
+    15000
    ],
    [
     "2026-12-03T20:20",
-    13000
+    15000
    ],
    [
     "2026-12-04T08:20",
-    13000
+    15000
    ],
    [
     "2026-12-04T13:20",
-    13000
+    15000
    ],
    [
     "2026-12-04T20:20",
-    13000
+    15000
    ],
    [
     "2026-12-05T08:20",
-    13000
+    15000
    ],
    [
     "2026-12-05T13:20",
-    13000
+    15000
    ],
    [
     "2026-12-05T20:20",
-    13000
+    15000
    ],
    [
     "2026-12-06T08:20",
-    13000
+    15000
    ],
    [
     "2026-12-06T13:20",
-    13000
+    15000
    ],
    [
     "2026-12-06T20:20",
-    13000
+    15000
    ],
    [
     "2026-12-07T08:20",
-    13000
+    15000
    ],
    [
     "2026-12-07T13:20",
-    13000
+    15000
    ],
    [
     "2026-12-07T20:20",
-    13000
+    15000
    ],
    [
     "2026-12-08T08:20",
-    13000
+    15000
    ],
    [
     "2026-12-08T13:20",
-    13000
+    15000
    ],
    [
     "2026-12-08T20:20",
-    13000
+    15000
    ],
    [
     "2026-12-09T08:20",
-    13000
+    15000
    ],
    [
     "2026-12-09T13:20",
-    16000
+    17000
    ],
    [
     "2026-12-09T20:20",
-    16000
+    17000
    ],
    [
     "2026-12-10T08:20",
-    16000
+    17000
    ],
    [
     "2026-12-10T13:20",
-    16000
+    17000
    ],
    [
     "2026-12-10T20:20",
-    16000
+    17000
    ],
    [
     "2026-12-11T08:20",
-    16000
+    17000
    ],
    [
     "2026-12-11T13:20",
-    16000
+    17000
    ],
    [
     "2026-12-11T20:20",
-    16000
+    17000
    ],
    [
     "2026-12-12T08:20",
-    16000
+    17000
    ],
    [
     "2026-12-12T13:20",
-    16000
+    17000
    ],
    [
     "2026-12-12T20:20",
-    16000
+    17000
    ],
    [
     "2026-12-13T08:20",
-    16000
+    17000
    ],
    [
     "2026-12-13T13:20",
-    16000
+    17000
    ],
    [
     "2026-12-13T20:20",
-    16000
+    17000
    ],
    [
     "2026-12-14T08:20",
-    16000
+    17000
    ],
    [
     "2026-12-14T13:20",
-    16000
+    17000
    ],
    [
     "2026-12-14T20:20",
-    16000
+    17000
    ],
    [
     "2026-12-15T08:20",
-    16000
+    17000
    ],
    [
     "2026-12-15T13:20",
-    16000
+    17000
    ],
    [
     "2026-12-15T20:20",
-    16000
+    17000
    ],
    [
     "2026-12-16T08:20",
-    16000
+    17000
+   ],
+   [
+    "2026-12-16T13:20",
+    18000
    ]
   ],
   "4521329431277": [
    [
-    "2026-12-02T13:20",
-    7000
-   ],
-   [
     "2026-12-02T20:20",
     7000
    ],
@@ -20398,15 +20974,15 @@
    ],
    [
     "2026-12-16T08:20",
+    7000
+   ],
+   [
+    "2026-12-16T13:20",
     7000
    ]
   ],
   "4582769796838": [
    [
-    "2026-12-02T13:20",
-    10100
-   ],
-   [
     "2026-12-02T20:20",
     10100
    ],
@@ -20568,15 +21144,15 @@
    ],
    [
     "2026-12-16T08:20",
+    10100
+   ],
+   [
+    "2026-12-16T13:20",
     10100
    ]
   ],
   "4521329431536": [
    [
-    "2026-12-02T13:20",
-    6500
-   ],
-   [
     "2026-12-02T20:20",
     6500
    ],
@@ -20738,15 +21314,15 @@
    ],
    [
     "2026-12-16T08:20",
+    6500
+   ],
+   [
+    "2026-12-16T13:20",
     6500
    ]
   ],
   "4902370549706": [
    [
-    "2026-12-02T13:20",
-    43000
-   ],
-   [
     "2026-12-02T20:20",
     43000
    ],
@@ -20908,15 +21484,15 @@
    ],
    [
     "2026-12-16T08:20",
+    43000
+   ],
+   [
+    "2026-12-16T13:20",
     43000
    ]
   ],
   "4902370550481": [
    [
-    "2026-12-02T13:20",
-    43000
-   ],
-   [
     "2026-12-02T20:20",
     43000
    ],
@@ -21078,15 +21654,15 @@
    ],
    [
     "2026-12-16T08:20",
+    43000
+   ],
+   [
+    "2026-12-16T13:20",
     43000
    ]
   ],
   "4902370550412": [
    [
-    "2026-12-02T13:20",
-    43000
-   ],
-   [
     "2026-12-02T20:20",
     43000
    ],
@@ -21248,15 +21824,15 @@
    ],
    [
     "2026-12-16T08:20",
+    43000
+   ],
+   [
+    "2026-12-16T13:20",
     43000
    ]
   ],
   "4570117961472": [
    [
-    "2026-12-02T13:20",
-    7000
-   ],
-   [
     "2026-12-02T20:20",
     7000
    ],
@@ -21418,15 +21994,15 @@
    ],
    [
     "2026-12-16T08:20",
+    7000
+   ],
+   [
+    "2026-12-16T13:20",
     7000
    ]
   ],
   "4582769937620": [
    [
-    "2026-12-02T13:20",
-    9600
-   ],
-   [
     "2026-12-02T20:20",
     9600
    ],
@@ -21588,15 +22164,15 @@
    ],
    [
     "2026-12-16T08:20",
+    9600
+   ],
+   [
+    "2026-12-16T13:20",
     9600
    ]
   ],
   "4582770059212": [
    [
-    "2026-12-02T13:20",
-    72600
-   ],
-   [
     "2026-12-02T20:20",
     72600
    ],
@@ -21758,15 +22334,15 @@
    ],
    [
     "2026-12-16T08:20",
+    72600
+   ],
+   [
+    "2026-12-16T13:20",
     72600
    ]
   ],
   "4521329373515": [
    [
-    "2026-12-02T13:20",
-    9500
-   ],
-   [
     "2026-12-02T20:20",
     9500
    ],
@@ -21928,15 +22504,15 @@
    ],
    [
     "2026-12-16T08:20",
+    9500
+   ],
+   [
+    "2026-12-16T13:20",
     9500
    ]
   ],
   "4521329391397": [
    [
-    "2026-12-02T13:20",
-    9400
-   ],
-   [
     "2026-12-02T20:20",
     9400
    ],
@@ -22098,185 +22674,185 @@
    ],
    [
     "2026-12-16T08:20",
+    9400
+   ],
+   [
+    "2026-12-16T13:20",
     9400
    ]
   ],
-  "4901777415300": [
-   [
-    "2026-12-02T13:20",
-    15000
-   ],
+  "4901777433502": [
    [
     "2026-12-02T20:20",
-    15000
+    15500
    ],
    [
     "2026-12-03T08:20",
-    15000
+    15500
    ],
    [
     "2026-12-03T13:20",
-    15000
+    15500
    ],
    [
     "2026-12-03T20:20",
-    15000
+    15500
    ],
    [
     "2026-12-04T08:20",
-    15000
+    15500
    ],
    [
     "2026-12-04T13:20",
-    15000
+    15500
    ],
    [
     "2026-12-04T20:20",
-    15000
+    15500
    ],
    [
     "2026-12-05T08:20",
-    15000
+    15500
    ],
    [
     "2026-12-05T13:20",
-    15000
+    15500
    ],
    [
     "2026-12-05T20:20",
-    15000
+    15500
    ],
    [
     "2026-12-06T08:20",
-    15000
+    15500
    ],
    [
     "2026-12-06T13:20",
-    15000
+    15500
    ],
    [
     "2026-12-06T20:20",
-    15000
+    15500
    ],
    [
     "2026-12-07T08:20",
-    15000
+    15500
    ],
    [
     "2026-12-07T13:20",
-    15000
+    15500
    ],
    [
     "2026-12-07T20:20",
-    15000
+    15500
    ],
    [
     "2026-12-08T08:20",
-    15000
+    15500
    ],
    [
     "2026-12-08T13:20",
-    15000
+    15500
    ],
    [
     "2026-12-08T20:20",
-    15000
+    15500
    ],
    [
     "2026-12-09T08:20",
-    15000
+    15500
    ],
    [
     "2026-12-09T13:20",
-    17000
+    16000
    ],
    [
     "2026-12-09T20:20",
-    17000
+    16000
    ],
    [
     "2026-12-10T08:20",
-    17000
+    16000
    ],
    [
     "2026-12-10T13:20",
-    17000
+    16000
    ],
    [
     "2026-12-10T20:20",
-    17000
+    16000
    ],
    [
     "2026-12-11T08:20",
-    17000
+    16000
    ],
    [
     "2026-12-11T13:20",
-    17000
+    16000
    ],
    [
     "2026-12-11T20:20",
-    17000
+    16000
    ],
    [
     "2026-12-12T08:20",
-    17000
+    16000
    ],
    [
     "2026-12-12T13:20",
-    17000
+    16000
    ],
    [
     "2026-12-12T20:20",
-    17000
+    16000
    ],
    [
     "2026-12-13T08:20",
-    17000
+    16000
    ],
    [
     "2026-12-13T13:20",
-    17000
+    16000
    ],
    [
     "2026-12-13T20:20",
-    17000
+    16000
    ],
    [
     "2026-12-14T08:20",
-    17000
+    16000
    ],
    [
     "2026-12-14T13:20",
-    17000
+    16000
    ],
    [
     "2026-12-14T20:20",
-    17000
+    16000
    ],
    [
     "2026-12-15T08:20",
-    17000
+    16000
    ],
    [
     "2026-12-15T13:20",
-    17000
+    16000
    ],
    [
     "2026-12-15T20:20",
-    17000
+    16000
    ],
    [
     "2026-12-16T08:20",
+    16000
+   ],
+   [
+    "2026-12-16T13:20",
     17000
    ]
   ],
   "4549995649284": [
    [
-    "2026-12-02T13:20",
-    192000
-   ],
-   [
     "2026-12-02T20:20",
     192000
    ],
@@ -22438,15 +23014,15 @@
    ],
    [
     "2026-12-16T08:20",
+    196500
+   ],
+   [
+    "2026-12-16T13:20",
     196500
    ]
   ],
   "4582769865220": [
    [
-    "2026-12-02T13:20",
-    8800
-   ],
-   [
     "2026-12-02T20:20",
     8800
    ],
@@ -22608,15 +23184,15 @@
    ],
    [
     "2026-12-16T08:20",
+    8800
+   ],
+   [
+    "2026-12-16T13:20",
     8800
    ]
   ],
   "4948872414647": [
    [
-    "2026-12-02T13:20",
-    36200
-   ],
-   [
     "2026-12-02T20:20",
     36200
    ],
@@ -22778,15 +23354,15 @@
    ],
    [
     "2026-12-16T08:20",
+    36200
+   ],
+   [
+    "2026-12-16T13:20",
     36200
    ]
   ],
   "4582769721885": [
    [
-    "2026-12-02T13:20",
-    4500
-   ],
-   [
     "2026-12-02T20:20",
     4500
    ],
@@ -22948,15 +23524,15 @@
    ],
    [
     "2026-12-16T08:20",
+    4500
+   ],
+   [
+    "2026-12-16T13:20",
     4500
    ]
   ],
   "4582769707384": [
    [
-    "2026-12-02T13:20",
-    8700
-   ],
-   [
     "2026-12-02T20:20",
     8700
    ],
@@ -23118,15 +23694,15 @@
    ],
    [
     "2026-12-16T08:20",
+    8700
+   ],
+   [
+    "2026-12-16T13:20",
     8700
    ]
   ],
   "4521329361000": [
    [
-    "2026-12-02T13:20",
-    8500
-   ],
-   [
     "2026-12-02T20:20",
     8500
    ],
@@ -23288,15 +23864,15 @@
    ],
    [
     "2026-12-16T08:20",
+    8500
+   ],
+   [
+    "2026-12-16T13:20",
     8500
    ]
   ],
   "4521329361239": [
    [
-    "2026-12-02T13:20",
-    8500
-   ],
-   [
     "2026-12-02T20:20",
     8500
    ],
@@ -23458,15 +24034,15 @@
    ],
    [
     "2026-12-16T08:20",
+    8500
+   ],
+   [
+    "2026-12-16T13:20",
     8500
    ]
   ],
   "4521329362496": [
    [
-    "2026-12-02T13:20",
-    8300
-   ],
-   [
     "2026-12-02T20:20",
     8300
    ],
@@ -23628,15 +24204,15 @@
    ],
    [
     "2026-12-16T08:20",
+    8300
+   ],
+   [
+    "2026-12-16T13:20",
     8300
    ]
   ],
   "4521329362526": [
    [
-    "2026-12-02T13:20",
-    8300
-   ],
-   [
     "2026-12-02T20:20",
     8300
    ],
@@ -23799,184 +24375,14 @@
    [
     "2026-12-16T08:20",
     8300
-   ]
-  ],
-  "4901777433502": [
-   [
-    "2026-12-02T13:20",
-    15500
    ],
    [
-    "2026-12-02T20:20",
-    15500
-   ],
-   [
-    "2026-12-03T08:20",
-    15500
-   ],
-   [
-    "2026-12-03T13:20",
-    15500
-   ],
-   [
-    "2026-12-03T20:20",
-    15500
-   ],
-   [
-    "2026-12-04T08:20",
-    15500
-   ],
-   [
-    "2026-12-04T13:20",
-    15500
-   ],
-   [
-    "2026-12-04T20:20",
-    15500
-   ],
-   [
-    "2026-12-05T08:20",
-    15500
-   ],
-   [
-    "2026-12-05T13:20",
-    15500
-   ],
-   [
-    "2026-12-05T20:20",
-    15500
-   ],
-   [
-    "2026-12-06T08:20",
-    15500
-   ],
-   [
-    "2026-12-06T13:20",
-    15500
-   ],
-   [
-    "2026-12-06T20:20",
-    15500
-   ],
-   [
-    "2026-12-07T08:20",
-    15500
-   ],
-   [
-    "2026-12-07T13:20",
-    15500
-   ],
-   [
-    "2026-12-07T20:20",
-    15500
-   ],
-   [
-    "2026-12-08T08:20",
-    15500
-   ],
-   [
-    "2026-12-08T13:20",
-    15500
-   ],
-   [
-    "2026-12-08T20:20",
-    15500
-   ],
-   [
-    "2026-12-09T08:20",
-    15500
-   ],
-   [
-    "2026-12-09T13:20",
-    16000
-   ],
-   [
-    "2026-12-09T20:20",
-    16000
-   ],
-   [
-    "2026-12-10T08:20",
-    16000
-   ],
-   [
-    "2026-12-10T13:20",
-    16000
-   ],
-   [
-    "2026-12-10T20:20",
-    16000
-   ],
-   [
-    "2026-12-11T08:20",
-    16000
-   ],
-   [
-    "2026-12-11T13:20",
-    16000
-   ],
-   [
-    "2026-12-11T20:20",
-    16000
-   ],
-   [
-    "2026-12-12T08:20",
-    16000
-   ],
-   [
-    "2026-12-12T13:20",
-    16000
-   ],
-   [
-    "2026-12-12T20:20",
-    16000
-   ],
-   [
-    "2026-12-13T08:20",
-    16000
-   ],
-   [
-    "2026-12-13T13:20",
-    16000
-   ],
-   [
-    "2026-12-13T20:20",
-    16000
-   ],
-   [
-    "2026-12-14T08:20",
-    16000
-   ],
-   [
-    "2026-12-14T13:20",
-    16000
-   ],
-   [
-    "2026-12-14T20:20",
-    16000
-   ],
-   [
-    "2026-12-15T08:20",
-    16000
-   ],
-   [
-    "2026-12-15T13:20",
-    16000
-   ],
-   [
-    "2026-12-15T20:20",
-    16000
-   ],
-   [
-    "2026-12-16T08:20",
-    16000
+    "2026-12-16T13:20",
+    8300
    ]
   ],
   "4521329394831": [
    [
-    "2026-12-02T13:20",
-    8200
-   ],
-   [
     "2026-12-02T20:20",
     8200
    ],
@@ -24139,13 +24545,13 @@
    [
     "2026-12-16T08:20",
     8200
+   ],
+   [
+    "2026-12-16T13:20",
+    8200
    ]
   ],
   "4549576250632": [
-   [
-    "2026-12-02T13:20",
-    80200
-   ],
    [
     "2026-12-02T20:20",
     80200
@@ -24309,13 +24715,13 @@
    [
     "2026-12-16T08:20",
     84500
+   ],
+   [
+    "2026-12-16T13:20",
+    84500
    ]
   ],
   "4582769912498": [
-   [
-    "2026-12-02T13:20",
-    8000
-   ],
    [
     "2026-12-02T20:20",
     8000
@@ -24478,15 +24884,15 @@
    ],
    [
     "2026-12-16T08:20",
+    8000
+   ],
+   [
+    "2026-12-16T13:20",
     8000
    ]
   ],
   "4549576167893": [
    [
-    "2026-12-02T13:20",
-    24300
-   ],
-   [
     "2026-12-02T20:20",
     24300
    ],
@@ -24648,15 +25054,15 @@
    ],
    [
     "2026-12-16T08:20",
+    24300
+   ],
+   [
+    "2026-12-16T13:20",
     24300
    ]
   ],
   "4948872416504": [
    [
-    "2026-12-02T13:20",
-    40000
-   ],
-   [
     "2026-12-02T20:20",
     40000
    ],
@@ -24818,15 +25224,15 @@
    ],
    [
     "2026-12-16T08:20",
+    40000
+   ],
+   [
+    "2026-12-16T13:20",
     40000
    ]
   ],
   "4570118119186": [
    [
-    "2026-12-02T13:20",
-    5000
-   ],
-   [
     "2026-12-02T20:20",
     5000
    ],
@@ -24988,15 +25394,15 @@
    ],
    [
     "2026-12-16T08:20",
+    5000
+   ],
+   [
+    "2026-12-16T13:20",
     5000
    ]
   ],
   "4521329431932": [
    [
-    "2026-12-02T13:20",
-    7800
-   ],
-   [
     "2026-12-02T20:20",
     7800
    ],
@@ -25158,15 +25564,15 @@
    ],
    [
     "2026-12-16T08:20",
+    7800
+   ],
+   [
+    "2026-12-16T13:20",
     7800
    ]
   ],
   "4901777447554": [
    [
-    "2026-12-02T13:20",
-    16500
-   ],
-   [
     "2026-12-02T20:20",
     16500
    ],
@@ -25328,15 +25734,15 @@
    ],
    [
     "2026-12-16T08:20",
+    16500
+   ],
+   [
+    "2026-12-16T13:20",
     16500
    ]
   ],
   "4549660863748": [
    [
-    "2026-12-02T13:20",
-    4500
-   ],
-   [
     "2026-12-02T20:20",
     4500
    ],
@@ -25499,14 +25905,184 @@
    [
     "2026-12-16T08:20",
     4500
+   ],
+   [
+    "2026-12-16T13:20",
+    4500
+   ]
+  ],
+  "4901777188914": [
+   [
+    "2026-12-02T20:20",
+    19400
+   ],
+   [
+    "2026-12-03T08:20",
+    19400
+   ],
+   [
+    "2026-12-03T13:20",
+    19400
+   ],
+   [
+    "2026-12-03T20:20",
+    19400
+   ],
+   [
+    "2026-12-04T08:20",
+    19400
+   ],
+   [
+    "2026-12-04T13:20",
+    19400
+   ],
+   [
+    "2026-12-04T20:20",
+    19400
+   ],
+   [
+    "2026-12-05T08:20",
+    19400
+   ],
+   [
+    "2026-12-05T13:20",
+    19400
+   ],
+   [
+    "2026-12-05T20:20",
+    19400
+   ],
+   [
+    "2026-12-06T08:20",
+    19400
+   ],
+   [
+    "2026-12-06T13:20",
+    19400
+   ],
+   [
+    "2026-12-06T20:20",
+    19400
+   ],
+   [
+    "2026-12-07T08:20",
+    19400
+   ],
+   [
+    "2026-12-07T13:20",
+    19400
+   ],
+   [
+    "2026-12-07T20:20",
+    19400
+   ],
+   [
+    "2026-12-08T08:20",
+    19400
+   ],
+   [
+    "2026-12-08T13:20",
+    19400
+   ],
+   [
+    "2026-12-08T20:20",
+    19400
+   ],
+   [
+    "2026-12-09T08:20",
+    19400
+   ],
+   [
+    "2026-12-09T13:20",
+    19400
+   ],
+   [
+    "2026-12-09T20:20",
+    19400
+   ],
+   [
+    "2026-12-10T08:20",
+    19400
+   ],
+   [
+    "2026-12-10T13:20",
+    19400
+   ],
+   [
+    "2026-12-10T20:20",
+    19400
+   ],
+   [
+    "2026-12-11T08:20",
+    19400
+   ],
+   [
+    "2026-12-11T13:20",
+    19400
+   ],
+   [
+    "2026-12-11T20:20",
+    19400
+   ],
+   [
+    "2026-12-12T08:20",
+    19400
+   ],
+   [
+    "2026-12-12T13:20",
+    19400
+   ],
+   [
+    "2026-12-12T20:20",
+    19400
+   ],
+   [
+    "2026-12-13T08:20",
+    19400
+   ],
+   [
+    "2026-12-13T13:20",
+    19400
+   ],
+   [
+    "2026-12-13T20:20",
+    19400
+   ],
+   [
+    "2026-12-14T08:20",
+    19400
+   ],
+   [
+    "2026-12-14T13:20",
+    19400
+   ],
+   [
+    "2026-12-14T20:20",
+    19400
+   ],
+   [
+    "2026-12-15T08:20",
+    19400
+   ],
+   [
+    "2026-12-15T13:20",
+    19400
+   ],
+   [
+    "2026-12-15T20:20",
+    19400
+   ],
+   [
+    "2026-12-16T08:20",
+    19400
+   ],
+   [
+    "2026-12-16T13:20",
+    19500
    ]
   ],
   "4582769865206": [
    [
-    "2026-12-02T13:20",
-    7500
-   ],
-   [
     "2026-12-02T20:20",
     7500
    ],
@@ -25668,15 +26244,15 @@
    ],
    [
     "2026-12-16T08:20",
+    7500
+   ],
+   [
+    "2026-12-16T13:20",
     7500
    ]
   ],
   "4904810080572": [
    [
-    "2026-12-02T13:20",
-    3800
-   ],
-   [
     "2026-12-02T20:20",
     3800
    ],
@@ -25838,6 +26414,10 @@
    ],
    [
     "2026-12-16T08:20",
+    3800
+   ],
+   [
+    "2026-12-16T13:20",
     3800
    ]
   ]
