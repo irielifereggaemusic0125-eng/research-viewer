@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 16:37",
+ "updated_at": "2026-12-17 16:38",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -33,14 +33,14 @@
   },
   "daikichi": {
    "label": "大吉",
-   "upcoming": 28,
+   "upcoming": 27,
    "go": 3,
    "next_end": "2026-12-18T13:04:00+09:00",
    "dates": [
     "2026-12-18"
    ],
    "won": 0,
-   "lost": 10,
+   "lost": 11,
    "avg_lose_gap": null,
    "private_hammer": false
   },
@@ -719,42 +719,6 @@
    "total_cost": 16937,
    "profit": 4683,
    "url": "https://daikichi-auction.com/auction/detail/2026120501252.html",
-   "ended": true
-  },
-  {
-   "platform": "daikichi",
-   "lot": "2026120501281",
-   "url": "https://daikichi-auction.com/auction/detail/2026120501281.html",
-   "name": "ティファニー 1837 パドロック ネックレス 925 11.95g・B",
-   "brand": "ティファニー",
-   "rank": "B",
-   "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
-   "end_time": "2026-12-17T13:19:00+09:00",
-   "genre": "jewelry",
-   "current_price": 11500,
-   "current_at": "12/16 20:47",
-   "top": false,
-   "cap": 1000,
-   "sale_price": 8400,
-   "sale_basis": "売れ残りの最安¥9,457−¥1,000",
-   "sold_median": 14000,
-   "sold_count": 12,
-   "sold_window": "40日",
-   "cond": 5,
-   "cond_note": "全体にくすみ・変色、丸カン茶色（写真1〜8）",
-   "past_hammer": "12/11 大吉 1837パドロック 44.1g ¥40,000（型と重さが違う）",
-   "pred_hammer": "¥11,500以上（今の価格がもう上限超え）",
-   "verdict": "skip",
-   "verdict_text": "上限超え",
-   "researched_at": "2026-12-16",
-   "task": "daikichi-bid-eve",
-   "source": "outputs/bid_list_daikichi_20261217.md",
-   "key": "daikichi:2026120501281:2026-12-17",
-   "added_at": "2026-12-16 20:50",
-   "updated_at": "2026-12-16 20:50",
-   "lot_label": "B199-1",
-   "total_cost": 3633,
-   "profit": 3227,
    "ended": true
   },
   {
@@ -2510,6 +2474,46 @@
    "lot_label": "B199-7",
    "total_cost": 74445,
    "profit": 11075
+  },
+  {
+   "platform": "daikichi",
+   "lot": "2026120501281",
+   "url": "https://daikichi-auction.com/auction/detail/2026120501281.html",
+   "name": "ティファニー 1837 パドロック ネックレス 925 11.95g・B",
+   "brand": "ティファニー",
+   "rank": "B",
+   "event": "12月17日 新横浜 時計,ブランド大会【 第68回 】",
+   "end_time": "2026-12-17T13:19:00+09:00",
+   "genre": "jewelry",
+   "current_price": 11500,
+   "current_at": "12/16 20:47",
+   "top": false,
+   "cap": 1000,
+   "sale_price": 8400,
+   "sale_basis": "売れ残りの最安¥9,457−¥1,000",
+   "sold_median": 14000,
+   "sold_count": 12,
+   "sold_window": "40日",
+   "cond": 5,
+   "cond_note": "全体にくすみ・変色、丸カン茶色（写真1〜8）",
+   "past_hammer": "12/11 大吉 1837パドロック 44.1g ¥40,000（型と重さが違う）",
+   "pred_hammer": "¥11,500以上（今の価格がもう上限超え）",
+   "verdict": "skip",
+   "verdict_text": "上限超え",
+   "researched_at": "2026-12-16",
+   "task": "daikichi-bid-eve",
+   "source": "outputs/bid_list_daikichi_20261217.md",
+   "key": "daikichi:2026120501281:2026-12-17",
+   "added_at": "2026-12-16 20:50",
+   "updated_at": "2026-12-16 20:50",
+   "result": {
+    "outcome": "lost",
+    "final": 13500,
+    "recorded_at": "2026-12-17 16:38"
+   },
+   "lot_label": "B199-1",
+   "total_cost": 3633,
+   "profit": 3227
   },
   {
    "platform": "ecoauc",
@@ -6079,9 +6083,22 @@
    "key": "daikichi:2026120501281:2026-12-17",
    "added_at": "2026-12-16 20:50",
    "updated_at": "2026-12-16 20:50",
+   "result": {
+    "outcome": "lost",
+    "final": 13500,
+    "recorded_at": "2026-12-17 16:38"
+   },
    "lot_label": "B199-1",
    "total_cost": 3633,
-   "profit": 3227
+   "profit": 3227,
+   "review": {
+    "hammer": 13500,
+    "gap": 12500,
+    "ratio": 1.61,
+    "profit_at_hammer": -10935,
+    "label": "見立て違い",
+    "advice": "落札が想定売値の1.61倍。売値の見立て（型・素材・重さ）を見直す"
+   }
   },
   {
    "platform": "yahoo",
