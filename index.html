@@ -3707,7 +3707,7 @@ function bdResultsHtml(d){
 }
 
 // 2026-12-13 シンバさん「シルバーだけ、仕入れの枠を ¥80,000 に上げます」: メインのシルバーブランドは仕入総額の枠 ¥80,000、ほかは ¥50,000
-const BD_SILVER_RE=/ロンワンズ|LONE ?ONES|カムホート|カムフォート|KAMHOUT|クロムハーツ|CHROME ?HEARTS|ビルウォール|BILL ?WALL|BWL|ガボラトリー|GABORATORY|スターリンギア|ロイヤルオーダー|クレイジーピッグ|コディ ?サンダーソン|CODY ?SANDERSON|ブラッディ ?マリー|トラヴィスワーカー/i;
+const BD_SILVER_RE=/ロンワンズ|LONE ?ONES|カムホート|カムフォート|KAMHOUT|クロムハーツ|CHROME ?HEARTS|ビルウォール|BILL ?WALL|BWL|ガボラトリー|GABORATORY|スターリンギア|ロイヤルオーダー|クレイジーピッグ|コディ ?サンダーソン|CODY ?SANDERSON|ブラッディ ?マリー|トラヴィスワーカー|テンダーロイン|TENDERLOIN|ホーセンブース|HOORSENBUHS/i;  // 2026-12-20 テンダーロイン・ホーセンブースを足す（シンバさん「直して」）
 function bdCashCap(x){ return BD_SILVER_RE.test((x.name||'')+' '+(x.brand||'')) ? 80000 : 50000; }
 // ===== 🗓 入札予約（2026-12-12 シンバさん「入札予約ページ」）=====
 // 予約の操作は、署名キー（この端末の localStorage）で署名して ntfy に送る。受け取って台帳に書くのは Mac の bid_reserve.py。
