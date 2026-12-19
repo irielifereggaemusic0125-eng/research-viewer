@@ -870,7 +870,7 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .bd-rv.fine,.bd-adv.fine .lb{color:var(--t2)}.bd-rv.fine{background:rgba(77,159,255,.16)}
 .bd-rv.plain{background:var(--surface2);color:var(--muted)}
 .bd-adv.miss{border-color:rgba(255,181,71,.45)}.bd-adv.bad{border-color:rgba(255,92,92,.5)}.bd-adv.ok{border-color:rgba(46,212,122,.45)}
-.bd-acts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:9px}
+.bd-acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:6px;margin-top:9px}
 .bd-acts .lot-cp,.bd-acts .bd-go2{margin:0;min-height:36px;display:flex;align-items:center;justify-content:center;font-size:12px;border-radius:10px}
 .bd-acts .lot-cp:only-child{grid-column:1/-1}
 .bd-go2{background:rgba(77,159,255,.16);border:1.5px solid rgba(77,159,255,.45);color:var(--t2);font-weight:800;text-decoration:none}
@@ -3505,6 +3505,29 @@ function bdBidCount(g){
   g.forEach(x=>{ const b=bdBidState(x); if(!b) return; if(b[0]==='done') d++; else if(b[0]==='rsv') rv++; else if(['go','maybe','low'].includes(x.verdict)) n++; });
   return `入札済み ${d}・${rv?'予約 '+rv+'・':''}未入札 ${n}`;
 }
+// 2026-12-20 シンバさん「メルカリにワード検索でコピペできるようにもして欲しい」
+// 予想落札の文（「¥44,000〜55,000（推定…）」）を、金額の部分と根拠の部分に分ける
+function bdPredHead(t){ t=String(t||''); const m=t.match(/^[^（(]*/); return (m?m[0]:t).trim()||t; }
+function bdPredTail(t){ t=String(t||''); const h=bdPredHead(t); return t.slice(h.length).trim().replace(/^[（(]/,'').replace(/[）)]$/,''); }
+// メルカリの検索ワード: リサーチで使った語（search_word）があればそれ。なければ題名から、記号・ロット番号・重さ・ランク・数量などを外して作る
+function bdWord(x){
+  if(x.search_word) return String(x.search_word).trim();
+  let t=String(x.name||'');
+  t=t.replace(/▼?JAPAN ONLY▼?/gi,' ').replace(/[▼▲★☆◆◇■□●○【】]/g,' ')
+     .replace(/[（(][^）)]*[）)]/g,' ')
+     .replace(/\d+_\d+/g,' ').replace(/\d+(\.\d+)?\s*(g|ｇ|コマ|ml|号)(?![A-Za-z])/gi,' ')
+     .replace(/\b(750|K18|K10|PT\d*)\s*\/?\s*(SV)?/gi,' ').replace(/(SV|Ag)?925|SV(?![A-Za-z])/gi,' ').replace(/ランク\s*[SABC]{1,2}/g,' ')
+     .replace(/\d+\s*点|メッキ含む|箱とケース付き|箱付き|・/g,' ')
+     .replace(/Tiffany\s*&\s*Co\.?/gi,'ティファニー')
+     .replace(/\s+/g,' ').trim();
+  const drop=/^(AB|A|B|BC|C|N|箱|ケース|保存袋|ギャランティ|付属品|未使用|美品|中古|バングル|ネックレス・ペンダント)$/;
+  const flaw=/歪|キズ|傷|打痕|欠け|付け直し|薄れ|汚れ|くすみ|変色|インボイス|カード|刻印|ポスト|保証|^約?\d+(cm|インチ)$|\//;
+  return t.split(' ').filter((w,i,a)=>w&&!drop.test(w)&&!flaw.test(w)&&a.indexOf(w)===i).slice(0,5).join(' ');
+}
+function bdWordBtn(x){
+  const w=bdWord(x); if(!w) return '';
+  return `<button type="button" class="lot-cp bd-word" data-c="${lotEsc(w)}" onclick="lotCopy(event,this.dataset.c)" title="${lotEsc(w)}">検索ワード</button>`;
+}
 function bdCard(x){
   const v=BD_V[x.verdict]||BD_V.watch;
   const key=bdEsc(x.platform+':'+x.lot);
@@ -3530,6 +3553,8 @@ function bdCard(x){
   const soldV=x.sold_median!=null?`<b>${bdYen(x.sold_median)}</b><span class="s">${bdEsc(x.sold_window||'')}${x.sold_count!=null?x.sold_count+'件':''}${x.days_to_sell!=null?'・売れるまで'+x.days_to_sell+'日':''}</span>`:(x.sold_count===0?'<b>0件</b>':'');
   const unsV=x.unsold_min!=null?`<b>${bdYen(x.unsold_min)}</b>${x.unsold_note?`<span class="s">${bdEsc(x.unsold_note)}</span>`:''}`:(x.unsold_note?`<span class="s">${bdEsc(x.unsold_note)}</span>`:'');
   const tblRows=[
+    // 2026-12-20 シンバさん「リサーチアプリに想定落札価格も追加」: くわしくを開かなくても見えるように、表の先頭に出す
+    (!x.private&&x.pred_hammer)?['想定落札',`<b>${bdEsc(bdPredHead(x.pred_hammer))}</b>${bdPredTail(x.pred_hammer)?`<span class="s">${bdEsc(bdPredTail(x.pred_hammer))}</span>`:''}`]:null,
     x.total_cost!=null?['仕入総額',`<b>${bdYen(x.total_cost)}</b>${x.total_cost>tcCap?` <span class="bd-ng">枠${bdYen(tcCap)}超え</span>`:''}`]:null,
     x.bid_plan!=null?['入札の案',`<b>${bdYen(x.bid_plan)}</b>`]:null,
     soldV?[x.sold_median!=null?'売切の中央':'売切',soldV]:null,
@@ -3555,7 +3580,7 @@ function bdCard(x){
     <div class="bd-top">${img?`<div class="bd-imgw"><img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.parentNode.style.display='none'">${pill?`<span class="bd-imgp">${bdYen(pill[1])}</span>`:''}</div>`:''}
       <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</div>
       <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span>${(b=>b?`<span class="bd-bst ${b[0]}">${bdEsc(b[1])}</span>`:'')(bdBidState(x))}${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div></div>
-    <div class="bd-acts">${lotTitleBtn(x.lot_label||x.lot,x.name)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
+    <div class="bd-acts">${lotTitleBtn(x.lot_label||x.lot,x.name)}${bdWordBtn(x)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
     <div class="bd-nums">
       <div class="bd-num cap"><div class="k">指値（上限）</div><div class="v">${bdYen(x.cap)}</div></div>
       <div class="bd-num"><div class="k">想定売値</div><div class="v">${bdYen(x.sale_price)}</div></div>
@@ -3606,7 +3631,7 @@ function bdEndCard(x){
       <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</div>
       <div class="bd-sub"><span class="bd-out ${ob[1]}">${ob[0]}</span>${rv?`<span class="bd-rv ${BD_RV_CLS[rv.label]||'plain'}">${bdEsc(rv.label)}</span>`:''}<span>${bdEsc(dt)} 締切</span></div></div></div>
     ${tbl}${adv}
-    <div class="bd-acts">${lotTitleBtn(x.lot_label||x.lot,x.name)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
+    <div class="bd-acts">${lotTitleBtn(x.lot_label||x.lot,x.name)}${bdWordBtn(x)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
   </div>`;
 }
 function bdEndedHtml(d){
