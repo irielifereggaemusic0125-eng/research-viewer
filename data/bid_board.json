@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 20:02",
+ "updated_at": "2026-12-20 20:05",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -77,9 +77,9 @@
    "go": 0,
    "next_end": null,
    "dates": [],
-   "won": 0,
-   "lost": 0,
-   "avg_lose_gap": null,
+   "won": 1,
+   "lost": 2,
+   "avg_lose_gap": 1000,
    "private_hammer": false
   },
   "yahoo": {
@@ -1487,6 +1487,134 @@
    "lot_label": "B199-1",
    "total_cost": 3633,
    "profit": 3227
+  },
+  {
+   "platform": "otakaraya",
+   "lot": "11977",
+   "item_id": "ACHAWEL5",
+   "url": "https://otakaraya-auction.net/goods/ACHAWEL5/",
+   "name": "クロムハーツ CHプラス スタッドピアス 片耳 0.8g・ポスト14K・保証書（Black Symphony）とレシートの写し",
+   "brand": "クロムハーツ",
+   "event": "おたからや 12/17（木）ブランドジュエリー ラインD1 11:00〜（事前入札は10:00まで）",
+   "end_time": "2026-12-17T10:00:00+09:00",
+   "genre": "silver",
+   "current_price": 41000,
+   "current_at": "12/13 13:30",
+   "cap": 48000,
+   "bid_plan": 48000,
+   "sale_price": 70000,
+   "sale_basis": "メルカリ個人の売切 CHプラス スタッド片耳（180日）9件・中央¥78,900（¥45,000〜135,000）。くすみと小傷があるので1割引いて¥70,000。売れ残りの線は¥86,230（¥87,230・目立った傷なし・126日）で、こちらより上",
+   "sold_median": 78900,
+   "sold_count": 9,
+   "sold_window": "180日",
+   "unsold_min": 87230,
+   "unsold_note": "¥23,000〜25,000の出品3件は売切の中央の半分未満なので外した",
+   "cond": 4,
+   "cond_note": "表に使用感とくすみ（写真1・5）。ポストに14K刻印（写真9）。保証書はBlack Symphony発行・2014/7/23（写真7）、クロムハーツのレシートの写し（写真8）",
+   "pred_hammer": "¥42,000前後（推定）。おたからやには相場表がなく、同じ型の記録もない。エコオクの目安（実勢の約6割）で出した → 上限が予想落札より高い",
+   "verdict": "go",
+   "verdict_text": "開始¥41,000で、上限¥48,000まで¥7,000の余裕がある。¥48,000で落とすと仕入総額 約¥55,500・利益 約¥6,800",
+   "researched_at": "2026-12-13",
+   "task": "conversation",
+   "source": "outputs/お宝や_1217下見_候補.md",
+   "key": "otakaraya:11977:2026-12-17",
+   "added_at": "2026-12-13 13:19",
+   "updated_at": "2026-12-13 13:19",
+   "result": {
+    "outcome": "won",
+    "my_bid": 48000,
+    "final": 41000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
+   "total_cost": 55384,
+   "profit": 6916
+  },
+  {
+   "platform": "otakaraya",
+   "lot": "12506",
+   "item_id": "ACLCWFGU",
+   "url": "https://otakaraya-auction.net/goods/ACLCWFGU/",
+   "name": "クロムハーツ スター スタッドピアス 片耳 0.8g・箱・インボイス・カード",
+   "brand": "クロムハーツ",
+   "event": "おたからや 12/17（木）ブランドジュエリー ラインD2 11:00〜（事前入札は10:00まで）",
+   "end_time": "2026-12-17T10:00:00+09:00",
+   "genre": "silver",
+   "current_price": 30000,
+   "current_at": "12/13 13:30",
+   "cap": 38000,
+   "bid_plan": 38000,
+   "sale_price": 55000,
+   "sale_basis": "メルカリ個人の売切 スター スタッド片耳（180日）の目立った傷なしが¥50,000〜73,000・中央 約¥60,000。全体が黒くくすんでいるので1割引き、箱・インボイス付きで¥55,000。売れ残りの線は¥64,000（¥65,000・目立った傷なし・44日）で、こちらより上",
+   "sold_median": 60000,
+   "sold_count": 6,
+   "sold_window": "180日",
+   "unsold_min": 65000,
+   "cond": 4,
+   "cond_note": "全体に黒いくすみ（写真1・3）。裏にクロムハーツの刻印（写真6）。ポストは金色",
+   "pred_hammer": "¥33,000〜36,000（推定）。おたからやには相場表がない。エコオクの目安（実勢の約6割）で出した → 上限が予想落札より高い",
+   "verdict": "go",
+   "verdict_text": "開始¥30,000で、上限¥38,000まで¥8,000の余裕がある。¥38,000で落とすと仕入総額 約¥44,200・利益 約¥4,600",
+   "researched_at": "2026-12-13",
+   "task": "conversation",
+   "source": "outputs/お宝や_1217下見_候補.md",
+   "key": "otakaraya:12506:2026-12-17",
+   "added_at": "2026-12-13 13:19",
+   "updated_at": "2026-12-13 13:19",
+   "result": {
+    "outcome": "lost",
+    "my_bid": 38000,
+    "final": 39000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
+   "total_cost": 44054,
+   "profit": 4746
+  },
+  {
+   "platform": "otakaraya",
+   "lot": "11727",
+   "item_id": "ACX5XW2T",
+   "url": "https://otakaraya-auction.net/goods/ACX5XW2T/",
+   "name": "ロンワンズ クレーンベル ネックレス（Lとみる・推定）66.6g・ボックスチェーン付き",
+   "brand": "ロンワンズ",
+   "event": "おたからや 12/17（木）ブランドジュエリー ラインD1 11:00〜（事前入札は10:00まで）",
+   "end_time": "2026-12-17T10:00:00+09:00",
+   "genre": "silver",
+   "current_price": 25000,
+   "current_at": "12/13 13:30",
+   "cap": 39500,
+   "bid_plan": 39500,
+   "sale_price": 58000,
+   "sale_basis": "重さからLとみた（推定）。メルカリのLの実測は44g・45.97gで、残り約22gがチェーン（3mm前後のボックスチェーンの重さと合う）。Mなら鎖が約44gになり、太さと合わない。Lの個人売切は1年で¥65,100の1件（未使用に近い・44g）。1割引いて¥58,000。チェーンは留め具が925だけのカニカンで、ロンワンズのフック留めではないため値を足していない",
+   "sold_median": 65100,
+   "sold_count": 1,
+   "sold_window": "1年（Lのみ・直近40日0件）",
+   "unsold_min": 60000,
+   "unsold_note": "L ¥60,000（傷や汚れあり・149日）。線は¥59,000。ほかに L ¥83,000（40日）・¥90,000・¥100,000",
+   "cond": 4,
+   "cond_note": "ベル内側に LONE ONES と鳥の刻印（写真4）。縁に小傷とくすみ（写真7）。重さ66.6gはチェーン込みで、ベルのサイズは写真では決められない",
+   "pred_hammer": "¥35,000前後（推定・Lの売値の約6割）。おたからやに相場表なし",
+   "verdict": "maybe",
+   "verdict_text": "Lとみて上限¥39,500（仕入総額¥45,904・利益¥5,596）。Mだった場合の上限は¥30,500で、¥39,500で落とすと約¥6,100の赤字。サイズは重さからの推定。ロンワンズなのでシンバさんの相場観を優先。12/16 シンバさんが¥40,000で事前入札（千円単位のため¥39,500を切り上げ）。¥40,000で落とすと仕入総額¥46,470・利益¥5,030（L）",
+   "researched_at": "2026-12-16",
+   "task": "conversation",
+   "source": "outputs/お宝や_1217下見_候補.md",
+   "key": "otakaraya:11727:2026-12-17",
+   "added_at": "2026-12-13 13:19",
+   "updated_at": "2026-12-16 12:23",
+   "my_bid": 40000,
+   "my_bid_at": "2026-12-16 12:39",
+   "my_bid_src": "会話（シンバさん「千円単位のため4000でさした」を¥40,000と読んだ）",
+   "result": {
+    "outcome": "lost",
+    "my_bid": 40000,
+    "final": 41000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
+   "total_cost": 45753,
+   "profit": 5747
   },
   {
    "platform": "ecoauc",
@@ -6301,8 +6429,23 @@
    "key": "otakaraya:11977:2026-12-17",
    "added_at": "2026-12-13 13:19",
    "updated_at": "2026-12-13 13:19",
+   "result": {
+    "outcome": "won",
+    "my_bid": 48000,
+    "final": 41000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
    "total_cost": 55384,
-   "profit": 6916
+   "profit": 6916,
+   "review": {
+    "hammer": 41000,
+    "gap": -7000,
+    "ratio": 0.59,
+    "profit_at_hammer": 14847,
+    "label": "取れた",
+    "advice": "指値より¥7,000安く取れた。落札額での利益 ¥14,847。落札は売値の59%（7割以下＝取れる型）"
+   }
   },
   {
    "platform": "otakaraya",
@@ -6335,8 +6478,23 @@
    "key": "otakaraya:12506:2026-12-17",
    "added_at": "2026-12-13 13:19",
    "updated_at": "2026-12-13 13:19",
+   "result": {
+    "outcome": "lost",
+    "my_bid": 38000,
+    "final": 39000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
    "total_cost": 44054,
-   "profit": 4746
+   "profit": 4746,
+   "review": {
+    "hammer": 39000,
+    "gap": 1000,
+    "ratio": 0.71,
+    "profit_at_hammer": 3613,
+    "label": "惜しい",
+    "advice": "あと¥1,000で取れた。落札額での利益は ¥3,613（目標¥4,000未満）。指値は今のままでよい"
+   }
   },
   {
    "platform": "otakaraya",
@@ -6373,8 +6531,23 @@
    "my_bid": 40000,
    "my_bid_at": "2026-12-16 12:39",
    "my_bid_src": "会話（シンバさん「千円単位のため4000でさした」を¥40,000と読んだ）",
+   "result": {
+    "outcome": "lost",
+    "my_bid": 40000,
+    "final": 41000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
    "total_cost": 45753,
-   "profit": 5747
+   "profit": 5747,
+   "review": {
+    "hammer": 41000,
+    "gap": 1500,
+    "ratio": 0.71,
+    "profit_at_hammer": 4047,
+    "label": "惜しい",
+    "advice": "あと¥1,500で取れた。落札額でも利益 ¥4,047 が残るので、回転の良い型なら指値を少し上げてよい"
+   }
   },
   {
    "platform": "otakaraya",
@@ -6464,8 +6637,21 @@
    "key": "otakaraya:11936:2026-12-17",
    "added_at": "2026-12-13 13:19",
    "updated_at": "2026-12-13 13:19",
+   "result": {
+    "final": 60000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
    "total_cost": 64448,
-   "profit": 6852
+   "profit": 6852,
+   "review": {
+    "hammer": 60000,
+    "gap": 4000,
+    "ratio": 0.75,
+    "profit_at_hammer": 2320,
+    "label": "見送りで正解",
+    "advice": "落札額で買うと利益 ¥2,320（目標¥4,000未満）。指値は合っていた"
+   }
   },
   {
    "platform": "otakaraya",
@@ -6493,8 +6679,21 @@
    "key": "otakaraya:12945:2026-12-17",
    "added_at": "2026-12-13 13:19",
    "updated_at": "2026-12-13 13:19",
+   "result": {
+    "final": 60000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
    "total_cost": 64448,
-   "profit": 6852
+   "profit": 6852,
+   "review": {
+    "hammer": 60000,
+    "gap": 4000,
+    "ratio": 0.75,
+    "profit_at_hammer": 2320,
+    "label": "見送りで正解",
+    "advice": "落札額で買うと利益 ¥2,320（目標¥4,000未満）。指値は合っていた"
+   }
   },
   {
    "platform": "otakaraya",
@@ -6551,8 +6750,21 @@
    "key": "otakaraya:11147:2026-12-17",
    "added_at": "2026-12-13 13:19",
    "updated_at": "2026-12-13 13:19",
+   "result": {
+    "final": 36000,
+    "note": "落札額（おたからやの商品ページ）",
+    "recorded_at": "2026-12-20 20:05"
+   },
    "total_cost": 32724,
-   "profit": 5249
+   "profit": 5249,
+   "review": {
+    "hammer": 36000,
+    "gap": 8000,
+    "ratio": 0.84,
+    "profit_at_hammer": -3815,
+    "label": "見送りで正解",
+    "advice": "落札額で買うと利益 −¥3,815（目標¥4,000未満）。指値は合っていた。落札は売値の84%（業者が売値近くまで競る型）"
+   }
   },
   {
    "platform": "otakaraya",
