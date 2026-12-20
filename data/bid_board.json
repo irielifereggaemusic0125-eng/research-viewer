@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 20:49",
+ "updated_at": "2026-12-21 01:20",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -9,8 +9,8 @@
  "platforms": {
   "ecoauc": {
    "label": "エコオク",
-   "upcoming": 15,
-   "go": 3,
+   "upcoming": 16,
+   "go": 4,
    "next_end": "2026-12-21T10:00:00+09:00",
    "dates": [
     "2026-12-21",
@@ -98,6 +98,45 @@
   }
  },
  "upcoming": [
+  {
+   "platform": "ecoauc",
+   "lot": "14509_0482",
+   "item_id": "11248436",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11248436",
+   "name": "ティファニー ハードウェア グラジュエイテッド ボール ネックレス 約40cm 丸タグ・B",
+   "brand": "ティファニー",
+   "rank": "B",
+   "event": "エコオク 12/21（月）ブランド市 小物②",
+   "end_time": "2026-12-21T10:00:00+09:00",
+   "genre": "silver",
+   "start_price": 20000,
+   "cap": 30000,
+   "sale_price": 45000,
+   "sale_basis": "売切の中央¥50,000に使用感で1割下げ。売れ残りの最安¥47,000（状態4・15日）より下",
+   "sold_median": 50000,
+   "sold_count": 4,
+   "sold_window": "40日",
+   "days_to_sell": 97,
+   "onsale_count": 27,
+   "unsold_min": 47000,
+   "unsold_note": "状態4・店・15日。販売中は売切の6.8倍で多い",
+   "cond": 4,
+   "cond_note": "使用感。玉の一部に黄ばみとくすみ（写真3・8）、丸タグに小傷（写真5・6）。刻印 TIFFANY&Co.・925（写真5・6）、留め具にも925（写真4）。メジャーで約40cm（写真7）。1点・付属品なし",
+   "past_hammer": "相場表 グラジュエイテッド ¥15,000〜41,000。12/18 同じ型B（14483_0440・開始¥20,000）はシンバさん¥28,000で不落札",
+   "pred_hammer": "¥25,000〜35,000（相場表と12/18の不落札から）",
+   "search_word": "ティファニー グラジュエイテッド ボール ネックレス",
+   "verdict": "maybe",
+   "verdict_text": "上限¥30,000（目標粗利¥4,000の帯）。12/18 に同じ型が¥28,000で落ちなかったので五分",
+   "researched_at": "2026-12-21",
+   "task": "night-detail-check",
+   "source": "outputs/bid_list_ecoauc_2026-12-21.md",
+   "key": "ecoauc:14509_0482:2026-12-21",
+   "added_at": "2026-12-21 01:20",
+   "updated_at": "2026-12-21 01:20",
+   "total_cost": 35600,
+   "profit": 4200,
+   "ended": false
+  },
   {
    "platform": "ecoauc",
    "lot": "14508_0345",
@@ -1416,7 +1455,7 @@
    "event": "12月25日 新宿 時計、ジュエリー、ブランド大会【 第207回 】",
    "genre": "jewelry",
    "current_price": 0,
-   "current_at": "2026-12-20 19:54",
+   "current_at": "2026-12-20 22:37",
    "sold_median": 74000,
    "sold_count": 9,
    "sold_window": "40日",
