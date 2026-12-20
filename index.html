@@ -790,6 +790,10 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .bd-calc{display:flex;align-items:center;gap:7px;margin-top:8px;background:var(--surface2);border-radius:10px;padding:7px 9px;flex-wrap:wrap}
 .bd-calc input{width:96px;font-size:15px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
 .bd-calc .o{font-size:11.5px;line-height:1.5}
+.bd-calc select{font-size:13px;padding:6px 6px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+.bd-calc .lb{font-size:11px;color:var(--muted);font-weight:700}
+.bd-back .o{flex-basis:100%}
+.bd-backtop{margin:8px 0 4px}
 .bd-link{display:inline-block;margin-top:6px;font-size:11.5px;color:var(--t2);font-weight:700;text-decoration:none}
 .bd-go{flex-shrink:0;align-self:flex-start;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:56px;min-height:44px;padding:4px 8px;border-radius:11px;background:rgba(77,159,255,.16);border:1.5px solid rgba(77,159,255,.45);color:var(--t2);font-size:11px;font-weight:800;text-decoration:none;line-height:1.25;text-align:center}
 .bd-go:active{background:rgba(77,159,255,.32)}
@@ -1069,7 +1073,7 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 40;
+const APP_VER = 41;
 const APP_VER_DATE = '2026-12-21';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3464,7 +3468,7 @@ function bdTargetsHtml(d){
   let xs=(d.upcoming||[]).filter(x=>!x.ended&&(bdPlat==='all'||x.platform===bdPlat));
   const hidden=xs.filter(x=>!['go','maybe','low'].includes(x.verdict)&&!bdRsvOf(x)).length;
   if(!bdShowAll) xs=xs.filter(x=>['go','maybe','low'].includes(x.verdict)||bdRsvOf(x));
-  const tog=endLink+`<label class="bd-toggle"><input type="checkbox" ${bdShowAll?'checked':''} onchange="bdShowAll=this.checked;showBid()">見送り・見張りだけの品も出す（${hidden}件）</label>`;
+  const tog=bdFreeHtml()+endLink+`<label class="bd-toggle"><input type="checkbox" ${bdShowAll?'checked':''} onchange="bdShowAll=this.checked;showBid()">見送り・見張りだけの品も出す（${hidden}件）</label>`;
   if(!xs.length) return tog+`<div class="empty">この仕入れ先の入札対象はいまありません</div>`;
   // オークションごとにまとめ、その中を締切日ごとに分ける。オークションは次の締切が近い順（終わって結果待ちだけの所は下）
   const order={go:0,maybe:1,low:2,watch:3,skip:4};
@@ -3489,7 +3493,7 @@ function bdTargetsHtml(d){
     return `<div class="bd-ev"><span class="t">${bdEsc(when)}${ev?`<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${bdEsc(ev)}</span>`:''}<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${g.length}件・入れる候補 ${nGo}点<br>${bdBidCount(g)}</span></span><span class="c ${cls||''}">${bdEsc(left)}</span></div>`
       +g.map(bdCard).join('');
     }).join('');
-  }).join('')+`<div class="bd-note">指値＝利益¥${((d.rules||{}).profit_target||4000).toLocaleString()}が残る落札額の上限。利益＝想定売値×0.9−送料¥700−仕入総額（−修理代）。利益の右の%は利益率（利益÷想定売値）。仕入総額¥50,000を超える品は現金の枠の外。入札はシンバさんが手で入れてください。</div>`;
+  }).join('')+`<div class="bd-note">指値＝利益¥${((d.rules||{}).profit_target||4000).toLocaleString()}が残る落札額の上限。利益＝想定売値×0.9−送料¥700−仕入総額（−修理代）。利益の右の%は利益率（利益÷想定売値）。「くわしく・計算」で想定売値と送料を変えると、逆算の上限が出ます（目標粗利は落札額の帯ごと: ¥2.5万未満¥3,000・¥4万未満¥4,000・¥6万未満¥6,000・それ以上¥10,000）。仕入総額¥50,000を超える品は現金の枠の外。入札はシンバさんが手で入れてください。</div>`;
 }
 // 2026-12-14 シンバさん「入札額も反映させて。入札済みいくらかと未入札みたいな」
 function bdBidState(x){
@@ -3574,7 +3578,8 @@ function bdCard(x){
     x.note?['メモ',x.note]:null,
     x.researched_at?['調べた日',x.researched_at+(x.task?'（'+x.task+'）':'')]:null,
   ].filter(Boolean).map(([k,v])=>`<div class="r"><span class="k">${bdEsc(k)}</span>${bdEsc(v)}</div>`).join('');
-  const calc=x.sale_price?`<div class="bd-calc"><span style="font-size:11px;color:var(--muted);font-weight:700">落札額で計算</span><input type="number" inputmode="numeric" placeholder="${x.cap||''}" oninput="bdCalc(this,'${key}')"><span class="o" id="bdc-${key}">仕入総額と利益が出ます</span></div>`:'';
+  const calc=`<div class="bd-calc bd-back"><span class="lb">想定売値で逆算</span><input type="number" inputmode="numeric" id="bdbs-${key}" value="${x.sale_price||''}" placeholder="売値" oninput="bdBack('${key}')"><select id="bdbf-${key}" onchange="bdBack('${key}')">${bdShipOpts(700)}</select><span class="o" id="bdbo-${key}">${bdBackText(x,x.sale_price,700)}</span></div>`
+    +`<div class="bd-calc"><span class="lb">落札額で計算</span><input type="number" inputmode="numeric" placeholder="${x.cap||''}" oninput="bdCalc(this,'${key}')"><span class="o" id="bdc-${key}">仕入総額と利益が出ます</span></div>`;
   const link='';
   return `<div class="bd-card v-${v[1]}" id="bdk-${key}">
     <div class="bd-top">${img?`<div class="bd-imgw"><img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.parentNode.style.display='none'">${pill?`<span class="bd-imgp">${bdYen(pill[1])}</span>`:''}</div>`:''}
@@ -3595,12 +3600,56 @@ function bdCard(x){
 }
 // 2026-12-21 シンバさん「利益の金額の右とかに何%か」。利益率＝利益÷想定売値（売値に対して何%残るか）
 function bdRate(pf,sale){ if(pf==null||!sale) return ''; return `<span class="bd-rate">${Math.round(pf/sale*100)}%</span>`; }
+// 2026-12-21 シンバさん「想定売値を入力できるように。逆算の入札上限を出すように。発送費用も差し引いて」
+// 上限＝「想定売値×0.9（メルカリ手数料）−送料−仕入総額（−修理代）」が、その落札額の帯の目標粗利以上になる一番高い落札額（bid_target.py と同じ帯・二分探索）
+const BD_SHIP=[[700,'標準 ¥700'],[210,'ネコポス ¥210'],[520,'宅急便コンパクト ¥520'],[750,'60サイズ ¥750'],[850,'80サイズ ¥850'],[1050,'100サイズ ¥1,050']];
+function bdShipOpts(sel){ return BD_SHIP.map(([v,l])=>`<option value="${v}" ${v===sel?'selected':''}>送料 ${l}</option>`).join(''); }
+function bdTarget(h){ return h<25000?3000:h<40000?4000:h<60000?6000:10000; }
+function bdTaxOf(x){ return x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0)); }
+function bdPfAt(x,sale,ship,h){ const t=bdTotal(x.platform,h,x.genre,bdTaxOf(x)); return t==null?null:Math.floor(sale*0.9-ship-t-(x.repair||0)); }
+function bdBackCap(x,sale,ship){
+  if(!(sale>0)) return null;
+  if(bdPfAt(x,sale,ship,0)<bdTarget(0)) return 0;
+  let lo=0,hi=Math.floor(sale);
+  while(lo<hi){ const m=Math.floor((lo+hi+1)/2); if(bdPfAt(x,sale,ship,m)>=bdTarget(m)) lo=m; else hi=m-1; }
+  const u={ecoauc:1000,starbuyers:1000,daikichi:500}[x.platform]||100;  // 入札の刻み（エコオクは千円単位）
+  return Math.floor(lo/u)*u;
+}
+function bdBackText(x,sale,ship){
+  sale=+sale; if(!(sale>0)) return '想定売値を入れると、上限が出ます';
+  const c=bdBackCap(x,sale,ship);
+  if(!c) return `<span class="bd-ng">この売値では、目標粗利 ${bdYen(bdTarget(0))} が残りません</span>`;
+  const t=bdTotal(x.platform,c,x.genre,bdTaxOf(x)), pf=bdPfAt(x,sale,ship,c);
+  const diff=(x.cap!=null&&x.sale_price&&(sale!==+x.sale_price||ship!==700))?`<span class="s">（今の指値 ${bdYen(x.cap)}）</span>`:'';
+  return `上限 <b style="color:var(--t2)">${bdYen(c)}</b>${diff}・目標粗利 ${bdYen(bdTarget(c))}<br>この上限で 仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:var(--profit)">${bdYen(pf)}</b>${bdRate(pf,sale)}（手数料10%・送料${bdYen(ship)}${x.repair?'・修理代'+bdYen(x.repair):''}を引いた額）`;
+}
+function bdBackIn(key,x){
+  const si=document.getElementById('bdbs-'+key), fi=document.getElementById('bdbf-'+key);
+  const sale=si&&si.value!==''?+si.value:(x.sale_price||0);
+  return [sale, fi?+fi.value:700];
+}
+function bdBack(key){
+  const [p,...rest]=key.split(':'); const lot=rest.join(':');
+  const x=key==='free'?bdFreeItem():(bidBoard.upcoming||[]).find(y=>y.platform===p&&y.lot===lot); const o=document.getElementById('bdbo-'+key);
+  if(!x||!o) return;
+  const [sale,ship]=bdBackIn(key,x);
+  o.innerHTML=bdBackText(x,sale,ship);
+}
+// どの品にも載っていない時に使う、手で打つ逆算（仕入れ先を選ぶ）
+let bdFreePlat='ecoauc';
+function bdFreeItem(){ const e=document.getElementById('bdbp-free'); const p=e?e.value:bdFreePlat; bdFreePlat=p; return {platform:p,genre:'',tax_rate:p==='yahoo'?10:0}; }
+function bdFreeHtml(){
+  return `<div class="bd-calc bd-back bd-backtop"><span class="lb">逆算の計算</span><select id="bdbp-free" onchange="bdBack('free')">${Object.entries(BD_PLAT_SHORT).map(([k,v])=>`<option value="${k}" ${k===bdFreePlat?'selected':''}>${v}</option>`).join('')}</select><input type="number" inputmode="numeric" id="bdbs-free" placeholder="想定売値" oninput="bdBack('free')"><select id="bdbf-free" onchange="bdBack('free')">${bdShipOpts(700)}</select><span class="o" id="bdbo-free">想定売値を入れると、上限が出ます（ヤフオクはストアの税10%で計算）</span></div>`;
+}
 function bdCalc(inp,key){
   const [p,...rest]=key.split(':'); const lot=rest.join(':');
   const x=(bidBoard.upcoming||[]).find(y=>y.platform===p&&y.lot===lot); const o=document.getElementById('bdc-'+key);
   const h=+inp.value; if(!x||!o) return; if(!h){o.textContent='仕入総額と利益が出ます';return;}
-  const t=bdTotal(p,h,x.genre,(x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0)))), pf=bdProfit(x,h);
-  o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${bdRate(pf,x.sale_price)}${pf<4000?'（¥4,000未満）':''}`;
+  const [sale,ship]=bdBackIn(key,x);
+  const t=bdTotal(p,h,x.genre,bdTaxOf(x));
+  if(!sale){o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益は想定売値を入れると出ます`;return;}
+  const pf=bdPfAt(x,sale,ship,h), tg=bdTarget(h);
+  o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:${pf<tg?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${bdRate(pf,sale)}${pf<tg?`（目標粗利 ${bdYen(tg)} 未満）`:''}`;
 }
 // ===== 🏁 終了（2026-12-15 シンバさん「終了したら終了の項目へ移動。その商品の落札価格がわかればそれも。乖離の価格から改善があればそれも」）
 // data/bid_board.json の ended（bid_board.py build が作る・締切から14日）。古いデータで ended が無い時は、upcoming の終わった品を出す
