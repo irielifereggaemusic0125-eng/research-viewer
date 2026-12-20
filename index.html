@@ -1073,7 +1073,7 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 45;
+const APP_VER = 46;
 const APP_VER_DATE = '2026-12-21';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -1215,14 +1215,15 @@ async function refreshData() {
   }
 }
 
+let _booting=false;  // 起動中は一覧を描かない（setTab で開くタブを描く）
 async function loadDate(date) {
-  if (allData[date]) { currentDate = date; render(); return; }
+  if (allData[date]) { currentDate = date; if(!_booting) render(); return; }
   try {
     const r = await fetch(`data/banshee_research_${date}.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!r.ok) throw new Error('404');
     allData[date] = await r.json();
     currentDate = date;
-    render();
+    if(!_booting) render();
   } catch(e) {
     document.getElementById('cards').innerHTML = `<div class="empty">この日のデータはありません<br>(${date})</div>`;
     document.getElementById('summary').innerHTML = '';
@@ -3387,8 +3388,13 @@ function renderArtifacts(){
 }
 
 (async () => {
-  const cardsEl=document.getElementById('cards'); if(cardsEl) cardsEl.dataset.tab='list';
-  const appEl0=document.querySelector('.app'); if(appEl0) appEl0.dataset.tab='list';
+  // 2026-12-21 シンバさん「開くと一瞬旧バージョンが表示されて切り替わる」: 起動中に候補一覧（list）を描いてから入札タブへ移っていた。
+  // 最初から開くタブを決めて、読み込みが終わるまでは「読み込み中」だけを出す。
+  const _h0=(location.hash||'').replace('#','');
+  const _bootTab=(_h0&&document.querySelector('.nav-btn[data-tab="'+_h0+'"]')||MORE_TABS.includes(_h0))?_h0:'bid';
+  _booting=true;
+  const cardsEl=document.getElementById('cards'); if(cardsEl){ cardsEl.dataset.tab=_bootTab; cardsEl.innerHTML='<div class="empty">読み込み中…</div>'; }
+  const appEl0=document.querySelector('.app'); if(appEl0) appEl0.dataset.tab=_bootTab;
   await loadNgWords();
   await loadServerDecisions();   // ① サーバー記録(decisions.json)を先に読み込む→各タブで判断/入力を復元
   loadResearchInfo();            // 🔬 リサーチ時情報(research_info.json)を先読み（在庫タブ用・非ブロッキング）
@@ -3404,7 +3410,8 @@ function renderArtifacts(){
   if(_latest){ allData[currentDate] = _latest; }
   buildDateBar();
   await loadDate(currentDate);
-  { const h=(location.hash||'').replace('#',''); setTab(h&&document.querySelector('.nav-btn[data-tab="'+h+'"]')||MORE_TABS.includes(h)?h:'bid'); }
+  _booting=false;
+  setTab(_bootTab);
   setTimeout(()=>{ predictFlushQueue(); decisionFlushQueue(); }, 1500);  // 起動時に未送信の学習データ・判断を再送
 })();
 
