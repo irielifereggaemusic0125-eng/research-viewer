@@ -722,6 +722,7 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .bd-num.cap .v{color:var(--t2)}
 .bd-num.pf .v{color:var(--profit)}
 .bd-num.pf.neg .v{color:var(--alert)}
+.bd-rate{font-size:10.5px;font-weight:700;color:var(--muted);margin-left:3px;letter-spacing:0}
 .bd-now{margin-top:8px;font-size:12px;line-height:1.7}
 .bd-now b{font-weight:800}
 .bd-ok{color:var(--t1);font-weight:800}
@@ -1068,8 +1069,8 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 37;
-const APP_VER_DATE = '2026-12-15';
+const APP_VER = 40;
+const APP_VER_DATE = '2026-12-21';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
 function toHalfWidthNum(s){ return (s||'').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，､、]/g,','); }
@@ -3488,7 +3489,7 @@ function bdTargetsHtml(d){
     return `<div class="bd-ev"><span class="t">${bdEsc(when)}${ev?`<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${bdEsc(ev)}</span>`:''}<br><span style="font-size:10.5px;color:var(--muted);font-weight:600">${g.length}件・入れる候補 ${nGo}点<br>${bdBidCount(g)}</span></span><span class="c ${cls||''}">${bdEsc(left)}</span></div>`
       +g.map(bdCard).join('');
     }).join('');
-  }).join('')+`<div class="bd-note">指値＝利益¥${((d.rules||{}).profit_target||4000).toLocaleString()}が残る落札額の上限。利益＝想定売値×0.9−送料¥700−仕入総額（−修理代）。仕入総額¥50,000を超える品は現金の枠の外。入札はシンバさんが手で入れてください。</div>`;
+  }).join('')+`<div class="bd-note">指値＝利益¥${((d.rules||{}).profit_target||4000).toLocaleString()}が残る落札額の上限。利益＝想定売値×0.9−送料¥700−仕入総額（−修理代）。利益の右の%は利益率（利益÷想定売値）。仕入総額¥50,000を超える品は現金の枠の外。入札はシンバさんが手で入れてください。</div>`;
 }
 // 2026-12-14 シンバさん「入札額も反映させて。入札済みいくらかと未入札みたいな」
 function bdBidState(x){
@@ -3583,7 +3584,7 @@ function bdCard(x){
     <div class="bd-nums">
       <div class="bd-num cap"><div class="k">指値（上限）</div><div class="v">${bdYen(x.cap)}</div></div>
       <div class="bd-num"><div class="k">想定売値</div><div class="v">${bdYen(x.sale_price)}</div></div>
-      <div class="bd-num pf ${pf!=null&&pf<0?'neg':''}"><div class="k">利益（指値で）</div><div class="v">${bdYen(pf)}</div></div>
+      <div class="bd-num pf ${pf!=null&&pf<0?'neg':''}"><div class="k">利益（指値で）</div><div class="v">${bdYen(pf)}${bdRate(pf,x.sale_price)}</div></div>
     </div>
     ${now}
     ${bdRsvBand(x)}
@@ -3592,12 +3593,14 @@ function bdCard(x){
     <div class="bd-more">${more}${calc}${link}</div>
   </div>`;
 }
+// 2026-12-21 シンバさん「利益の金額の右とかに何%か」。利益率＝利益÷想定売値（売値に対して何%残るか）
+function bdRate(pf,sale){ if(pf==null||!sale) return ''; return `<span class="bd-rate">${Math.round(pf/sale*100)}%</span>`; }
 function bdCalc(inp,key){
   const [p,...rest]=key.split(':'); const lot=rest.join(':');
   const x=(bidBoard.upcoming||[]).find(y=>y.platform===p&&y.lot===lot); const o=document.getElementById('bdc-'+key);
   const h=+inp.value; if(!x||!o) return; if(!h){o.textContent='仕入総額と利益が出ます';return;}
   const t=bdTotal(p,h,x.genre,(x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0)))), pf=bdProfit(x,h);
-  o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${pf<4000?'（¥4,000未満）':''}`;
+  o.innerHTML=`仕入総額 <b>${bdYen(t)}</b>・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${bdRate(pf,x.sale_price)}${pf<4000?'（¥4,000未満）':''}`;
 }
 // ===== 🏁 終了（2026-12-15 シンバさん「終了したら終了の項目へ移動。その商品の落札価格がわかればそれも。乖離の価格から改善があればそれも」）
 // data/bid_board.json の ended（bid_board.py build が作る・締切から14日）。古いデータで ended が無い時は、upcoming の終わった品を出す
@@ -3614,7 +3617,7 @@ function bdEndCard(x){
     rows.push(['落札額',`<b>${bdYen(rv.hammer)}</b>${x.platform==='yahoo'?'<span class="s">税抜</span>':''}`]);
     if(x.cap!=null) rows.push(['指値との差',`<b class="${rv.gap>0?'bd-ng':'bd-ok'}">${rv.gap>0?'+':'−'}${bdYen(Math.abs(rv.gap))}</b><span class="s">指値 ${bdYen(x.cap)}</span>`]);
     if(x.sale_price) rows.push(['想定売値',`<b>${bdYen(x.sale_price)}</b>${rv.ratio!=null?`<span class="s">落札は売値の${Math.round(rv.ratio*100)}%</span>`:''}`]);
-    if(rv.profit_at_hammer!=null) rows.push(['落札額で買った時の利益',`<b style="color:${rv.profit_at_hammer<4000?'var(--alert)':'var(--profit)'}">${rv.profit_at_hammer<0?'−':''}${bdYen(Math.abs(rv.profit_at_hammer))}</b>`]);
+    if(rv.profit_at_hammer!=null) rows.push(['落札額で買った時の利益',`<b style="color:${rv.profit_at_hammer<4000?'var(--alert)':'var(--profit)'}">${rv.profit_at_hammer<0?'−':''}${bdYen(Math.abs(rv.profit_at_hammer))}</b>${bdRate(rv.profit_at_hammer,x.sale_price)}`]);
   } else {
     if(x.cap!=null) rows.push(['指値',`<b>${bdYen(x.cap)}</b>`]);
     if(x.sale_price) rows.push(['想定売値',`<b>${bdYen(x.sale_price)}</b>`]);
@@ -3880,7 +3883,7 @@ function bdRsvCalc(key){
   rd.textContent=a?'読み方: '+bdYenRead(a):'';
   if(!a){ c.innerHTML=''; return; }
   const r=bdRsvOf(x), tax=(r&&r.tax_rate)||(x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0))), t=bdTotal(x.platform,a,x.genre,tax), pf=x.sale_price?bdProfit(x,a):null;
-  let h=`この額で落とすと 仕入総額 <b>${bdYen(t)}</b>${pf!=null?`・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>`:''}`;
+  let h=`この額で落とすと 仕入総額 <b>${bdYen(t)}</b>${pf!=null?`・利益 <b style="color:${pf<4000?'var(--alert)':'var(--profit)'}">${bdYen(pf)}</b>${bdRate(pf,x.sale_price)}`:''}`;
   if(x.cap!=null){ h+=a>x.cap?`<br><span class="bd-ng">指値を ${bdYen(a-x.cap)} 超えています</span>`:`<br>指値まであと ${bdYen(x.cap-a)}`; }
   if(a>m.max_bid_yen) h+=`<br><span class="bd-ng">上限 ${bdYen(m.max_bid_yen)} を超えています（受け付けません）</span>`;
   else if(x.cap!=null&&a>x.cap*m.over_cap_reject_ratio) h+=`<br><span class="bd-ng">指値の${m.over_cap_reject_ratio}倍を超えています。桁を確かめてください（受け付けません）</span>`;
@@ -4062,7 +4065,7 @@ function bdReserveHtml(d){
         ${x.url?`<a class="bd-go${bad?' rsv-go':''}" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>商品ページ</a>`:''}</div>
       <div class="rsv-grid"><div><span class="k">締切</span> ${bdEsc(when.replace(' 締切',''))} <span class="${cls==='soon'?'bd-ng':''}">${bdEsc(left)}</span></div>
         <div><span class="k">予約額</span> <b>${bdYen(r.amount)}</b>（${diff}）</div>
-        <div><span class="k">仕入総額・利益</span> ${bdYen(t)}・${pf!=null?'<b style="color:'+(pf<4000?'var(--alert)':'var(--profit)')+'">'+bdYen(pf)+'</b>':'—'}</div>
+        <div><span class="k">仕入総額・利益</span> ${bdYen(t)}・${pf!=null?'<b style="color:'+(pf<4000?'var(--alert)':'var(--profit)')+'">'+bdYen(pf)+'</b>'+bdRate(pf,x.sale_price):'—'}</div>
         <div><span class="k">モード・時刻</span> ${bdEsc(mt)}${r.dry&&r.mode==='auto'?'（試し）':''}</div></div>
       <div class="rsv-row" style="margin:6px 0">${bdRsvStatusHtml(r)}</div>
       <div class="rsv-btns">${b.join('')}</div></div>`;
