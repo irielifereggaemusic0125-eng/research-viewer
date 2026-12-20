@@ -1073,7 +1073,7 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 42;
+const APP_VER = 43;
 const APP_VER_DATE = '2026-12-21';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3536,7 +3536,7 @@ function bdCard(x){
   const v=BD_V[x.verdict]||BD_V.watch;
   const key=bdEsc(x.platform+':'+x.lot);
   const img=x.photo?x.photo:(x.platform==='ecoauc'&&x.lot?THUMB_BASE+'e_'+x.lot+'.jpg':'');
-  const pf=x.profit;
+  const pf=(x.cap!=null&&x.sale_price)?bdProfit(x,x.cap):x.profit;  // 2026-12-21 送料を品の種類で決めた額で出し直す（台帳の profit は送料¥700の計算）
   const cur=x.current_price!=null?x.current_price:null;
   let now='';
   if(cur!=null||x.my_bid!=null||x.start_price!=null){
