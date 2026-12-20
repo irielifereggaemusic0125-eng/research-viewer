@@ -1073,7 +1073,7 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 43;
+const APP_VER = 44;
 const APP_VER_DATE = '2026-12-21';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3621,7 +3621,7 @@ function bdShipGuess(x){
   if(acc) return R(520,'アクセサリー');
   return R(700,'種類が分からない');
 }
-function bdShip(x){ return bdShipGuess(x)[0]; }
+function bdShip(x){ return (x&&x.fship!=null&&!isNaN(+x.fship))?+x.fship:bdShipGuess(x)[0]; }  // 台帳に手で決めた送料（fship）があればそれ。決まりは ~/.claude/scripts/ship_guess.py と同じ
 function bdShipOpts(sel){ return BD_SHIP.map(([v,l])=>`<option value="${v}" ${v===sel?'selected':''}>送料 ${l}</option>`).join(''); }
 function bdTarget(h){ return h<25000?3000:h<40000?4000:h<60000?6000:10000; }
 function bdTaxOf(x){ return x.tax_rate!=null?x.tax_rate:((x.reserve&&x.reserve.tax_rate)!=null?x.reserve.tax_rate:(x.platform==='yahoo'?10:0)); }
