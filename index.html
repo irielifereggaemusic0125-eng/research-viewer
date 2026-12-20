@@ -2284,10 +2284,9 @@ function lotPill(id){
   if(!id) return '';
   return `<span class="lot-pill" role="button" tabindex="0" data-c="${lotEsc(id)}" onclick="lotCopy(event,this.dataset.c)" title="タップで番号をコピー">${lotEsc(id)}</span>`;
 }
+// 2026-12-20 シンバさん「コピペは管理番号は不要。検索ワードだけになるように」。題名コピーは、番号なしの検索ワードをコピーする
 function lotTitleBtn(id,nameRaw){
-  if(!id) return '';
-  const t=String(id)+' '+String(nameRaw||'').replace(/<[^>]*>/g,'').trim();
-  return `<button type="button" class="lot-cp" data-c="${lotEsc(t)}" onclick="lotCopy(event,this.dataset.c)">題名コピー</button>`;
+  return bdWordBtn({name:String(nameRaw||'').replace(/<[^>]*>/g,'').trim()});
 }
 function fallbackCopy(text, cb) {
   const ta = document.createElement('textarea');
@@ -3580,7 +3579,7 @@ function bdCard(x){
     <div class="bd-top">${img?`<div class="bd-imgw"><img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.parentNode.style.display='none'">${pill?`<span class="bd-imgp">${bdYen(pill[1])}</span>`:''}</div>`:''}
       <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</div>
       <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span>${(b=>b?`<span class="bd-bst ${b[0]}">${bdEsc(b[1])}</span>`:'')(bdBidState(x))}${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div></div>
-    <div class="bd-acts">${lotTitleBtn(x.lot_label||x.lot,x.name)}${bdWordBtn(x)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
+    <div class="bd-acts">${bdWordBtn(x)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
     <div class="bd-nums">
       <div class="bd-num cap"><div class="k">指値（上限）</div><div class="v">${bdYen(x.cap)}</div></div>
       <div class="bd-num"><div class="k">想定売値</div><div class="v">${bdYen(x.sale_price)}</div></div>
@@ -3631,7 +3630,7 @@ function bdEndCard(x){
       <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</div>
       <div class="bd-sub"><span class="bd-out ${ob[1]}">${ob[0]}</span>${rv?`<span class="bd-rv ${BD_RV_CLS[rv.label]||'plain'}">${bdEsc(rv.label)}</span>`:''}<span>${bdEsc(dt)} 締切</span></div></div></div>
     ${tbl}${adv}
-    <div class="bd-acts">${lotTitleBtn(x.lot_label||x.lot,x.name)}${bdWordBtn(x)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
+    <div class="bd-acts">${bdWordBtn(x)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
   </div>`;
 }
 function bdEndedHtml(d){
@@ -3693,7 +3692,7 @@ function bdResultsHtml(d){
     const dt=String(x.end_time||'').slice(5,10).replace('-','/');
     return `<div class="bd-res"><div class="r1"><span class="bd-out ${o}">${OUT[o]||o}</span><span class="nm" style="flex:1">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</span>${x.url?`<a class="bd-go res" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>開く</a>`:''}</div>
       <div class="r2"><span>自分 <b>${bdYen(r.my_bid)}</b></span><span>${fin}</span>${diff}</div>
-      <div class="r3">${lotTitleBtn(x.lot_label||x.lot,x.name)}${bdEsc(dt)} 締切${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
+      <div class="r3">${bdWordBtn(x)}${bdEsc(dt)} 締切${capTxt?'・'+capTxt:''}${x.sale_price?'・想定売値 '+bdYen(x.sale_price):''}${capVs?'<br>'+bdEsc(capVs):''}${r.note?'<br>'+bdEsc(r.note):''}</div></div>`;
   };
   const byPlat={};
   xs.forEach(x=>{(byPlat[x.platform]=byPlat[x.platform]||[]).push(x);});
@@ -4059,7 +4058,7 @@ function bdReserveHtml(d){
     if(r.mode!=='auto'&&['enabled','notified'].includes(r.status)) b.push(`<button class="rsv-btn" onclick="bdRsvMarkBid('${key}')" ${bdRsvKeyOk()?'':'disabled'}>入れた</button>`);
     return `<div class="bd-card rsv-card ${bad?'bad':''}">
       <div class="bd-top"><div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name||'')}</div>
-        <div class="bd-sub"><span>${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)}</span>${lotTitleBtn(x.lot_label||x.lot,x.name)}</div></div>
+        <div class="bd-sub"><span>${bdEsc(BD_PLAT_SHORT[x.platform]||x.platform)}</span>${bdWordBtn(x)}</div></div>
         ${x.url?`<a class="bd-go${bad?' rsv-go':''}" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>商品ページ</a>`:''}</div>
       <div class="rsv-grid"><div><span class="k">締切</span> ${bdEsc(when.replace(' 締切',''))} <span class="${cls==='soon'?'bd-ng':''}">${bdEsc(left)}</span></div>
         <div><span class="k">予約額</span> <b>${bdYen(r.amount)}</b>（${diff}）</div>
