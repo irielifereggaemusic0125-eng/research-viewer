@@ -1073,7 +1073,7 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 44;
+const APP_VER = 45;
 const APP_VER_DATE = '2026-12-21';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3422,7 +3422,7 @@ function bdTotal(plat,h,genre,tax){
   h=+h; if(!(h>=0)) return null;
   if(plat==='ecoauc') return Math.round(h*1.1)+Math.round(bdEcoFee(h)*1.1)+1500;
   if(plat==='starbuyers'){const r=genre==='acc'?0.05:0.10; return Math.floor((h*(1+r)*1.1+1100)*1.028+1000);}
-  if(plat==='daikichi'){const r={jewelry:0.03,apparel:0.10}[genre]||0.05; return Math.floor(h*1.1+h*r*1.1+1500+1000);}
+  if(plat==='daikichi'){const r={jewelry:0.03,apparel:0.10}[genre]||0.05; return Math.round(h*1.1)+Math.round(h*r*1.1)+3000+940;}  // 2026-12-21 daikichi_cost.py・利益計算ツールと同じ（参加費¥3,000・着払い60サイズ¥940）
   if(plat==='timeless'||plat==='otakaraya') return Math.floor(h*1.1+h*0.03*1.1+1000);
   if(plat==='hamaya') return Math.floor(h*1.1+h*0.033*1.1+242+2000);
   if(plat==='yahoo') return Math.floor(h*(1+(+tax||0)/100)+1200);   // 税率はページの taxRate（個人出品は 0）

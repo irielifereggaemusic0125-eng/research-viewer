@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 03:34",
+ "updated_at": "2026-12-21 03:37",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -1477,8 +1477,8 @@
    "bids": 0,
    "top": false,
    "lot_label": "B288-1",
-   "total_cost": 78411,
-   "profit": 29379,
+   "total_cost": 79851,
+   "profit": 27939,
    "ended": false
   },
   {
@@ -1598,8 +1598,8 @@
     "recorded_at": "2026-12-18 16:37"
    },
    "lot_label": "B201-9",
-   "total_cost": 37727,
-   "profit": 5983,
+   "total_cost": 39168,
+   "profit": 4542,
    "url": "https://daikichi-auction.com/auction/detail/2026120800779.html"
   },
   {
@@ -1640,8 +1640,8 @@
     "recorded_at": "2026-12-18 16:37"
    },
    "lot_label": "B194-9",
-   "total_cost": 78152,
-   "profit": 46018
+   "total_cost": 79593,
+   "profit": 44577
   },
   {
    "platform": "daikichi",
@@ -1686,8 +1686,8 @@
     "recorded_at": "2026-12-18 16:37"
    },
    "lot_label": "B187-10",
-   "total_cost": 35995,
-   "profit": 5605
+   "total_cost": 37435,
+   "profit": 4165
   },
   {
    "platform": "daikichi",
@@ -1732,8 +1732,8 @@
     "recorded_at": "2026-12-17 16:37"
    },
    "lot_label": "B200-2",
-   "total_cost": 30797,
-   "profit": 4773
+   "total_cost": 32238,
+   "profit": 3332
   },
   {
    "platform": "daikichi",
@@ -1779,8 +1779,8 @@
     "recorded_at": "2026-12-17 16:37"
    },
    "lot_label": "B200-1",
-   "total_cost": 24593,
-   "profit": 4717
+   "total_cost": 26034,
+   "profit": 3276
   },
   {
    "platform": "daikichi",
@@ -1827,8 +1827,8 @@
     "recorded_at": "2026-12-17 16:37"
    },
    "lot_label": "B199-6",
-   "total_cost": 38189,
-   "profit": 5701
+   "total_cost": 39630,
+   "profit": 4260
   },
   {
    "platform": "daikichi",
@@ -1873,8 +1873,8 @@
     "recorded_at": "2026-12-17 16:37"
    },
    "lot_label": "B199-7",
-   "total_cost": 74445,
-   "profit": 11565
+   "total_cost": 75886,
+   "profit": 10124
   },
   {
    "platform": "daikichi",
@@ -1913,8 +1913,8 @@
     "recorded_at": "2026-12-17 16:38"
    },
    "lot_label": "B199-1",
-   "total_cost": 3633,
-   "profit": 3407
+   "total_cost": 5073,
+   "profit": 1967
   },
   {
    "platform": "otakaraya",
@@ -2484,8 +2484,8 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B206-10",
-   "total_cost": 33544,
-   "profit": 4046
+   "total_cost": 34984,
+   "profit": 2606
   },
   {
    "platform": "daikichi",
@@ -2525,8 +2525,8 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B206-9",
-   "total_cost": 21534,
-   "profit": 4086
+   "total_cost": 22974,
+   "profit": 2646
   },
   {
    "platform": "daikichi",
@@ -2563,8 +2563,8 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B206-4",
-   "total_cost": 42721,
-   "profit": 3739
+   "total_cost": 44162,
+   "profit": 2298
   },
   {
    "platform": "daikichi",
@@ -2604,8 +2604,8 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B199-10",
-   "total_cost": 34563,
-   "profit": 3797
+   "total_cost": 36004,
+   "profit": 2356
   },
   {
    "platform": "daikichi",
@@ -2647,8 +2647,8 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B198-1",
-   "total_cost": 86455,
-   "profit": 4055
+   "total_cost": 87895,
+   "profit": 2615
   },
   {
    "platform": "ecoauc",
@@ -4694,16 +4694,16 @@
     "recorded_at": "2026-12-18 16:37"
    },
    "lot_label": "B201-9",
-   "total_cost": 37727,
-   "profit": 5983,
+   "total_cost": 39168,
+   "profit": 4542,
    "url": "https://daikichi-auction.com/auction/detail/2026120800779.html",
    "review": {
     "hammer": 72500,
     "gap": 42000,
     "ratio": 1.49,
-    "profit_at_hammer": -42527,
+    "profit_at_hammer": -43968,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥42,527（目標¥4,000未満）。指値は合っていた"
+    "advice": "落札額で買うと利益 −¥43,968（目標¥4,000未満）。指値は合っていた"
    }
   },
   {
@@ -4734,16 +4734,16 @@
     "note": "落札額（大吉の終了ページ・入札7件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 26755,
-   "profit": 5125,
+   "total_cost": 28195,
+   "profit": 3685,
    "url": "https://daikichi-auction.com/auction/detail/2026120701362.html",
    "review": {
     "hammer": 32000,
     "gap": 11000,
     "ratio": 0.89,
-    "profit_at_hammer": -7580,
+    "profit_at_hammer": -9020,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥7,580（目標¥4,000未満）。指値は合っていた。落札は売値の89%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥9,020（目標¥4,000未満）。指値は合っていた。落札は売値の89%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -4774,16 +4774,16 @@
     "note": "落札額（大吉の終了ページ・入札6件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 22712,
-   "profit": 5428,
+   "total_cost": 24153,
+   "profit": 3987,
    "url": "https://daikichi-auction.com/auction/detail/2026120701368.html",
    "review": {
     "hammer": 27500,
     "gap": 10000,
     "ratio": 0.87,
-    "profit_at_hammer": -6122,
+    "profit_at_hammer": -7563,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥6,122（目標¥4,000未満）。指値は合っていた。落札は売値の87%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥7,563（目標¥4,000未満）。指値は合っていた。落札は売値の87%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -4824,15 +4824,15 @@
     "recorded_at": "2026-12-18 16:37"
    },
    "lot_label": "B194-9",
-   "total_cost": 78152,
-   "profit": 46018,
+   "total_cost": 79593,
+   "profit": 44577,
    "review": {
     "hammer": 85000,
     "gap": 19500,
     "ratio": 0.61,
-    "profit_at_hammer": 23495,
+    "profit_at_hammer": 22055,
     "label": "指値が低い",
-    "advice": "指値を¥19,500上回ったが、落札額でも利益 ¥23,495 が残る。売値に対する指値の置き方を見直す。落札は売値の61%（7割以下＝取れる型）"
+    "advice": "指値を¥19,500上回ったが、落札額でも利益 ¥22,055 が残る。売値に対する指値の置き方を見直す。落札は売値の61%（7割以下＝取れる型）"
    }
   },
   {
@@ -4863,16 +4863,16 @@
     "note": "落札額（大吉の終了ページ・入札4件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 23290,
-   "profit": 4990,
+   "total_cost": 24730,
+   "profit": 3550,
    "url": "https://daikichi-auction.com/auction/detail/2026120800350.html",
    "review": {
     "hammer": 24500,
     "gap": 6500,
     "ratio": 0.77,
-    "profit_at_hammer": -2517,
+    "profit_at_hammer": -3958,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥2,517（目標¥4,000未満）。指値は合っていた"
+    "advice": "落札額で買うと利益 −¥3,958（目標¥4,000未満）。指値は合っていた"
    }
   },
   {
@@ -4903,16 +4903,16 @@
     "note": "落札額（大吉の終了ページ・入札5件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 12895,
-   "profit": 6515,
+   "total_cost": 14335,
+   "profit": 5075,
    "url": "https://daikichi-auction.com/auction/detail/2026120701412.html",
    "review": {
     "hammer": 19500,
     "gap": 10500,
     "ratio": 0.89,
-    "profit_at_hammer": -5612,
+    "profit_at_hammer": -7052,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥5,612（目標¥4,000未満）。指値は合っていた。落札は売値の89%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥7,052（目標¥4,000未満）。指値は合っていた。落札は売値の89%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -4958,15 +4958,15 @@
     "recorded_at": "2026-12-18 16:37"
    },
    "lot_label": "B187-10",
-   "total_cost": 35995,
-   "profit": 5605,
+   "total_cost": 37435,
+   "profit": 4165,
    "review": {
     "hammer": 32000,
     "gap": 3000,
     "ratio": 0.68,
-    "profit_at_hammer": 2140,
+    "profit_at_hammer": 700,
     "label": "惜しい",
-    "advice": "あと¥3,000で取れた。落札額での利益は ¥2,140（目標¥4,000未満）。指値は今のままでよい。落札は売値の68%（7割以下＝取れる型）"
+    "advice": "あと¥3,000で取れた。落札額での利益は ¥700（目標¥4,000未満）。指値は今のままでよい。落札は売値の68%（7割以下＝取れる型）"
    }
   },
   {
@@ -4997,16 +4997,16 @@
     "note": "落札額（大吉の終了ページ・入札7件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 28487,
-   "profit": 4963,
+   "total_cost": 29928,
+   "profit": 3522,
    "url": "https://daikichi-auction.com/auction/detail/2026120101260.html",
    "review": {
     "hammer": 47000,
     "gap": 24500,
     "ratio": 1.26,
-    "profit_at_hammer": -23335,
+    "profit_at_hammer": -24775,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥23,335（目標¥4,000未満）。指値は合っていた"
+    "advice": "落札額で買うと利益 −¥24,775（目標¥4,000未満）。指値は合っていた"
    }
   },
   {
@@ -5037,16 +5037,16 @@
     "note": "落札額（大吉の終了ページ・入札7件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 16360,
-   "profit": 4990,
+   "total_cost": 17800,
+   "profit": 3550,
    "url": "https://daikichi-auction.com/auction/detail/2026113000156.html",
    "review": {
     "hammer": 29000,
     "gap": 17000,
     "ratio": 1.19,
-    "profit_at_hammer": -14645,
+    "profit_at_hammer": -16085,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥14,645（目標¥4,000未満）。指値は合っていた"
+    "advice": "落札額で買うと利益 −¥16,085（目標¥4,000未満）。指値は合っていた"
    }
   },
   {
@@ -5077,16 +5077,16 @@
     "note": "落札額（大吉の終了ページ・入札7件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 21557,
-   "profit": 5193,
+   "total_cost": 22998,
+   "profit": 3752,
    "url": "https://daikichi-auction.com/auction/detail/2026120500789.html",
    "review": {
     "hammer": 31000,
     "gap": 14500,
     "ratio": 1.02,
-    "profit_at_hammer": -11555,
+    "profit_at_hammer": -12995,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥11,555（目標¥4,000未満）。指値は合っていた。落札は売値の102%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥12,995（目標¥4,000未満）。指値は合っていた。落札は売値の102%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -5117,16 +5117,16 @@
     "note": "落札額（大吉の終了ページ・入札6件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 17515,
-   "profit": 5225,
+   "total_cost": 18955,
+   "profit": 3785,
    "url": "https://daikichi-auction.com/auction/detail/2026120400201.html",
    "review": {
     "hammer": 24000,
     "gap": 11000,
     "ratio": 0.94,
-    "profit_at_hammer": -7480,
+    "profit_at_hammer": -8920,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥7,480（目標¥4,000未満）。指値は合っていた。落札は売値の94%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥8,920（目標¥4,000未満）。指値は合っていた。落札は売値の94%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -5157,16 +5157,16 @@
     "note": "落札額（大吉の終了ページ・入札5件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 12317,
-   "profit": 4933,
+   "total_cost": 13758,
+   "profit": 3492,
    "url": "https://daikichi-auction.com/auction/detail/2026120400146.html",
    "review": {
     "hammer": 22000,
     "gap": 13500,
     "ratio": 1.13,
-    "profit_at_hammer": -10660,
+    "profit_at_hammer": -12100,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥10,660（目標¥4,000未満）。指値は合っていた"
+    "advice": "落札額で買うと利益 −¥12,100（目標¥4,000未満）。指値は合っていた"
    }
   },
   {
@@ -5197,16 +5197,16 @@
     "note": "落札額（大吉の終了ページ・入札4件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 11740,
-   "profit": 5060,
+   "total_cost": 13180,
+   "profit": 3620,
    "url": "https://daikichi-auction.com/auction/detail/2026120400180.html",
    "review": {
     "hammer": 20000,
     "gap": 12000,
     "ratio": 1.06,
-    "profit_at_hammer": -8800,
+    "profit_at_hammer": -10240,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥8,800（目標¥4,000未満）。指値は合っていた。落札は売値の106%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥10,240（目標¥4,000未満）。指値は合っていた。落札は売値の106%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6244,16 +6244,16 @@
     },
     "manual_bid": null
    },
-   "total_cost": 38305,
-   "profit": 5905,
+   "total_cost": 39745,
+   "profit": 4465,
    "url": "https://daikichi-auction.com/auction/detail/2026120501184.html",
    "review": {
     "hammer": 41500,
     "gap": 10500,
     "ratio": 0.84,
-    "profit_at_hammer": -6222,
+    "profit_at_hammer": -7662,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥6,222（目標¥4,000未満）。指値は合っていた。落札は売値の84%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥7,662（目標¥4,000未満）。指値は合っていた。落札は売値の84%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6284,16 +6284,16 @@
     "note": "落札額（大吉の終了ページ・入札5件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 21557,
-   "profit": 5233,
+   "total_cost": 22998,
+   "profit": 3792,
    "url": "https://daikichi-auction.com/auction/detail/2026120501185.html",
    "review": {
     "hammer": 30000,
     "gap": 13500,
     "ratio": 1.0,
-    "profit_at_hammer": -10360,
+    "profit_at_hammer": -11800,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥10,360（目標¥4,000未満）。指値は合っていた。落札は売値の100%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥11,800（目標¥4,000未満）。指値は合っていた。落札は売値の100%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6339,15 +6339,15 @@
     "recorded_at": "2026-12-17 16:37"
    },
    "lot_label": "B200-2",
-   "total_cost": 30797,
-   "profit": 4773,
+   "total_cost": 32238,
+   "profit": 3332,
    "review": {
     "hammer": 30000,
     "gap": 5500,
     "ratio": 0.75,
-    "profit_at_hammer": -1580,
+    "profit_at_hammer": -3020,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥1,580（目標¥4,000未満）。指値は合っていた"
+    "advice": "落札額で買うと利益 −¥3,020（目標¥4,000未満）。指値は合っていた"
    }
   },
   {
@@ -6394,15 +6394,15 @@
     "recorded_at": "2026-12-17 16:37"
    },
    "lot_label": "B200-1",
-   "total_cost": 24593,
-   "profit": 4717,
+   "total_cost": 26034,
+   "profit": 3276,
    "review": {
     "hammer": 27500,
     "gap": 8000,
     "ratio": 0.84,
-    "profit_at_hammer": -4347,
+    "profit_at_hammer": -5788,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥4,347（目標¥4,000未満）。指値は合っていた。落札は売値の84%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥5,788（目標¥4,000未満）。指値は合っていた。落札は売値の84%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6450,15 +6450,15 @@
     "recorded_at": "2026-12-17 16:37"
    },
    "lot_label": "B199-6",
-   "total_cost": 38189,
-   "profit": 5701,
+   "total_cost": 39630,
+   "profit": 4260,
    "review": {
     "hammer": 54000,
     "gap": 22500,
     "ratio": 1.1,
-    "profit_at_hammer": -19792,
+    "profit_at_hammer": -21232,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥19,792（目標¥4,000未満）。指値は合っていた。落札は売値の110%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥21,232（目標¥4,000未満）。指値は合っていた。落札は売値の110%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6489,16 +6489,16 @@
     "note": "落札額（大吉の終了ページ・入札8件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 39460,
-   "profit": 5920,
+   "total_cost": 40900,
+   "profit": 4480,
    "url": "https://daikichi-auction.com/auction/detail/2026120501231.html",
    "review": {
     "hammer": 50500,
     "gap": 18500,
     "ratio": 0.99,
-    "profit_at_hammer": -15447,
+    "profit_at_hammer": -16888,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥15,447（目標¥4,000未満）。指値は合っていた。落札は売値の99%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥16,888（目標¥4,000未満）。指値は合っていた。落札は売値の99%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6544,15 +6544,15 @@
     "recorded_at": "2026-12-17 16:37"
    },
    "lot_label": "B199-7",
-   "total_cost": 74445,
-   "profit": 11565,
+   "total_cost": 75886,
+   "profit": 10124,
    "review": {
     "hammer": 96000,
     "gap": 32500,
     "ratio": 1.0,
-    "profit_at_hammer": -25258,
+    "profit_at_hammer": -26698,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥25,258（目標¥4,000未満）。指値は合っていた。落札は売値の100%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥26,698（目標¥4,000未満）。指値は合っていた。落札は売値の100%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6583,16 +6583,16 @@
     "note": "落札額（大吉の終了ページ・入札7件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 16937,
-   "profit": 5173,
+   "total_cost": 18378,
+   "profit": 3732,
    "url": "https://daikichi-auction.com/auction/detail/2026120501252.html",
    "review": {
     "hammer": 25000,
     "gap": 12500,
     "ratio": 1.01,
-    "profit_at_hammer": -9265,
+    "profit_at_hammer": -10705,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥9,265（目標¥4,000未満）。指値は合っていた。落札は売値の101%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥10,705（目標¥4,000未満）。指値は合っていた。落札は売値の101%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6623,16 +6623,16 @@
     "note": "落札額（大吉の終了ページ・入札5件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 14050,
-   "profit": 5360,
+   "total_cost": 15490,
+   "profit": 3920,
    "url": "https://daikichi-auction.com/auction/detail/2026120401573.html",
    "review": {
     "hammer": 20000,
     "gap": 10000,
     "ratio": 0.92,
-    "profit_at_hammer": -6190,
+    "profit_at_hammer": -7630,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥6,190（目標¥4,000未満）。指値は合っていた。落札は売値の92%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥7,630（目標¥4,000未満）。指値は合っていた。落札は売値の92%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6672,13 +6672,13 @@
     "recorded_at": "2026-12-17 16:38"
    },
    "lot_label": "B199-1",
-   "total_cost": 3633,
-   "profit": 3407,
+   "total_cost": 5073,
+   "profit": 1967,
    "review": {
     "hammer": 13500,
     "gap": 12500,
     "ratio": 1.61,
-    "profit_at_hammer": -10755,
+    "profit_at_hammer": -12196,
     "label": "見立て違い",
     "advice": "落札が想定売値の1.61倍。売値の見立て（型・素材・重さ）を見直す"
    }
@@ -6742,16 +6742,16 @@
     "note": "落札額（大吉の終了ページ・入札5件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 30797,
-   "profit": 5893,
+   "total_cost": 32238,
+   "profit": 4452,
    "url": "https://daikichi-auction.com/auction/detail/2026120200728.html",
    "review": {
     "hammer": 34000,
     "gap": 9500,
     "ratio": 0.83,
-    "profit_at_hammer": -5080,
+    "profit_at_hammer": -6520,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥5,080（目標¥4,000未満）。指値は合っていた。落札は売値の83%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥6,520（目標¥4,000未満）。指値は合っていた。落札は売値の83%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -6782,16 +6782,16 @@
     "note": "落札額（大吉の終了ページ・入札8件）",
     "recorded_at": "2026-12-19 07:56"
    },
-   "total_cost": 14050,
-   "profit": 5360,
+   "total_cost": 15490,
+   "profit": 3920,
    "url": "https://daikichi-auction.com/auction/detail/2026120101311.html",
    "review": {
     "hammer": 21500,
     "gap": 11500,
     "ratio": 0.99,
-    "profit_at_hammer": -7922,
+    "profit_at_hammer": -9362,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥7,922（目標¥4,000未満）。指値は合っていた。落札は売値の99%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥9,362（目標¥4,000未満）。指値は合っていた。落札は売値の99%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -11167,15 +11167,15 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B206-10",
-   "total_cost": 33544,
-   "profit": 4046,
+   "total_cost": 34984,
+   "profit": 2606,
    "review": {
     "hammer": 27500,
     "gap": 100,
     "ratio": 0.65,
-    "profit_at_hammer": 3933,
+    "profit_at_hammer": 2492,
     "label": "惜しい",
-    "advice": "あと¥100で取れた。落札額での利益は ¥3,933（目標¥4,000未満）。指値は今のままでよい。落札は売値の65%（7割以下＝取れる型）"
+    "advice": "あと¥100で取れた。落札額での利益は ¥2,492（目標¥4,000未満）。指値は今のままでよい。落札は売値の65%（7割以下＝取れる型）"
    }
   },
   {
@@ -11216,15 +11216,15 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B206-9",
-   "total_cost": 21534,
-   "profit": 4086,
+   "total_cost": 22974,
+   "profit": 2646,
    "review": {
     "hammer": 23000,
     "gap": 6200,
     "ratio": 0.8,
-    "profit_at_hammer": -2939,
+    "profit_at_hammer": -4379,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥2,939（目標¥4,000未満）。指値は合っていた。落札は売値の80%（業者が売値近くまで競る型）"
+    "advice": "落札額で買うと利益 −¥4,379（目標¥4,000未満）。指値は合っていた。落札は売値の80%（業者が売値近くまで競る型）"
    }
   },
   {
@@ -11262,15 +11262,15 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B206-4",
-   "total_cost": 42721,
-   "profit": 3739,
+   "total_cost": 44162,
+   "profit": 2298,
    "review": {
     "hammer": 40000,
     "gap": 4500,
     "ratio": 0.77,
-    "profit_at_hammer": -1360,
+    "profit_at_hammer": -2800,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥1,360（目標¥4,000未満）。指値は合っていた"
+    "advice": "落札額で買うと利益 −¥2,800（目標¥4,000未満）。指値は合っていた"
    }
   },
   {
@@ -11311,15 +11311,15 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B199-10",
-   "total_cost": 34563,
-   "profit": 3797,
+   "total_cost": 36004,
+   "profit": 2356,
    "review": {
     "hammer": 32000,
     "gap": 3700,
     "ratio": 0.74,
-    "profit_at_hammer": -396,
+    "profit_at_hammer": -1836,
     "label": "見送りで正解",
-    "advice": "落札額で買うと利益 −¥396（目標¥4,000未満）。指値は合っていた"
+    "advice": "落札額で買うと利益 −¥1,836（目標¥4,000未満）。指値は合っていた"
    }
   },
   {
@@ -11362,15 +11362,15 @@
     "recorded_at": "2026-12-11 16:37"
    },
    "lot_label": "B198-1",
-   "total_cost": 86455,
-   "profit": 4055,
+   "total_cost": 87895,
+   "profit": 2615,
    "review": {
     "hammer": 70000,
     "gap": -4100,
     "ratio": 0.69,
-    "profit_at_hammer": 8700,
+    "profit_at_hammer": 7260,
     "label": "取れたはず",
-    "advice": "指値まで入れていれば取れた（指値より¥4,100下で落ちた）。入札が入らなかった理由を確かめる。落札額での利益 ¥8,700。落札は売値の69%（7割以下＝取れる型）"
+    "advice": "指値まで入れていれば取れた（指値より¥4,100下で落ちた）。入札が入らなかった理由を確かめる。落札額での利益 ¥7,260。落札は売値の69%（7割以下＝取れる型）"
    }
   },
   {
