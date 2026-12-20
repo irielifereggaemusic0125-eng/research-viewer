@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 07:57",
+ "updated_at": "2026-12-20 09:24",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -9,8 +9,8 @@
  "platforms": {
   "ecoauc": {
    "label": "エコオク",
-   "upcoming": 4,
-   "go": 1,
+   "upcoming": 5,
+   "go": 2,
    "next_end": "2026-12-21T10:00:00+09:00",
    "dates": [
     "2026-12-21",
@@ -96,6 +96,31 @@
   }
  },
  "upcoming": [
+  {
+   "platform": "ecoauc",
+   "lot": "14508_0591",
+   "item_id": "11246187",
+   "url": "https://www.ecoauc.com/client/auction-items/view/11246187",
+   "name": "▼LOUIS VUITTON シンフォニー パルファン 100ml 香水",
+   "brand": "ルイヴィトン",
+   "rank": "A",
+   "event": "エコオク 12/21（月） 第883回 ブランド市",
+   "end_time": "2026-12-21T10:00:00+09:00",
+   "genre": "silver",
+   "start_price": 22000,
+   "pred_hammer": "エコオクの落札相場の表示 ¥50,000（見張りタスクが読んだ値）",
+   "verdict": "maybe",
+   "verdict_text": "見張りタスクが見つけた品。上限は前夜の入札リスト（20:30）で出す",
+   "researched_at": "2026-12-20",
+   "task": "ecoauc-loneones-watch（2026-12-20 会話で反映）",
+   "key": "ecoauc:14508_0591:2026-12-21",
+   "added_at": "2026-12-20 05:44",
+   "updated_at": "2026-12-20 05:44",
+   "my_bid": 44000,
+   "my_bid_src": "site",
+   "my_bid_at": "2026-12-20 09:24",
+   "ended": false
+  },
   {
    "platform": "ecoauc",
    "lot": "14509_0012",
@@ -198,7 +223,7 @@
    "note": "",
    "researched_at": "2026-12-20",
    "favorite": 2,
-   "my_bid": null,
+   "my_bid": 44700,
    "hammer": null,
    "source": "auction_watch.json",
    "url": "https://www.ecoauc.com/client/auction-items/view/11233397",
@@ -220,6 +245,8 @@
    "cond_note": "表の星と TENDERLOIN の文字はきれい（写真0・3・6）。内側に黒ずみと擦れ（写真4）。内側に 925 と別の刻印（写真4）。23.0g（写真5）。号数は写真で読めない。赤い箱と黒いケース付き（写真1・純正かは未確認）",
    "past_hammer": "相場表 12/2 B ¥46,000（テンダーロイン 925 リング・型は未確認）1件",
    "search_word": "テンダーロイン ホースシュー リング",
+   "my_bid_src": "site",
+   "my_bid_at": "2026-12-20 09:24",
    "total_cost": 51770,
    "profit": 6030,
    "ended": false
@@ -242,7 +269,7 @@
    "note": "",
    "researched_at": "2026-12-20",
    "favorite": 2,
-   "my_bid": null,
+   "my_bid": 12200,
    "hammer": null,
    "source": "auction_watch.json",
    "url": "https://www.ecoauc.com/client/auction-items/view/11233193",
@@ -258,6 +285,8 @@
    "added_at": "2026-12-20 05:44",
    "updated_at": "2026-12-20 06:33",
    "search_word": "レナードカムホート リング",
+   "my_bid_src": "site",
+   "my_bid_at": "2026-12-20 09:24",
    "total_cost": 16020,
    "profit": 3080,
    "ended": false
@@ -4579,7 +4608,7 @@
    "end_time": "2026-12-18T10:00:00+09:00",
    "my_bid": 17000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-19 09:23",
+   "my_bid_at": "2026-12-20 09:24",
    "verdict": "watch",
    "verdict_text": "シンバさんが入札済み（リサーチの一覧に無い品）",
    "task": "mybids",
@@ -4623,7 +4652,7 @@
    "updated_at": "2026-12-17 20:48",
    "my_bid": 65000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-19 09:23",
+   "my_bid_at": "2026-12-20 09:24",
    "total_cost": 77400,
    "profit": 11000
   },
@@ -4662,7 +4691,7 @@
    "updated_at": "2026-12-17 20:48",
    "my_bid": 28000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-19 09:23",
+   "my_bid_at": "2026-12-20 09:24",
    "total_cost": 33400,
    "profit": 4150
   },
@@ -4772,7 +4801,7 @@
    "updated_at": "2026-12-17 20:48",
    "my_bid": 10000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-19 09:23",
+   "my_bid_at": "2026-12-20 09:24",
    "total_cost": 11950,
    "profit": 3550
   },
@@ -4877,7 +4906,7 @@
    "updated_at": "2026-12-18 01:20",
    "my_bid": 8000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-19 09:23",
+   "my_bid_at": "2026-12-20 09:24",
    "total_cost": 7550,
    "profit": 3450
   },
@@ -4954,7 +4983,7 @@
    "end_time": "2026-12-18T10:00:00+09:00",
    "my_bid": 70000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-19 09:23",
+   "my_bid_at": "2026-12-20 09:24",
    "verdict": "watch",
    "verdict_text": "シンバさんが入札済み（リサーチの一覧に無い品）",
    "task": "mybids",
@@ -4971,7 +5000,7 @@
    "end_time": "2026-12-18T10:00:00+09:00",
    "my_bid": 70000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-19 09:23",
+   "my_bid_at": "2026-12-20 09:24",
    "verdict": "watch",
    "verdict_text": "シンバさんが入札済み（リサーチの一覧に無い品）",
    "task": "mybids",
@@ -4988,7 +5017,7 @@
    "end_time": "2026-12-18T10:00:00+09:00",
    "my_bid": 20000,
    "my_bid_src": "site",
-   "my_bid_at": "2026-12-19 09:23",
+   "my_bid_at": "2026-12-20 09:24",
    "verdict": "watch",
    "verdict_text": "シンバさんが入札済み（リサーチの一覧に無い品）",
    "task": "mybids",
