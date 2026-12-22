@@ -1655,12 +1655,12 @@
    "asking_bid_closing_price": 50000,
    "non_deductible_tax": false,
    "confidence": "category_only",
-   "jissei": null,
-   "jissei_src": null,
+   "jissei": 48500,
+   "jissei_src": "写真で型・状態・付属品を確認",
    "profit": null,
-   "shitene": null,
+   "shitene": 33000,
    "highlight": false,
-   "needs_jissei_verify": true,
+   "needs_jissei_verify": false,
    "tier": "A/アクセ",
    "kaiten": null,
    "rieki": null,
@@ -1674,7 +1674,7 @@
    "rakusatsu_src": null,
    "max_bid": null,
    "max_bid_soda": null,
-   "profit_flag": "?",
+   "profit_flag": "見送り",
    "exclude_100k": false,
    "ideal_bid_065": null,
    "ideal_vs_current": null,
@@ -1688,7 +1688,11 @@
     "margin": 0.374,
     "loss_rate": 0.188
    },
-   "tsubushi": 7300
+   "tsubushi": 7300,
+   "model": "ベネチアンリンク ネックレス 45.7cm 39.2g・付属品なし",
+   "model_src": "tag_photo",
+   "jissei_n": 4,
+   "expected_hammer": "¥42,000〜59,000。根拠: 相場表 ベネチアン ネックレス2件（12/02 BC ¥42,000、11/25 B 37.1g ¥59,000）→ 上限が予想落札より低いので、勝てる見込みは低い"
   },
   {
    "name": "Tiffany&Co. ボトルネックレス 箱 袋 ネックレス",
@@ -2020,9 +2024,9 @@
    "non_deductible_tax": false,
    "confidence": "category_only",
    "jissei": 46500,
-   "jissei_src": "watch:item",
-   "profit": -2150,
-   "shitene": 31409,
+   "jissei_src": "写真で型・状態・付属品を確認",
+   "profit": null,
+   "shitene": 31000,
    "highlight": false,
    "needs_jissei_verify": false,
    "tier": "A/アクセ",
@@ -2038,7 +2042,7 @@
    "rakusatsu_src": null,
    "max_bid": 31409,
    "max_bid_soda": 28909,
-   "profit_flag": "❌",
+   "profit_flag": "見送り",
    "exclude_100k": false,
    "ideal_bid_065": null,
    "ideal_vs_current": null,
@@ -2064,7 +2068,10 @@
     "margin": 0.374,
     "loss_rate": 0.188
    },
-   "tsubushi": 8700
+   "tsubushi": 8700,
+   "model": "ボール ネックレス（同じ大きさの玉）46.5g 46.6cm・付属品なし",
+   "model_src": "tag_photo",
+   "expected_hammer": "¥41,000前後。根拠: 相場表 ハードウェア ボール ネックレス 47.2g 46.6cm B ¥41,000（11/18・1件・重さと長さがほぼ同じ）→ 上限が予想落札より低いので、勝てる見込みは低い"
   },
   {
    "name": "Tiffany&Co. ティファニー インフィニティ フレッシュウォーター パール ネックレス Ag925 シルバー ネックレス",
@@ -11846,12 +11853,12 @@
    "asking_bid_closing_price": 45000,
    "non_deductible_tax": false,
    "confidence": "category_only",
-   "jissei": null,
-   "jissei_src": null,
+   "jissei": 50000,
+   "jissei_src": "写真で型・状態・付属品を確認",
    "profit": null,
-   "shitene": null,
+   "shitene": 34000,
    "highlight": false,
-   "needs_jissei_verify": true,
+   "needs_jissei_verify": false,
    "tier": "A/シルバー",
    "kaiten": null,
    "rieki": null,
@@ -11865,7 +11872,7 @@
    "rakusatsu_src": null,
    "max_bid": null,
    "max_bid_soda": null,
-   "profit_flag": "?",
+   "profit_flag": "見送り",
    "exclude_100k": false,
    "ideal_bid_065": null,
    "ideal_vs_current": null,
@@ -11879,7 +11886,11 @@
     "margin": 0.374,
     "loss_rate": 0.188
    },
-   "tsubushi": 8700
+   "tsubushi": 8700,
+   "model": "ペブルリンク ブレスレット 9コマ 46.3g 約18cm・付属品なし",
+   "model_src": "tag_photo",
+   "jissei_n": 1,
+   "expected_hammer": "¥39,000前後（推定）。根拠: 相場表に同じ型は0件。売切の約6割 → 上限より高いので、勝てる見込みは低め"
   },
   {
    "name": "Tiffany&Co. SV925 ツイストロープ チェーン ブレスレット 12.97g ブレスレット・バングル",
@@ -12259,9 +12270,9 @@
    "non_deductible_tax": false,
    "confidence": "category_only",
    "jissei": 41660,
-   "jissei_src": "watch:item",
-   "profit": -9806,
-   "shitene": 27449,
+   "jissei_src": "写真で型・状態・付属品を確認",
+   "profit": null,
+   "shitene": 27000,
    "highlight": false,
    "needs_jissei_verify": false,
    "tier": "A/シルバー",
@@ -12277,7 +12288,7 @@
    "rakusatsu_src": null,
    "max_bid": 27449,
    "max_bid_soda": 24949,
-   "profit_flag": "❌",
+   "profit_flag": "🟡",
    "exclude_100k": false,
    "ideal_bid_065": null,
    "ideal_vs_current": null,
@@ -12303,7 +12314,10 @@
     "margin": 0.374,
     "loss_rate": 0.188
    },
-   "tsubushi": null
+   "tsubushi": null,
+   "model": "1837 ワイドカフ バングル SV925（2001年刻印）付属品なし",
+   "model_src": "tag_photo",
+   "expected_hammer": "¥25,000〜31,000（推定）。根拠: 相場表の1837カフ 41g・48g が各¥25,000（11/18・2件。同じ幅かは未確認）、売切中央の約6割で¥31,000 → 上限と近い（五分）"
   },
   {
    "name": "Tiffany&Co. ティファニー バンブーリング #8 925/5.3g リング",
@@ -12393,9 +12407,9 @@
    "non_deductible_tax": false,
    "confidence": "category_only",
    "jissei": 39800,
-   "jissei_src": "watch:item",
-   "profit": -11480,
-   "shitene": 25927,
+   "jissei_src": "写真で型・状態・付属品を確認",
+   "profit": null,
+   "shitene": 26000,
    "highlight": false,
    "needs_jissei_verify": false,
    "tier": "A/シルバー",
@@ -12411,7 +12425,7 @@
    "rakusatsu_src": null,
    "max_bid": 25927,
    "max_bid_soda": 23427,
-   "profit_flag": "❌",
+   "profit_flag": "🟡",
    "exclude_100k": false,
    "ideal_bid_065": null,
    "ideal_vs_current": null,
@@ -12437,7 +12451,10 @@
     "margin": 0.374,
     "loss_rate": 0.188
    },
-   "tsubushi": null
+   "tsubushi": null,
+   "model": "ジグザグ ヘマタイト ブレスレット SV925 約17cm・箱あり",
+   "model_src": "tag_photo",
+   "expected_hammer": "¥25,000前後（推定）。根拠: 相場表に同じ型のブレスレットは0件。売切中央の約6割。香港発送の同じ柄のネックレスが¥27,000（12/04・1件）→ 上限と近い（五分）"
   },
   {
    "name": "Tiffany&Co. リターントゥティファニー ティファニー リターントゥティファニー ハートタグ カラースプラッシュ ピンク ブレスレット ブレスレット・バングル",
@@ -13064,9 +13081,9 @@
    "non_deductible_tax": false,
    "confidence": "category_only",
    "jissei": 35570,
-   "jissei_src": "watch:item",
-   "profit": -9787,
-   "shitene": 23375,
+   "jissei_src": "写真で型・状態・付属品を確認",
+   "profit": null,
+   "shitene": 23000,
    "highlight": false,
    "needs_jissei_verify": false,
    "tier": "A/シルバー",
@@ -13082,7 +13099,7 @@
    "rakusatsu_src": null,
    "max_bid": 23375,
    "max_bid_soda": 20875,
-   "profit_flag": "❌",
+   "profit_flag": "見送り",
    "exclude_100k": false,
    "ideal_bid_065": null,
    "ideal_vs_current": null,
@@ -13108,7 +13125,10 @@
     "margin": 0.374,
     "loss_rate": 0.188
    },
-   "tsubushi": 3500
+   "tsubushi": 3500,
+   "model": "ダブルロープ ダブルハート ブレスレット 18.9g・付属品なし",
+   "model_src": "tag_photo",
+   "expected_hammer": "¥32,000前後。根拠: 相場表 ダブルロープ ハート ブレス 19.5cm 19.3g B ¥32,000（12/16・1件）→ 上限が予想落札より低いので、勝てる見込みは低い"
   },
   {
    "name": "Tiffany&Co. ティファニー ID 喜平 チェーン ブレスレット 20cm SV925 22.1g ブレスレット・バングル",
@@ -13878,9 +13898,9 @@
    "non_deductible_tax": false,
    "confidence": "category_only",
    "jissei": 38900,
-   "jissei_src": "watch:item",
-   "profit": -1290,
-   "shitene": 25191,
+   "jissei_src": "写真で型・状態・付属品を確認",
+   "profit": null,
+   "shitene": 25000,
    "highlight": false,
    "needs_jissei_verify": false,
    "tier": "A/シルバー",
@@ -13896,7 +13916,7 @@
    "rakusatsu_src": null,
    "max_bid": 25191,
    "max_bid_soda": 22691,
-   "profit_flag": "❌",
+   "profit_flag": "見送り",
    "exclude_100k": false,
    "ideal_bid_065": null,
    "ideal_vs_current": null,
@@ -13922,7 +13942,10 @@
     "margin": 0.374,
     "loss_rate": 0.188
    },
-   "tsubushi": 3000
+   "tsubushi": 3000,
+   "model": "メッシュ ブレスレット 16g 約16cm・付属品なし（縁にほつれ）",
+   "model_src": "tag_photo",
+   "expected_hammer": "¥28,000前後。根拠: 相場表 メッシュ ブレスレット 15.8g 約17.3cm B ¥28,000（11/25・1件）→ 上限が予想落札より低いので、勝てる見込みは低め"
   },
   {
    "name": "Tiffany&Co. ティファニー ダブル オーバル ブレスレット 19.4cm SV925 11.9g ブレスレット・バングル",
@@ -16551,9 +16574,9 @@
    "non_deductible_tax": false,
    "confidence": "category_only",
    "jissei": 23400,
-   "jissei_src": "watch:item",
-   "profit": -4240,
-   "shitene": 13418,
+   "jissei_src": "写真で型・状態・付属品を確認",
+   "profit": null,
+   "shitene": 13000,
    "highlight": false,
    "needs_jissei_verify": false,
    "tier": "A/シルバー",
@@ -16569,7 +16592,7 @@
    "rakusatsu_src": null,
    "max_bid": 13418,
    "max_bid_soda": 10918,
-   "profit_flag": "❌",
+   "profit_flag": "🟡",
    "exclude_100k": false,
    "ideal_bid_065": null,
    "ideal_vs_current": null,
@@ -16595,7 +16618,10 @@
     "margin": 0.374,
     "loss_rate": 0.188
    },
-   "tsubushi": null
+   "tsubushi": null,
+   "model": "1837 チタン IDブレスレット SV925（2005年刻印）約20cm・付属品なし",
+   "model_src": "tag_photo",
+   "expected_hammer": "¥14,000〜15,000（推定）。根拠: 相場表に同じ型は0件。売切の約6割 → 上限と近い（五分）"
   },
   {
    "name": "Tiffany&Co. Tiffany ブレスレット ベネチアン プレート SV925 ブレスレット・バングル",
@@ -22615,8 +22641,8 @@
  "_note": "jissei未検証(Mercari中央値未取得)。落札相場はenrichでofficial相場表から付与。asking_bid_closing_price=EcoAucカードのdata属性値。brand_en=EcoAucブランド表記",
  "strategy_c": {
   "profitable": 0,
-  "thin": 0,
-  "rejected": 98,
+  "thin": 3,
+  "rejected": 97,
   "unknown": 171,
   "eligible": 269,
   "total": 350,
