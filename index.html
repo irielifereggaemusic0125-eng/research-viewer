@@ -1073,8 +1073,8 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 46;
-const APP_VER_DATE = '2026-12-21';
+const APP_VER = 47;
+const APP_VER_DATE = '2026-12-23';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
 function toHalfWidthNum(s){ return (s||'').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，､、]/g,','); }
@@ -3445,9 +3445,34 @@ function bdLeft(iso){
   const left=h>=48?`あと${Math.floor(h/24)}日`:(h>0?`あと${h}時間${m}分`:`あと${m}分`);
   return [md+' 締切',left,h<3?'soon':''];
 }
+// 2026-12-23 シンバさん「アプリに表示して欲しい」: スタバイの落札額は規約で社外に出せないので、暗号（enc）で届く。
+// 予約の署名キーが入っている端末だけ、ここで元に戻して表示する。戻した中身は保存も送信もしない。
+const BD_LOCK_MSG='スターバイヤーズの落札額は、鍵を登録した端末だけに出ます。右上の⚙から署名キーを登録してください';
+async function bdUnlock(d){
+  try{
+    if(!d||!bdRsvKeyOk()||!(window.crypto&&crypto.subtle)) return d;
+    const xs=[...(d.upcoming||[]),...(d.results||[]),...(d.ended||[])].filter(x=>x.enc);
+    if(!xs.length) return d;
+    const te=new TextEncoder(), mb=new Uint8Array(bdRsvKeyHex().match(/../g).map(h=>parseInt(h,16)));
+    const mk=await crypto.subtle.importKey('raw',mb,{name:'HMAC',hash:'SHA-256'},false,['sign']);
+    const kb=await crypto.subtle.sign('HMAC',mk,te.encode('bid_board:private_hammer:v1'));
+    const k=await crypto.subtle.importKey('raw',kb,{name:'AES-GCM'},false,['decrypt']);
+    await Promise.all(xs.map(async x=>{
+      try{
+        const b=Uint8Array.from(atob(x.enc),c=>c.charCodeAt(0));
+        const p=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12),additionalData:te.encode(x.enc_id)},k,b.slice(12));
+        const s=JSON.parse(new TextDecoder().decode(p)), r=s.result; delete s.result;
+        Object.assign(x,s); if(r) x.result=Object.assign({},x.result||{},r);
+        x.private=false;
+      }catch(e){ x.lock_bad=true; }
+    }));
+  }catch(e){}
+  return d;
+}
+function bdLockMsg(x){ return x.lock_bad?'この端末の署名キーが Mac と合わないため、落札額を表示できません。右上の⚙から登録し直してください':x.has_secret?BD_LOCK_MSG:'落札額はまだ記録されていません'; }
 async function loadBidBoard(force){
   if(bidBoard&&!force) return bidBoard;
-  try{ const r=await fetch('data/bid_board.json?t='+Date.now(),{cache:'no-store'}); bidBoard=await r.json(); }
+  try{ const r=await fetch('data/bid_board.json?t='+Date.now(),{cache:'no-store'}); bidBoard=await bdUnlock(await r.json()); }
   catch(e){ bidBoard={upcoming:[],results:[],platforms:{}}; }
   return bidBoard;
 }
@@ -3574,13 +3599,13 @@ function bdCard(x){
   const tbl=tblRows.length?`<div class="bd-tbl">${tblRows.map(([k,v])=>`<div class="tr"><span class="tk">${k}</span><span class="tv">${v}</span></div>`).join('')}</div>`:'';
   const pill=cur!=null?['今',cur]:(x.start_price!=null?['開始',x.start_price]:null);
   const more=[
-    x.private?['予想落札と根拠','スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Macの入札リストのファイルにあります）']:['予想落札と根拠',x.pred_hammer||'まだ出していない'],
+    x.private?['予想落札と根拠',bdLockMsg(x)]:['予想落札と根拠',x.pred_hammer||'まだ出していない'],
     x.verdict_text?['判定',x.verdict_text]:null,
     x.sale_basis?['売値の決め方',x.sale_basis]:null,
     x.cap_note?['指値のメモ',x.cap_note]:null,
     (x.cond||x.cond_note)?['状態',(x.cond?'区分'+x.cond+' ':'')+(x.cond_note||'')]:null,
     x.repair?['修理代',bdYen(x.repair)+'（推定）']:null,
-    x.private?['過去の落札','スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Discordとファイルにあります）']:(x.past_hammer?['過去の落札',x.past_hammer]:null),
+    x.private?null:(x.past_hammer?['過去の落札',x.past_hammer]:null),
     x.onsale_count!=null?['販売中',x.onsale_count+'件']:null,
     x.note?['メモ',x.note]:null,
     x.researched_at?['調べた日',x.researched_at+(x.task?'（'+x.task+'）':'')]:null,
@@ -3700,7 +3725,7 @@ function bdEndCard(x){
   if(mine!=null) rows.push(['自分の入札',`<b>${bdYen(mine)}</b>`]);
   const tbl=rows.length?`<div class="bd-tbl">${rows.map(([k,v])=>`<div class="tr"><span class="tk">${k}</span><span class="tv">${v}</span></div>`).join('')}</div>`:'';
   const adv=rv?`<div class="bd-adv ${BD_RV_CLS[rv.label]||'plain'}"><span class="lb">${bdEsc(rv.label)}</span>${bdEsc(rv.advice)}</div>`
-    :x.private?`<div class="bd-adv plain">スターバイヤーズの落札額は規約で社内用のため、アプリには載せていません（Mac のファイルにあります）</div>`
+    :x.private?`<div class="bd-adv plain">${bdLockMsg(x)}</div>`
     :`<div class="bd-adv plain">落札額はまだ記録されていません</div>`;
   const dt=x.end_time?bdJst(x.end_time):'';
   return `<div class="bd-card bd-endc">
@@ -3742,7 +3767,7 @@ async function bdAutoRefresh(){
   try{
     const r=await fetch('data/bid_board.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
     const nd=await r.json();
-    if(nd&&nd.updated_at&&nd.updated_at!==bidBoard.updated_at){ const y=window.scrollY; bidBoard=nd; await showBid(); window.scrollTo(0,y); showToast('入札タブを最新にしました（'+nd.updated_at.slice(11)+' 更新）'); }
+    if(nd&&nd.updated_at&&nd.updated_at!==bidBoard.updated_at){ const y=window.scrollY; bidBoard=await bdUnlock(nd); await showBid(); window.scrollTo(0,y); showToast('入札タブを最新にしました（'+nd.updated_at.slice(11)+' 更新）'); }
   }catch(e){}
 }
 if(!window._bdAuto){ window._bdAuto=setInterval(bdAutoRefresh,60000); document.addEventListener('visibilitychange',()=>{ if(!document.hidden) bdAutoRefresh(); }); }
@@ -3766,7 +3791,7 @@ function bdResultsHtml(d){
     if(o==='won'&&r.final&&r.my_bid&&r.my_bid>r.final) diff=`<span class="bd-ok">入札より¥${(r.my_bid-r.final).toLocaleString('ja-JP')}安く取れた</span>`;
     const capTxt=x.cap!=null?`指値 ${bdYen(x.cap)}`:'';
     const capVs=(o==='lost'&&r.final&&x.cap!=null)?(r.final>x.cap?`落札額は指値を${bdYen(r.final-x.cap)}上回った（指値で入れても負け）`:`指値まで入れていれば勝てた（指値−落札 ${bdYen(x.cap-r.final)}）`):'';
-    const fin=x.private?'<span style="color:var(--muted2)">落札額は社内用</span>':`落札 <b>${bdYen(r.final)}</b>`;
+    const fin=x.private?`<span style="color:var(--muted2)">${x.has_secret?'落札額は鍵のある端末だけ':'落札額は未記録'}</span>`:`落札 <b>${bdYen(r.final)}</b>`;
     const dt=String(x.end_time||'').slice(5,10).replace('-','/');
     return `<div class="bd-res"><div class="r1"><span class="bd-out ${o}">${OUT[o]||o}</span><span class="nm" style="flex:1">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</span>${x.url?`<a class="bd-go res" href="${bdEsc(x.url)}" target="_blank" rel="noopener"><span class="i">↗</span>開く</a>`:''}</div>
       <div class="r2"><span>自分 <b>${bdYen(r.my_bid)}</b></span><span>${fin}</span>${diff}</div>
@@ -4067,8 +4092,8 @@ function bdRsvSettings(){
 function bdRsvKeySave(){ const v=(document.getElementById('rsv-keyin').value||'').trim();
   if(!/^[0-9a-fA-F]{64}$/.test(v)){ showToast('64文字の16進のキーではありません'); return; }
   try{ localStorage.setItem(BD_RSV_KEY,v.toLowerCase()); }catch(e){ showToast('保存できませんでした'); return; }
-  bdRsvClose(); showToast('署名キーを登録しました'); showBid(); }
-function bdRsvKeyDel(){ if(!confirm('この端末の署名キーを消しますか')) return; try{localStorage.removeItem(BD_RSV_KEY);}catch(e){} bdRsvSettings(); showToast('キーを消しました。新しいキーを貼り付けてください'); }
+  bdRsvClose(); showToast('署名キーを登録しました'); showBid(true); }
+function bdRsvKeyDel(){ if(!confirm('この端末の署名キーを消しますか')) return; try{localStorage.removeItem(BD_RSV_KEY);}catch(e){} bdRsvSettings(); showBid(true); showToast('キーを消しました。新しいキーを貼り付けてください'); }
 async function bdRsvKeyPaste(){ try{ const t=(await navigator.clipboard.readText()||'').trim(); const el=document.getElementById('rsv-keyin'); if(el) el.value=t;
   if(/^[0-9a-fA-F]{64}$/.test(t)) bdRsvKeySave(); else showToast('クリップボードの中身がキーの形ではありません'); }
   catch(e){ showToast('貼り付けできませんでした。入力欄を長押しして「ペースト」を押してください'); } }
