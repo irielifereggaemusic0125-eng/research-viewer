@@ -701,6 +701,21 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .bd-card.v-low{border-left:4px solid var(--muted2)}
 .bd-card.v-skip{border-left:4px solid var(--alert);opacity:.75}
 .bd-card.v-watch{border-left:4px solid var(--line)}
+/* 2026-12-23 シンバさん「回転がいいものは色を目立たせて」: 回転◎はピンク。予算内（優先）は塗りも付ける */
+.bd-card.fast{border-color:#ff5fa2;border-left:5px solid #ff5fa2}
+.bd-card.prio{background:linear-gradient(135deg,rgba(255,95,162,.20),rgba(255,95,162,.05) 60%),var(--surface);box-shadow:0 0 0 1px #ff5fa2}
+.bd-rot{display:inline-block;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:9px;margin:7px 5px 0 0}
+.bd-rot.f{background:#ff5fa2;color:#1b0a12}
+.bd-rot.p{background:rgba(255,95,162,.18);color:#ff8fbe}
+.bd-rot.n{background:var(--surface2);color:var(--muted);font-weight:600}
+.bd-rot.w{background:rgba(255,181,71,.16);color:var(--t3);font-weight:700}
+.bd-prio{border:1.5px solid #ff5fa2;border-radius:14px;padding:11px 12px;margin:10px 0 14px;background:rgba(255,95,162,.08)}
+.bd-prio .h{font-size:15px;font-weight:800;color:#ff8fbe}
+.bd-prio .s{font-size:11px;color:var(--muted);margin-top:3px;line-height:1.5}
+.bd-prio .it{padding:9px 0 8px;border-top:1px solid var(--line);margin-top:8px;cursor:pointer}
+.bd-prio .n{font-size:13px;font-weight:700;line-height:1.4}
+.bd-prio .m{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:12px;color:var(--muted);margin-top:4px}
+.bd-prio .m b{color:var(--text)}
 .bd-top{display:flex;gap:9px}
 .bd-img{width:64px;height:64px;border-radius:9px;object-fit:cover;background:var(--surface2);flex-shrink:0}
 .bd-name{font-size:12.5px;font-weight:700;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -1073,7 +1088,7 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 47;
+const APP_VER = 48;
 const APP_VER_DATE = '2026-12-23';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
@@ -3504,10 +3519,11 @@ function bdTargetsHtml(d){
   if(!xs.length) return tog+`<div class="empty">この仕入れ先の入札対象はいまありません</div>`;
   // オークションごとにまとめ、その中を締切日ごとに分ける。オークションは次の締切が近い順（終わって結果待ちだけの所は下）
   const order={go:0,maybe:1,low:2,watch:3,skip:4};
+  const prio=bdPrioHtml(xs);
   const byPlat={};
   xs.forEach(x=>{(byPlat[x.platform]=byPlat[x.platform]||[]).push(x);});
   const pNext=g=>{const a=g.filter(x=>!x.ended).map(x=>String(x.end_time||'9')).sort(); return a.length?a[0]:'9'+String(g[0].end_time);};
-  return tog+Object.entries(byPlat).sort((a,b)=>pNext(a[1]).localeCompare(pNext(b[1]))).map(([p,pg])=>{
+  return prio+tog+Object.entries(byPlat).sort((a,b)=>pNext(a[1]).localeCompare(pNext(b[1]))).map(([p,pg])=>{
     const nx=pg.filter(x=>!x.ended).map(x=>x.end_time).sort()[0];
     const [nwhen,nleft]=nx?bdLeft(nx):['',''];
     const nGoP=pg.filter(x=>x.verdict==='go'||x.verdict==='maybe').length;
@@ -3516,7 +3532,7 @@ function bdTargetsHtml(d){
     pg.forEach(x=>{const k=String(x.end_time||'').slice(0,10); (groups[k]=groups[k]||[]).push(x);});
     const gDone=g=>g.every(x=>x.ended)?1:0;  // 終わって結果待ちの日は、そのオークションの一番下へ
     return head+Object.entries(groups).sort((a,b)=>(gDone(a[1])-gDone(b[1]))||a[0].localeCompare(b[0])).map(([k,g])=>{
-    g.sort((a,b)=>String(a.end_time).localeCompare(String(b.end_time))||(order[a.verdict]??5)-(order[b.verdict]??5));
+    g.sort((a,b)=>(b.prio?1:0)-(a.prio?1:0)||String(a.end_time).localeCompare(String(b.end_time))||(order[a.verdict]??5)-(order[b.verdict]??5));
     const first=g[0];
     const [when,left,cls]=bdLeft(first.end_time);
     const evs=[...new Set(g.map(x=>x.event).filter(Boolean))];
@@ -3563,6 +3579,32 @@ function bdWord(x){
 function bdWordBtn(x){
   const w=bdWord(x); if(!w) return '';
   return `<button type="button" class="lot-cp bd-word" data-c="${lotEsc(w)}" onclick="lotCopy(event,this.dataset.c)" title="${lotEsc(w)}">検索ワード</button>`;
+}
+// 回転と優先の印は bid_board.py（mark_priority）が付ける。回転◎＝個人の売切が40日で3件以上・売れるまで14日以内。優先＝回転◎で、仕入総額が枠の中・今の価格が指値の中
+function bdRot(x){
+  if(x.fast===undefined) return '';
+  const win=String(x.sold_window||''), d=x.days_to_sell;
+  const tx=x.sold_count!=null?`${win}${x.sold_count}件${d!=null?`・${d}日で売れる`:''}`:'';
+  const a=[];
+  if(x.fast===true) a.push(['f','🔥 回転◎ '+tx]);
+  else if(x.fast===false) a.push(['n','回転 ふつう〜遅い '+tx]);
+  else a.push(['n','回転 未調査'+(tx?'（'+tx+'・日数なし）':'')]);
+  if(x.prio) a.push(['p','予算内・優先']);
+  else if(x.fast===true&&x.total_cost>bdCashCap(x)) a.push(['w','予算の枠を超える']);
+  if(x.fast===true&&x.supply>=4) a.push(['w',`販売中が多い（売切の${x.supply}倍）`]);
+  return `<div>${a.map(([c,t])=>`<span class="bd-rot ${c}">${bdEsc(t)}</span>`).join('')}</div>`;
+}
+function bdPrioGo(k){ const e=document.getElementById('bdk-'+k); if(e){ e.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function bdPrioHtml(xs){
+  const ord={go:0,maybe:1,low:2};
+  const ps=xs.filter(x=>x.prio).sort((a,b)=>String(a.end_time).localeCompare(String(b.end_time))||(ord[a.verdict]??5)-(ord[b.verdict]??5)||(a.days_to_sell-b.days_to_sell));
+  if(!ps.length) return '<div class="bd-prio"><div class="h">🔥 優先して入札 0点</div><div class="s">回転が良く、予算の枠に入る品は、いまありません</div></div>';
+  const sum=ps.reduce((t,x)=>t+(x.total_cost||0),0);
+  return `<div class="bd-prio"><div class="h">🔥 優先して入札 ${ps.length}点</div>
+    <div class="s">回転が良く（40日で3件以上・14日以内に売れる）、1点ごとの予算の枠に入る品。全部を指値で取ると仕入総額 ${bdYen(sum)}。口座の残高は見ていません</div>`
+    +ps.map(x=>{ const v=BD_V[x.verdict]||BD_V.watch, st=bdBidState(x), [w,l]=bdLeft(x.end_time);
+      return `<div class="it" onclick="bdPrioGo('${bdEsc(x.platform+':'+x.lot)}')"><div class="n">${bdEsc(BD_PLAT_SHORT[x.platform]||'')} ${bdEsc(x.lot_label||x.lot)}　${bdEsc(x.name)}</div>
+        <div class="m"><span>指値 <b>${bdYen(x.cap)}</b></span><span>${bdEsc(x.days_to_sell)}日で売れる</span><span>取れる見込み ${bdEsc(v[0])}</span>${st?`<span>${bdEsc(st[1])}</span>`:''}<span>${bdEsc(w)} ${bdEsc(l)}</span></div></div>`; }).join('')+'</div>';
 }
 function bdCard(x){
   const v=BD_V[x.verdict]||BD_V.watch;
@@ -3613,10 +3655,11 @@ function bdCard(x){
   const calc=`<div class="bd-calc bd-back"><span class="lb">想定売値で逆算</span><input type="number" inputmode="numeric" id="bdbs-${key}" value="${x.sale_price||''}" placeholder="売値" oninput="bdBack('${key}')"><select id="bdbf-${key}" onchange="bdBack('${key}')">${bdShipOpts(bdShip(x))}</select><span class="o" id="bdbo-${key}">${bdBackText(x,x.sale_price,bdShip(x))}</span></div>`
     +`<div class="bd-calc"><span class="lb">落札額で計算</span><input type="number" inputmode="numeric" placeholder="${x.cap||''}" oninput="bdCalc(this,'${key}')"><span class="o" id="bdc-${key}">仕入総額と利益が出ます</span></div>`;
   const link='';
-  return `<div class="bd-card v-${v[1]}" id="bdk-${key}">
+  return `<div class="bd-card v-${v[1]}${x.fast===true?' fast':''}${x.prio?' prio':''}" id="bdk-${key}">
     <div class="bd-top">${img?`<div class="bd-imgw"><img class="bd-img" src="${bdEsc(img)}" loading="lazy" onerror="this.parentNode.style.display='none'">${pill?`<span class="bd-imgp">${bdYen(pill[1])}</span>`:''}</div>`:''}
       <div style="min-width:0;flex:1"><div class="bd-name">${lotPill(x.lot_label||x.lot)}${bdEsc(x.name)}</div>
       <div class="bd-sub"><span class="bd-badge ${v[1]}">${v[0]}</span>${(b=>b?`<span class="bd-bst ${b[0]}">${bdEsc(b[1])}</span>`:'')(bdBidState(x))}${x.rank?`<span>${bdEsc(x.rank)}</span>`:''}${x.ended?'<span class="bd-ng">終了・結果待ち</span>':''}</div></div></div>
+    ${bdRot(x)}
     <div class="bd-acts">${bdWordBtn(x)}${x.url?`<a class="bd-go2" href="${bdEsc(x.url)}" target="_blank" rel="noopener">↗ 商品ページ</a>`:''}</div>
     <div class="bd-nums">
       <div class="bd-num cap"><div class="k">指値（上限）</div><div class="v">${bdYen(x.cap)}</div></div>
@@ -3810,7 +3853,7 @@ function bdResultsHtml(d){
 
 // 2026-12-13 シンバさん「シルバーだけ、仕入れの枠を ¥80,000 に上げます」: メインのシルバーブランドは仕入総額の枠 ¥80,000、ほかは ¥50,000
 const BD_SILVER_RE=/ロンワンズ|LONE ?ONES|カムホート|カムフォート|KAMHOUT|クロムハーツ|CHROME ?HEARTS|ビルウォール|BILL ?WALL|BWL|ガボラトリー|GABORATORY|スターリンギア|ロイヤルオーダー|クレイジーピッグ|コディ ?サンダーソン|CODY ?SANDERSON|ブラッディ ?マリー|トラヴィスワーカー|テンダーロイン|TENDERLOIN|ホーセンブース|HOORSENBUHS/i;  // 2026-12-20 テンダーロイン・ホーセンブースを足す（シンバさん「直して」）
-function bdCashCap(x){ return BD_SILVER_RE.test((x.name||'')+' '+(x.brand||'')) ? 80000 : 50000; }
+function bdCashCap(x){ if(x.frame) return x.frame; return BD_SILVER_RE.test((x.name||'')+' '+(x.brand||'')) ? 80000 : 50000; }
 // ===== 🗓 入札予約（2026-12-12 シンバさん「入札予約ページ」）=====
 // 予約の操作は、署名キー（この端末の localStorage）で署名して ntfy に送る。受け取って台帳に書くのは Mac の bid_reserve.py。
 // アプリは表示と操作だけ。金額はシンバさんがここで入れる（AI は決めない）。エコオクは自動で入れない（知らせるだけ）。
