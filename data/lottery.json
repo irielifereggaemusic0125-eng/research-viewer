@@ -1,433 +1,7 @@
 {
   "schema": "v2",
-  "updated_at": "2026-12-22T21:50:28+09:00",
+  "updated_at": "2026-12-23T21:47:43+09:00",
   "candidates": [
-    {
-      "name": "ONE PIECEカード 神の支配 (OP-18) BOX",
-      "brand": "バンダイ",
-      "category": "トレカ",
-      "price": 5760,
-      "jissei": 500,
-      "premium_rate": 0.09,
-      "premium_level": "低",
-      "profit_max": -6260,
-      "best_route": "ルデヤ買取",
-      "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000062/",
-      "store": "ONE PIECEカードゲーム公式ショップ・デクスタ",
-      "phase": "受付中",
-      "deadline": "2026-12-22T23:59:00+09:00",
-      "status": "未応募",
-      "routes": [
-        {
-          "store": "ドラゴンスター",
-          "url": "https://dorasuta.membercard.jp/lottery",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-15T22:00:00+09:00",
-          "entry_deadline": "2026-12-18T23:59:00+09:00",
-          "result_date": "2026-12-20T00:00:00+09:00",
-          "order_deadline": "",
-          "note": ""
-        },
-        {
-          "store": "お宝創庫グループ",
-          "url": "https://www.otakarasouko.com/information/114293531/",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-17T12:00:00+09:00",
-          "entry_deadline": "2026-12-20T23:45:00+09:00",
-          "result_date": "2026-12-23T00:00:00+09:00",
-          "order_deadline": "",
-          "note": ""
-        },
-        {
-          "store": "ONE PIECEカードゲーム公式ショップ・デクスタ",
-          "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000062/",
-          "phase": "受付中",
-          "entry_open": "2026-12-18T10:00:00+09:00",
-          "entry_deadline": "2026-12-22T23:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": ""
-        },
-        {
-          "store": "ONE PIECEカードゲーム公式ショップ・デクスタ各店(ナムコパークス)",
-          "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000062/",
-          "phase": "受付中",
-          "entry_open": "2026-12-18T10:00:00+09:00",
-          "entry_deadline": "2026-12-22T23:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "2027-01-06T23:59:00+09:00",
-          "note": "購入期間 1/3〜1/6"
-        },
-        {
-          "store": "ドラゴンスター通販（モバイル会員）",
-          "url": "https://dorasuta.membercard.jp/lottery",
-          "phase": "受付中",
-          "entry_open": "",
-          "entry_deadline": "2026-12-22T23:59:00+09:00",
-          "result_date": "2026-12-23T00:00:00+09:00",
-          "order_deadline": "",
-          "note": ""
-        }
-      ],
-      "note": "買取¥500・現金利益−¥6,260so応募しない",
-      "price_info": {
-        "price": 5760,
-        "checked_at": "2026-12-22",
-        "src": "https://nyuka-now.com/archives/97393",
-        "status": "確認済み",
-        "change": null,
-        "prev": null
-      },
-      "buyback": {
-        "price": 500,
-        "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
-        "src": "kaitori-watch",
-        "url": "https://kaitori-rudeya.com/product/item/7670",
-        "matched_name": "ONE PIECEカードゲーム ブースターパック 神の支配 OP-18 [BOX]",
-        "status": "登録あり"
-      },
-      "profit": {
-        "cash": -6260,
-        "card": 58,
-        "total": -6202,
-        "tier": "対象外",
-        "ship": 1000,
-        "card_rate": 0.01
-      },
-      "mercari": null,
-      "needs_check": [],
-      "add_to_kaitori": false
-    },
-    {
-      "name": "ONE PIECEカード 世界最強の戦士 (OP-17) BOX",
-      "brand": "ONE PIECE",
-      "category": "トレカ",
-      "price": 5760,
-      "jissei": 6000,
-      "premium_rate": 1.04,
-      "premium_level": "低",
-      "profit_max": -760,
-      "best_route": "ルデヤ買取",
-      "phase": "受付中",
-      "deadline": "2026-12-22T23:59:00+09:00",
-      "status": "未応募",
-      "routes": [
-        {
-          "store": "ヤマダデンキ(アプリ抽選・購入履歴要)",
-          "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-07T23:00:00+09:00",
-          "entry_deadline": "2026-12-09T23:59:00+09:00",
-          "result_date": "2026-12-23T12:00:00+09:00",
-          "order_deadline": "",
-          "note": ""
-        },
-        {
-          "store": "楽天ブックス",
-          "url": "https://nyuka-now.com/archives/97393",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-11T10:00:00+09:00",
-          "entry_deadline": "2026-12-14T09:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "楽天会員・当選者販売12/25〜12/29"
-        },
-        {
-          "store": "お宝創庫グループ一部店舗(アプリ抽選)",
-          "url": "https://www.otakarasouko.com/information/113163913/",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-10T12:00:00+09:00",
-          "entry_deadline": "2026-12-13T23:45:00+09:00",
-          "result_date": "2026-12-16T00:00:00+09:00",
-          "order_deadline": "2026-12-20T23:59:00+09:00",
-          "note": "SMS認証会員・1年内の売買履歴要・1BOX"
-        },
-        {
-          "store": "ビックカメラなんば店(店頭7F・再入荷)",
-          "url": "https://x.com/biccamera_nanba/status/2130531916432687361",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-12T10:00:00+09:00",
-          "entry_deadline": "2026-12-13T21:00:00+09:00",
-          "result_date": "2026-12-25T00:00:00+09:00",
-          "order_deadline": "2026-12-27T21:00:00+09:00",
-          "note": "⚠️規約で転売目的の購入を禁止・締切は閉店時刻"
-        },
-        {
-          "store": "ドラゴンスター(店頭受取)",
-          "url": "https://dorasuta.membercard.jp/lottery",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-15T22:00:00+09:00",
-          "entry_deadline": "2026-12-18T23:59:00+09:00",
-          "result_date": "2026-12-20T00:00:00+09:00",
-          "order_deadline": "",
-          "note": "1BOX上限"
-        },
-        {
-          "store": "ドラゴンスター通販（モバイル会員）",
-          "url": "https://dorasuta.membercard.jp/lottery",
-          "phase": "受付中",
-          "entry_open": "2026-12-20T22:00:00+09:00",
-          "entry_deadline": "2026-12-22T23:59:00+09:00",
-          "result_date": "2026-12-23T00:00:00+09:00",
-          "order_deadline": "",
-          "note": ""
-        }
-      ],
-      "note": "現金利益−¥760so応募しない",
-      "price_info": {
-        "price": 5760,
-        "checked_at": "2026-12-22",
-        "src": "https://nyuka-now.com/archives/97393",
-        "status": "確認済み",
-        "change": null,
-        "prev": null
-      },
-      "buyback": {
-        "price": 6000,
-        "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
-        "src": "kaitori-watch",
-        "url": "https://kaitori-rudeya.com/product/item/7267",
-        "matched_name": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士 OP-17 [BOX]",
-        "status": "登録あり"
-      },
-      "profit": {
-        "cash": -760,
-        "card": 58,
-        "total": -702,
-        "tier": "対象外",
-        "ship": 1000,
-        "card_rate": 0.01
-      },
-      "mercari": null,
-      "needs_check": [],
-      "add_to_kaitori": false,
-      "lookup_text": "定価: ¥5,760（12/12 確認）\n買取: ¥6,000（ルデヤ・12-13 20:25）\n現金利益: −¥760（送料・交通費 仮¥1,000）【対象外】\n総合利益: −¥702（クレカ 1.0% ¥58 込み）",
-      "jan": "4582770058406",
-      "url": "https://dorasuta.membercard.jp/lottery",
-      "store": "ドラゴンスター通販（モバイル会員）"
-    },
-    {
-      "name": "ポケカ 30th CELEBRATION BOX",
-      "brand": "ポケモン",
-      "category": "トレカ",
-      "price": 7200,
-      "jissei": 17950,
-      "premium_rate": 2.49,
-      "premium_level": "高",
-      "profit_max": 8400,
-      "best_route": "ホムラ買取",
-      "url": "https://livepocket.jp/p/puf0p",
-      "store": "ジラフル5店（名古屋大須ほか）",
-      "phase": "受付中",
-      "deadline": "2026-12-23T23:59:00+09:00",
-      "status": "未応募",
-      "routes": [
-        {
-          "store": "竜星のPAO 各店(LivePocket)",
-          "url": "https://livepocket.jp/e/zbxfr",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-19T12:00:00+09:00",
-          "entry_deadline": "2026-12-20T23:59:00+09:00",
-          "result_date": "2026-12-24T00:00:00+09:00",
-          "order_deadline": "2026-12-29T23:59:00+09:00",
-          "note": "いずれか1店舗で1応募・購入12/27〜12/29"
-        },
-        {
-          "store": "お宝創庫グループ（一部店舗・アプリ会員）",
-          "url": "https://www.otakarasouko.com/information/114300327/",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-17T12:00:00+09:00",
-          "entry_deadline": "2026-12-20T23:45:00+09:00",
-          "result_date": "2026-12-23T00:00:00+09:00",
-          "order_deadline": "",
-          "note": "対象店舗での購入・買取履歴が条件"
-        },
-        {
-          "store": "フルコンプ(一部店舗・WEB抽選)",
-          "url": "https://livepocket.jp/e/leuru",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-18T13:28:00+09:00",
-          "entry_deadline": "2026-12-20T23:59:00+09:00",
-          "result_date": "2026-12-22T00:00:00+09:00",
-          "order_deadline": "",
-          "note": "LivePocket・発表12/22〜23メール"
-        },
-        {
-          "store": "ポケモンカードラウンジ渋谷店(CLOUD PASS)",
-          "url": "https://cloud-pass.jp/pr/7d2368001cf6752cf8f21a441fbba013534eb7b1cb67dbabeccf35bc14f63b5a",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-18T10:00:00+09:00",
-          "entry_deadline": "2026-12-20T23:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "SHIBUYA TSUTAYA CLOUD PASS"
-        },
-        {
-          "store": "イトーヨーカドー・アリオ一部店舗(店頭QR・LivePocket)",
-          "url": "https://nyuka-now.com/archives/2459",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-18T10:00:00+09:00",
-          "entry_deadline": "2026-12-20T23:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "店頭のQRから応募・1パック360円 最大20パック"
-        },
-        {
-          "store": "Joshin webショップ(招待制)",
-          "url": "https://nyuka-now.com/archives/2459",
-          "phase": "受付中",
-          "entry_open": "2026-12-18T13:00:00+09:00",
-          "entry_deadline": "",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "対象会員にメールで応募URL"
-        },
-        {
-          "store": "イエローサブマリン各店(店頭・LivePocket)",
-          "url": "https://x.com/YS_INFO/status/2134444709577994655",
-          "phase": "受付中",
-          "entry_open": "2026-12-20T10:00:00+09:00",
-          "entry_deadline": "2026-12-23T20:00:00+09:00",
-          "result_date": "2026-12-28T00:00:00+09:00",
-          "order_deadline": "",
-          "note": "12/20開始・詳細は公式X投稿"
-        },
-        {
-          "store": "Ganryu秋葉原店(店頭抽選)",
-          "url": "https://nyuka-now.com/archives/2459",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-19T10:00:00+09:00",
-          "entry_deadline": "2026-12-22T20:59:00+09:00",
-          "result_date": "2026-12-23T12:00:00+09:00",
-          "order_deadline": "",
-          "note": "店頭抽選・発表12/23 12:00〜・メガシンフォニア/メガブレイブ/MEGAドリームexも同時"
-        },
-        {
-          "store": "ドラゴンスター（モバイル会員・店頭販売）",
-          "url": "https://dorasuta.membercard.jp/lottery",
-          "phase": "受付中",
-          "entry_open": "2026-12-20T22:00:00+09:00",
-          "entry_deadline": "2026-12-23T23:59:00+09:00",
-          "result_date": "2026-12-25T00:00:00+09:00",
-          "order_deadline": "",
-          "note": "1BOX ¥7,200・店頭受取"
-        },
-        {
-          "store": "ジラフル5店（名古屋大須・京都・なんば・オタロード・広島）",
-          "url": "https://livepocket.jp/p/puf0p",
-          "phase": "受付中",
-          "entry_open": "2026-12-22T12:00:00+09:00",
-          "entry_deadline": "2026-12-23T23:59:00+09:00",
-          "result_date": "2026-12-25T00:00:00+09:00",
-          "order_deadline": "",
-          "note": "LivePocket・店ごとに応募ページが別・購入12/27〜12/29"
-        },
-        {
-          "store": "サポートチャンス 大阪日本橋本店（通販可）",
-          "url": "https://x.com/supportchance_/status/2133884779800285316",
-          "phase": "受付中",
-          "entry_open": "",
-          "entry_deadline": "2026-12-25T20:00:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "転売クエスト掲載・条件はX投稿で確認"
-        },
-        {
-          "store": "キデイランド 吉祥寺（LivePocket）",
-          "url": "https://livepocket.jp/e/h8sjx",
-          "phase": "受付中",
-          "entry_open": "",
-          "entry_deadline": "2026-12-24T23:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "店頭受取・転売クエスト掲載"
-        },
-        {
-          "store": "福福トレカ 通販",
-          "url": "https://x.com/fukufuku_single/status/2134982232871731263",
-          "phase": "受付中",
-          "entry_open": "",
-          "entry_deadline": "2026-12-27T23:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "利用履歴が必要・転売クエスト掲載"
-        },
-        {
-          "store": "エイトマン",
-          "url": "https://x.com/Eightman_cardsp/status/2133143405907820863",
-          "phase": "受付中",
-          "entry_open": "",
-          "entry_deadline": "2026-12-26T23:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "別商品の購入履歴が必要・転売クエスト掲載"
-        },
-        {
-          "store": "TierOne 各店（東京・静岡）",
-          "url": "https://x.com/TierOneshibuya/status/2134575048711422276",
-          "phase": "受付中",
-          "entry_open": "",
-          "entry_deadline": "2026-12-31T23:59:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "店頭受取・転売クエスト掲載"
-        },
-        {
-          "store": "ノジマオンライン（招待制・ポケカ関連）",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdqsLR3xuv6demyE-y8AGk_dg_pAq3hFPkhFPe0u-iLL20MmQ/viewform",
-          "phase": "受付中",
-          "entry_open": "2026-12-02T18:50:00+09:00",
-          "entry_deadline": "",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "会員ID（16桁）が必要・締切非公表"
-        },
-        {
-          "store": "ビックカメラ 広島駅前店（店頭）",
-          "url": "https://nyuka-now.com/archives/2459",
-          "phase": "予告",
-          "entry_open": "2026-12-23T10:00:00+09:00",
-          "entry_deadline": "2026-12-25T23:59:00+09:00",
-          "result_date": "2026-12-27T00:00:00+09:00",
-          "order_deadline": "",
-          "note": "⚠️規約で転売目的の購入を禁止"
-        }
-      ],
-      "note": "受付中の窓口が多い。名古屋大須はジラフル（〜12/23 23:59）、通販はサポートチャンス（〜12/25 20:00）。買取は12/20の¥17,100から¥16,600へ下落",
-      "price_info": {
-        "price": 7200,
-        "checked_at": "2026-12-22",
-        "src": "https://nyuka-now.com/archives/2459",
-        "status": "確認済み",
-        "change": null,
-        "prev": null
-      },
-      "buyback": {
-        "price": 16600,
-        "shop": "ホムラ",
-        "at": "2026-12-22 12:00",
-        "src": "iphone-kaitori（ポケカ）",
-        "status": "登録あり"
-      },
-      "profit": {
-        "cash": 8400,
-        "card": 72,
-        "total": 8472,
-        "tier": "通常候補",
-        "ship": 1000,
-        "card_rate": 0.01
-      },
-      "mercari": {
-        "median": 17950,
-        "n": 12,
-        "profit": 8255,
-        "ship": 700
-      },
-      "needs_check": [],
-      "add_to_kaitori": false
-    },
     {
       "name": "ONE PIECEカード EAST BLUE (EB-06) BOX",
       "brand": "バンダイ",
@@ -478,7 +52,7 @@
       "note": "イオンスタイルオンライン 12/23 23:59締切（イオンカード払い限定・当選発表1/13）。買取価格が未登録で利益は未計算",
       "price_info": {
         "price": 5760,
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "src": "https://nyuka-now.com/archives/97393",
         "status": "確認済み",
         "change": null,
@@ -502,10 +76,10 @@
       "brand": "ポケモン",
       "category": "トレカ",
       "price": 5400,
-      "jissei": 16800,
-      "premium_rate": 3.11,
+      "jissei": 16100,
+      "premium_rate": 2.98,
       "premium_level": "高",
-      "profit_max": 9020,
+      "profit_max": 8390,
       "best_route": "メルカリ",
       "url": "https://www.gangi.co.jp/blog/drawsale-732",
       "store": "ガンギHOBBYSHOP",
@@ -527,8 +101,8 @@
       "note": "ガンギ 12/23 23:59締切。会員登録・Xフォロー・リポストが条件。送料は別",
       "price_info": {
         "price": 5400,
-        "checked_at": "2026-12-22",
-        "src": "https://www.gangi.co.jp/blog/drawsale-732",
+        "checked_at": "2026-12-23",
+        "src": "https://tenbaiquest.com/game/pokemon-card-4",
         "status": "確認済み",
         "change": null,
         "prev": null
@@ -536,7 +110,7 @@
       "buyback": {
         "price": 13000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/3674",
         "matched_name": "ポケモンカードゲーム S&V 拡張パック 黒炎の支配者 BOX [SV3]",
@@ -553,9 +127,9 @@
       "needs_check": [],
       "add_to_kaitori": false,
       "mercari": {
-        "median": 16800,
-        "n": 10,
-        "profit": 9020,
+        "median": 16100,
+        "n": 7,
+        "profit": 8390,
         "ship": 700
       }
     },
@@ -666,7 +240,7 @@
       "buyback": {
         "price": 10800,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/7627",
         "matched_name": "ポケモンカードゲーム MEGA 30th CELEBRATION カードセット 9種セット",
@@ -728,7 +302,7 @@
       "note": "買取出口。店頭受取のみ（東京・静岡）",
       "price_info": {
         "price": 5400,
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "src": "https://tenbaiquest.com/resale/pokemon-card-25",
         "status": "確認済み",
         "change": null,
@@ -737,7 +311,7 @@
       "buyback": {
         "price": 11800,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6329",
         "matched_name": "ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX [M2]",
@@ -752,6 +326,286 @@
         "card_rate": 0.01
       },
       "mercari": null,
+      "needs_check": [],
+      "add_to_kaitori": false
+    },
+    {
+      "name": "ポケカ 30th CELEBRATION BOX",
+      "brand": "ポケモン",
+      "category": "トレカ",
+      "price": 7200,
+      "jissei": 17900,
+      "premium_rate": 2.49,
+      "premium_level": "高",
+      "profit_max": 8400,
+      "best_route": "ホムラ買取",
+      "url": "https://myca.dmm.com/campaign/30th-celebration-box-ekyc",
+      "store": "DMMマイカ（通販）",
+      "phase": "受付中",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "status": "未応募",
+      "routes": [
+        {
+          "store": "竜星のPAO 各店(LivePocket)",
+          "url": "https://livepocket.jp/e/zbxfr",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-19T12:00:00+09:00",
+          "entry_deadline": "2026-12-20T23:59:00+09:00",
+          "result_date": "2026-12-24T00:00:00+09:00",
+          "order_deadline": "2026-12-29T23:59:00+09:00",
+          "note": "いずれか1店舗で1応募・購入12/27〜12/29"
+        },
+        {
+          "store": "お宝創庫グループ（一部店舗・アプリ会員）",
+          "url": "https://www.otakarasouko.com/information/114300327/",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-17T12:00:00+09:00",
+          "entry_deadline": "2026-12-20T23:45:00+09:00",
+          "result_date": "2026-12-23T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "対象店舗での購入・買取履歴が条件"
+        },
+        {
+          "store": "フルコンプ(一部店舗・WEB抽選)",
+          "url": "https://livepocket.jp/e/leuru",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-18T13:28:00+09:00",
+          "entry_deadline": "2026-12-20T23:59:00+09:00",
+          "result_date": "2026-12-22T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "LivePocket・発表12/22〜23メール"
+        },
+        {
+          "store": "ポケモンカードラウンジ渋谷店(CLOUD PASS)",
+          "url": "https://cloud-pass.jp/pr/7d2368001cf6752cf8f21a441fbba013534eb7b1cb67dbabeccf35bc14f63b5a",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-18T10:00:00+09:00",
+          "entry_deadline": "2026-12-20T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "SHIBUYA TSUTAYA CLOUD PASS"
+        },
+        {
+          "store": "イトーヨーカドー・アリオ一部店舗(店頭QR・LivePocket)",
+          "url": "https://nyuka-now.com/archives/2459",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-18T10:00:00+09:00",
+          "entry_deadline": "2026-12-20T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "店頭のQRから応募・1パック360円 最大20パック"
+        },
+        {
+          "store": "Joshin webショップ(招待制)",
+          "url": "https://nyuka-now.com/archives/2459",
+          "phase": "受付中",
+          "entry_open": "2026-12-18T13:00:00+09:00",
+          "entry_deadline": "",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "対象会員にメールで応募URL"
+        },
+        {
+          "store": "イエローサブマリン各店(店頭・LivePocket)",
+          "url": "https://x.com/YS_INFO/status/2134444709577994655",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-20T10:00:00+09:00",
+          "entry_deadline": "2026-12-23T20:00:00+09:00",
+          "result_date": "2026-12-28T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "12/20開始・詳細は公式X投稿"
+        },
+        {
+          "store": "Ganryu秋葉原店(店頭抽選)",
+          "url": "https://nyuka-now.com/archives/2459",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-19T10:00:00+09:00",
+          "entry_deadline": "2026-12-22T20:59:00+09:00",
+          "result_date": "2026-12-23T12:00:00+09:00",
+          "order_deadline": "",
+          "note": "店頭抽選・発表12/23 12:00〜・メガシンフォニア/メガブレイブ/MEGAドリームexも同時"
+        },
+        {
+          "store": "ドラゴンスター（モバイル会員・店頭販売）",
+          "url": "https://dorasuta.membercard.jp/lottery",
+          "phase": "受付中",
+          "entry_open": "2026-12-20T22:00:00+09:00",
+          "entry_deadline": "2026-12-23T23:59:00+09:00",
+          "result_date": "2026-12-25T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "1BOX ¥7,200・店頭受取"
+        },
+        {
+          "store": "ジラフル5店（名古屋大須・京都・なんば・オタロード・広島）",
+          "url": "https://livepocket.jp/p/puf0p",
+          "phase": "受付中",
+          "entry_open": "2026-12-22T12:00:00+09:00",
+          "entry_deadline": "2026-12-23T23:59:00+09:00",
+          "result_date": "2026-12-25T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "LivePocket・店ごとに応募ページが別・購入12/27〜12/29"
+        },
+        {
+          "store": "サポートチャンス 大阪日本橋本店（通販可）",
+          "url": "https://x.com/supportchance_/status/2133884779800285316",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-25T20:00:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "転売クエスト掲載・条件はX投稿で確認"
+        },
+        {
+          "store": "キデイランド 吉祥寺（LivePocket）",
+          "url": "https://livepocket.jp/e/h8sjx",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-24T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "店頭受取・転売クエスト掲載"
+        },
+        {
+          "store": "福福トレカ 通販",
+          "url": "https://x.com/fukufuku_single/status/2134982232871731263",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-27T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "利用履歴が必要・転売クエスト掲載"
+        },
+        {
+          "store": "エイトマン",
+          "url": "https://x.com/Eightman_cardsp/status/2133143405907820863",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-26T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "別商品の購入履歴が必要・転売クエスト掲載"
+        },
+        {
+          "store": "TierOne 各店（東京・静岡）",
+          "url": "https://x.com/TierOneshibuya/status/2134575048711422276",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-31T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "店頭受取・転売クエスト掲載"
+        },
+        {
+          "store": "ノジマオンライン（招待制・ポケカ関連）",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdqsLR3xuv6demyE-y8AGk_dg_pAq3hFPkhFPe0u-iLL20MmQ/viewform",
+          "phase": "受付中",
+          "entry_open": "2026-12-02T18:50:00+09:00",
+          "entry_deadline": "",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "会員ID（16桁）が必要・締切非公表"
+        },
+        {
+          "store": "ビックカメラ 広島駅前店（店頭）",
+          "url": "https://nyuka-now.com/archives/2459",
+          "phase": "受付中",
+          "entry_open": "2026-12-23T10:00:00+09:00",
+          "entry_deadline": "2026-12-25T23:59:00+09:00",
+          "result_date": "2026-12-27T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "⚠️規約で転売目的の購入を禁止"
+        },
+        {
+          "store": "DMMマイカ（通販・本人確認枠）",
+          "url": "https://myca.dmm.com/campaign/30th-celebration-box-ekyc",
+          "phase": "受付中",
+          "entry_open": "2026-12-23T17:00:00+09:00",
+          "entry_deadline": "2026-12-29T23:59:00+09:00",
+          "result_date": "2026-12-30T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "会員登録とマイナンバーカードでの本人確認が必要・購入期限1/8・発送1/4以降・1人1回"
+        },
+        {
+          "store": "フルコンプ 関東8店（LivePocket・1/3締切分）",
+          "url": "https://livepocket.jp/e/h_s-u",
+          "phase": "受付中",
+          "entry_open": "2026-12-23T17:29:00+09:00",
+          "entry_deadline": "2027-01-03T11:59:00+09:00",
+          "result_date": "2027-01-06T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "横浜・秋葉原・渋谷東口・川崎・本厚木・池袋・ラジオ会館・千葉。受取1/14〜1/17、実物のマイナンバーカード必須"
+        },
+        {
+          "store": "カードボックス オーサカ（Web抽選・店頭受取）",
+          "url": "https://x.com/cardbox_osaka/status/2134849240392454180",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-25T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "転売クエスト掲載"
+        },
+        {
+          "store": "カードボックス 広島（Web抽選・店頭受取）",
+          "url": "https://x.com/cbhiroshimafg/status/2134982223564624300",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-24T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "転売クエスト掲載"
+        },
+        {
+          "store": "キデイランド 二子玉川（LivePocket）",
+          "url": "https://livepocket.jp/e/op4eg",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-24T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "店頭受取・転売クエスト掲載"
+        },
+        {
+          "store": "カードラボ なんば（Web抽選・店頭受取）",
+          "url": "https://x.com/namba_clabo/status/2135238090952491391",
+          "phase": "受付中",
+          "entry_open": "",
+          "entry_deadline": "2026-12-23T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "転売クエスト掲載"
+        }
+      ],
+      "note": "通販で受け取れるのはDMMマイカ（〜12/29・マイナンバーカードで本人確認）とサポートチャンス（〜12/25 20:00）。名古屋大須のジラフルは12/23 23:59まで",
+      "price_info": {
+        "price": 7200,
+        "checked_at": "2026-12-23",
+        "src": "https://myca.dmm.com/campaign/30th-celebration-box-ekyc",
+        "status": "確認済み",
+        "change": null,
+        "prev": null
+      },
+      "buyback": {
+        "price": 16600,
+        "shop": "ホムラ",
+        "at": "2026-12-23 12:00",
+        "src": "iphone-kaitori（ポケカ）",
+        "status": "登録あり"
+      },
+      "profit": {
+        "cash": 8400,
+        "card": 72,
+        "total": 8472,
+        "tier": "通常候補",
+        "ship": 1000,
+        "card_rate": 0.01
+      },
+      "mercari": {
+        "median": 17900,
+        "n": 15,
+        "profit": 8210,
+        "ship": 700
+      },
       "needs_check": [],
       "add_to_kaitori": false
     },
@@ -799,7 +653,7 @@
       },
       "mercari": {
         "median": 27000,
-        "n": 19,
+        "n": 21,
         "profit": 5400,
         "ship": 750
       },
@@ -866,10 +720,10 @@
           "note": "2次当選者の注文 12/17 23:59まで"
         }
       ],
-      "note": "GR SPACE TOKYO 店頭抽選 12/17〜1/10・発表1/15・受取1/16〜1/31。⚠️改定後の価格（¥252,800なら買取¥245,000で−¥8,800）。リコーイメージングストア1月度は日程未定",
+      "note": "GR SPACE TOKYO 店頭抽選 12/17〜1/10・発表1/15・受取1/16〜1/31。⚠️受取が1/6の値上げ後。¥252,800なら買取¥245,000で−¥8,800。リコーイメージングストア1月度は日程未定",
       "price_info": {
         "price": 222000,
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "src": "https://tenbaiquest.com/resale/ricoh-2",
         "status": "確認済み",
         "change": null,
@@ -878,7 +732,7 @@
       "buyback": {
         "price": 245000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6509",
         "matched_name": "RICOH(リコー) GR IV HDF",
@@ -956,7 +810,7 @@
       "note": "粗利が出ないso応募しない（買取−¥11,800・1/6以降は−¥39,800）",
       "price_info": {
         "price": 211800,
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "src": "https://tenbaiquest.com/resale/ricoh-2",
         "status": "確認済み",
         "change": null,
@@ -965,7 +819,7 @@
       "buyback": {
         "price": 201000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6119",
         "matched_name": "RICOH(リコー) GR IV",
@@ -1090,7 +944,7 @@
         {
           "store": "ヤマダデンキ(デジタル会員アプリ・購入履歴要)",
           "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
-          "phase": "案内待ち",
+          "phase": "終了",
           "entry_open": "2026-11-30T23:00:00+09:00",
           "entry_deadline": "2026-12-02T23:59:00+09:00",
           "result_date": "2026-12-16T12:00:00+09:00",
@@ -1220,7 +1074,7 @@
       "buyback": {
         "price": 5500,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/7740",
         "matched_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX [M7]",
@@ -1269,7 +1123,7 @@
         {
           "store": "ヤマダデンキ(デジタル会員アプリ・購入履歴要)",
           "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
-          "phase": "案内待ち",
+          "phase": "終了",
           "entry_open": "2026-11-30T23:00:00+09:00",
           "entry_deadline": "2026-12-02T23:59:00+09:00",
           "result_date": "2026-12-16T12:00:00+09:00",
@@ -1299,7 +1153,7 @@
         {
           "store": "竜星のPAO各店(LivePocket)",
           "url": "https://livepocket.jp/e/z9ek8a",
-          "phase": "案内待ち",
+          "phase": "終了",
           "entry_open": "2026-12-05T12:00:00+09:00",
           "entry_deadline": "2026-12-07T23:59:00+09:00",
           "result_date": "2026-12-16T00:00:00+09:00",
@@ -1379,7 +1233,7 @@
       "buyback": {
         "price": 6000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6723",
         "matched_name": "ポケモンカードゲーム MEGA 拡張パック ニンジャスピナー BOX [M4]",
@@ -1418,7 +1272,7 @@
         {
           "store": "ヤマダデンキ(デジタル会員アプリ・購入履歴要)",
           "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
-          "phase": "案内待ち",
+          "phase": "終了",
           "entry_open": "2026-11-30T23:00:00+09:00",
           "entry_deadline": "2026-12-02T23:59:00+09:00",
           "result_date": "2026-12-16T12:00:00+09:00",
@@ -1498,7 +1352,7 @@
       "buyback": {
         "price": 6000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6546",
         "matched_name": "ポケモンカードゲーム MEGA 拡張パック ムニキスゼロ BOX [M3]",
@@ -1525,10 +1379,10 @@
       "brand": "Pokemon",
       "category": "トレカ",
       "price": 6000,
-      "jissei": 6100,
-      "premium_rate": 1.02,
+      "jissei": 6200,
+      "premium_rate": 1.03,
       "premium_level": "低",
-      "profit_max": -900,
+      "profit_max": -800,
       "best_route": "ホムラ買取",
       "phase": "受付中",
       "deadline": "",
@@ -1597,7 +1451,7 @@
         {
           "store": "ヤマダデンキ(デジタル会員アプリ・購入履歴要)",
           "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
-          "phase": "案内待ち",
+          "phase": "終了",
           "entry_open": "2026-11-30T23:00:00+09:00",
           "entry_deadline": "2026-12-02T23:59:00+09:00",
           "result_date": "2026-12-16T12:00:00+09:00",
@@ -1693,6 +1547,16 @@
           "result_date": "2026-12-19T18:00:00+09:00",
           "order_deadline": "",
           "note": "店頭受取・本人確認"
+        },
+        {
+          "store": "イオンスタイルオンライン（60パックセット ¥11,946）",
+          "url": "https://aeonretail.com/Page/k-lottery_oneitem_02.aspx",
+          "phase": "予告",
+          "entry_open": "2026-12-24T11:00:00+09:00",
+          "entry_deadline": "2026-12-25T23:59:00+09:00",
+          "result_date": "2027-01-13T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "イオンカード払い限定・送料¥550"
         }
       ],
       "note": "🚫基準割れ",
@@ -1705,16 +1569,16 @@
         "prev": null
       },
       "buyback": {
-        "price": 6100,
+        "price": 6200,
         "shop": "ホムラ",
-        "at": "2026-12-22 12:00",
+        "at": "2026-12-23 12:00",
         "src": "iphone-kaitori（ポケカ）",
         "status": "登録あり"
       },
       "profit": {
-        "cash": -900,
+        "cash": -800,
         "card": 60,
-        "total": -840,
+        "total": -740,
         "tier": "対象外",
         "ship": 1000,
         "card_rate": 0.01
@@ -1764,7 +1628,7 @@
         {
           "store": "ポケモンセンターオンライン(30周年 追加抽選)",
           "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-          "phase": "案内待ち",
+          "phase": "終了",
           "entry_open": "2026-12-01T14:00:00+09:00",
           "entry_deadline": "2026-12-07T16:59:00+09:00",
           "result_date": "2026-12-16T17:00:00+09:00",
@@ -1784,7 +1648,7 @@
       "buyback": {
         "price": 8000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/7374",
         "matched_name": "ポケモンカードゲームMEGA 30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
@@ -1807,58 +1671,73 @@
       "store": "ホビーサーチ(WEB抽選)"
     },
     {
-      "name": "Pokémon × POTR KEY CHARM（ピカチュウ／メタモン）",
-      "brand": "吉田カバン POTR",
-      "category": "アパレル",
-      "price": 3850,
-      "jissei": 9450,
-      "premium_rate": 2.45,
-      "premium_level": "高",
-      "profit_max": 4445,
-      "best_route": "メルカリ",
-      "url": "https://prtimes.com/main/html/rd/p/000003636.000014431.html",
-      "store": "阪急うめだ本店（店頭・入場整理券抽選）",
-      "phase": "予告",
-      "deadline": "2026-12-23T09:15:00+09:00",
-      "status": "未応募",
+      "name": "ポケカ ハイクラスパック MEGAドリームex BOX",
+      "brand": "Pokemon",
+      "category": "トレカ",
       "routes": [
         {
-          "store": "阪急うめだ本店（店頭・入場整理券抽選）",
-          "url": "https://prtimes.com/main/html/rd/p/000003636.000014431.html",
-          "phase": "予告",
-          "entry_open": "2026-12-23T09:15:00+09:00",
-          "entry_deadline": "2026-12-23T09:15:00+09:00",
-          "result_date": "2026-12-23T00:00:00+09:00",
+          "store": "ビックカメラなんば店(店頭7F)",
+          "url": "https://nyuka-now.com/archives/2459",
+          "phase": "終了",
+          "entry_open": "2026-11-27T00:00:00+09:00",
+          "entry_deadline": "2026-11-29T23:59:00+09:00",
+          "result_date": "2026-12-04T00:00:00+09:00",
           "order_deadline": "",
-          "note": "2階17番出入口横・9:15までに来場。ほかのPORTER STOREの販売方法は未確認"
+          "note": ""
+        },
+        {
+          "store": "フタバ図書TSUTAYA Alti福山（店頭抽選）",
+          "url": "https://tenbaiquest.com/resale/pokemon-card-26",
+          "phase": "予告",
+          "entry_open": "2026-12-25T00:00:00+09:00",
+          "entry_deadline": "",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "転売クエスト掲載・締切は未確認"
         }
       ],
-      "note": "12/23 店頭発売。阪急うめだは9:15に入場整理券の抽選（購入の確約なし・1アイテム1点）。相場は店頭発売前の値段なので下がりやすい。バッグの売切はTOOL BAG 中央¥89,999(n=7・定価¥71,500)、TOTE BAG ¥110,000〜140,000(n=2・定価¥85,800)",
+      "note": "ポイント狙い候補(現金利益¥3,500)・通知しない",
+      "status": "未応募",
+      "phase": "予告",
+      "deadline": "",
       "price_info": {
-        "price": 3850,
-        "checked_at": "2026-12-22",
-        "src": "https://prtimes.com/main/html/rd/p/000003636.000014431.html",
+        "price": 5500,
+        "checked_at": "2026-12-23",
+        "src": "https://tenbaiquest.com/resale/pokemon-card-26",
         "status": "確認済み",
         "change": null,
         "prev": null
       },
       "buyback": {
-        "status": "未登録"
+        "price": 7800,
+        "shop": "ルデヤ",
+        "at": "2026-12-23T20:25:31+09:00",
+        "src": "kaitori-watch",
+        "url": "https://kaitori-rudeya.com/product/item/6478",
+        "matched_name": "ポケモンカード S&V ハイクラスパック MEGAドリームex BOX [M2a]",
+        "status": "登録あり"
       },
       "profit": {
-        "status": "出せない（定価か買取価格が無い）"
+        "cash": 1300,
+        "card": 55,
+        "total": 1355,
+        "tier": "ポイント狙い候補",
+        "ship": 1000,
+        "card_rate": 0.01
       },
-      "mercari": {
-        "median": 9450,
-        "n": 11,
-        "profit": 4445,
-        "ship": 210
-      },
-      "needs_check": [
-        "買取価格 未登録（買取タスクへの追加候補）",
-        "利益 出せない"
-      ],
-      "add_to_kaitori": true
+      "mercari": null,
+      "needs_check": [],
+      "add_to_kaitori": false,
+      "price": 5500,
+      "jissei": 7800,
+      "profit_max": 1300,
+      "best_route": "ルデヤ買取",
+      "premium_rate": 1.42,
+      "premium_level": "中",
+      "lookup_text": "定価: ¥5,500（12/7 確認）\n買取: ¥7,800（ルデヤ・12-13 20:25）\n現金利益: ¥1,300（送料・交通費 仮¥1,000）【ポイント狙い候補】\n総合利益: ¥1,355（クレカ 1.0% ¥55 込み）",
+      "jan": "4521329431932",
+      "url": "https://tenbaiquest.com/resale/pokemon-card-26",
+      "store": "フタバ図書TSUTAYA Alti福山（店頭抽選）"
     },
     {
       "name": "ONE PIECEカード 500年後の未来 (OP-07) BOX",
@@ -1897,7 +1776,7 @@
       "buyback": {
         "price": 11000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6525",
         "matched_name": "ONE PIECEカードゲーム 500年後の未来 OP-07 [BOX]",
@@ -1956,7 +1835,7 @@
       "buyback": {
         "price": 30000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/7375",
         "matched_name": "ポケモンカードゲーム MEGA 30th CELEBRATION FUTURISTIC BOX",
@@ -2035,7 +1914,7 @@
       "buyback": {
         "price": 8800,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6500",
         "matched_name": "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition EB-03 [BOX]",
@@ -2056,6 +1935,115 @@
       "jan": "4582769865220",
       "url": "https://www.dmm.com/mono/hobby/-/list/=/article=keyword/id=308378/",
       "store": "DMM通販(クリスマスホビー抽選)"
+    },
+    {
+      "name": "ONE PIECEカード 世界最強の戦士 (OP-17) BOX",
+      "brand": "ONE PIECE",
+      "category": "トレカ",
+      "price": 5760,
+      "jissei": 6000,
+      "premium_rate": 1.04,
+      "premium_level": "低",
+      "profit_max": -760,
+      "best_route": "ルデヤ買取",
+      "phase": "案内待ち",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "status": "未応募",
+      "routes": [
+        {
+          "store": "ヤマダデンキ(アプリ抽選・購入履歴要)",
+          "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-07T23:00:00+09:00",
+          "entry_deadline": "2026-12-09T23:59:00+09:00",
+          "result_date": "2026-12-23T12:00:00+09:00",
+          "order_deadline": "",
+          "note": ""
+        },
+        {
+          "store": "楽天ブックス",
+          "url": "https://nyuka-now.com/archives/97393",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-11T10:00:00+09:00",
+          "entry_deadline": "2026-12-14T09:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "楽天会員・当選者販売12/25〜12/29"
+        },
+        {
+          "store": "お宝創庫グループ一部店舗(アプリ抽選)",
+          "url": "https://www.otakarasouko.com/information/113163913/",
+          "phase": "終了",
+          "entry_open": "2026-12-10T12:00:00+09:00",
+          "entry_deadline": "2026-12-13T23:45:00+09:00",
+          "result_date": "2026-12-16T00:00:00+09:00",
+          "order_deadline": "2026-12-20T23:59:00+09:00",
+          "note": "SMS認証会員・1年内の売買履歴要・1BOX"
+        },
+        {
+          "store": "ビックカメラなんば店(店頭7F・再入荷)",
+          "url": "https://x.com/biccamera_nanba/status/2130531916432687361",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-12T10:00:00+09:00",
+          "entry_deadline": "2026-12-13T21:00:00+09:00",
+          "result_date": "2026-12-25T00:00:00+09:00",
+          "order_deadline": "2026-12-27T21:00:00+09:00",
+          "note": "⚠️規約で転売目的の購入を禁止・締切は閉店時刻"
+        },
+        {
+          "store": "ドラゴンスター(店頭受取)",
+          "url": "https://dorasuta.membercard.jp/lottery",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-15T22:00:00+09:00",
+          "entry_deadline": "2026-12-18T23:59:00+09:00",
+          "result_date": "2026-12-20T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "1BOX上限"
+        },
+        {
+          "store": "ドラゴンスター通販（モバイル会員）",
+          "url": "https://dorasuta.membercard.jp/lottery",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-20T22:00:00+09:00",
+          "entry_deadline": "2026-12-22T23:59:00+09:00",
+          "result_date": "2026-12-23T00:00:00+09:00",
+          "order_deadline": "",
+          "note": ""
+        }
+      ],
+      "note": "現金利益−¥760so応募しない",
+      "price_info": {
+        "price": 5760,
+        "checked_at": "2026-12-23",
+        "src": "https://nyuka-now.com/archives/97393",
+        "status": "確認済み",
+        "change": null,
+        "prev": null
+      },
+      "buyback": {
+        "price": 6000,
+        "shop": "ルデヤ",
+        "at": "2026-12-23T20:25:31+09:00",
+        "src": "kaitori-watch",
+        "url": "https://kaitori-rudeya.com/product/item/7267",
+        "matched_name": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士 OP-17 [BOX]",
+        "status": "登録あり"
+      },
+      "profit": {
+        "cash": -760,
+        "card": 58,
+        "total": -702,
+        "tier": "対象外",
+        "ship": 1000,
+        "card_rate": 0.01
+      },
+      "mercari": null,
+      "needs_check": [],
+      "add_to_kaitori": false,
+      "lookup_text": "定価: ¥5,760（12/12 確認）\n買取: ¥6,000（ルデヤ・12-13 20:25）\n現金利益: −¥760（送料・交通費 仮¥1,000）【対象外】\n総合利益: −¥702（クレカ 1.0% ¥58 込み）",
+      "jan": "4582770058406",
+      "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
+      "store": "ヤマダデンキ(アプリ抽選・購入履歴要)"
     },
     {
       "name": "ポケカ デッキビルドBOX ステラミラクル",
@@ -2154,7 +2142,7 @@
       "buyback": {
         "price": 6000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6676",
         "matched_name": "ONE PIECEカードゲーム エクストラブースター 神の島の冒険 OP-15 [BOX]",
@@ -2225,7 +2213,7 @@
       "buyback": {
         "price": 6200,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6971",
         "matched_name": "ONE PIECEカードゲーム ブースターパック 決戦の刻 OP-16 [BOX]",
@@ -2235,129 +2223,6 @@
         "cash": -80,
         "card": 53,
         "total": -27,
-        "tier": "対象外",
-        "ship": 1000,
-        "card_rate": 0.01
-      },
-      "mercari": null,
-      "needs_check": [],
-      "add_to_kaitori": false
-    },
-    {
-      "name": "ONE PIECEカード 応答せよ、世界 (OP-19) BOX",
-      "brand": "バンダイ",
-      "category": "トレカ",
-      "price": null,
-      "jissei": null,
-      "premium_rate": null,
-      "premium_level": "",
-      "profit_max": null,
-      "best_route": "",
-      "url": "https://famima-online.family.co.jp/item?itemCode=100164041979699660",
-      "store": "ファミマオンライン",
-      "phase": "案内待ち",
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "status": "未応募",
-      "routes": [
-        {
-          "store": "ファミマオンライン",
-          "url": "https://famima-online.family.co.jp/item?itemCode=100164041979699660",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-08T10:00:00+09:00",
-          "entry_deadline": "2026-12-14T23:59:00+09:00",
-          "result_date": "2026-12-16T00:00:00+09:00",
-          "order_deadline": "",
-          "note": "メルマガ会員限定"
-        }
-      ],
-      "note": "定価・買取とも未登録",
-      "price_info": {
-        "price": null,
-        "status": "未確認"
-      },
-      "buyback": {
-        "status": "未登録"
-      },
-      "profit": {
-        "status": "出せない（定価か買取価格が無い）"
-      },
-      "mercari": null,
-      "needs_check": [
-        "定価 未確認",
-        "買取価格 未登録（買取タスクへの追加候補）",
-        "利益 出せない"
-      ],
-      "add_to_kaitori": true
-    },
-    {
-      "name": "ONE PIECEカード Heroines Edition vol.2 (EB-05) BOX",
-      "brand": "バンダイ",
-      "category": "トレカ",
-      "price": 5760,
-      "jissei": 6000,
-      "premium_rate": 1.04,
-      "premium_level": "低",
-      "profit_max": -760,
-      "best_route": "ルデヤ買取",
-      "url": "https://dorasuta.membercard.jp/lottery",
-      "store": "ドラスタ",
-      "phase": "案内待ち",
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "status": "未応募",
-      "routes": [
-        {
-          "store": "ドラスタ",
-          "url": "https://dorasuta.membercard.jp/lottery",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-13T22:00:00+09:00",
-          "entry_deadline": "2026-12-15T23:59:00+09:00",
-          "result_date": "2026-12-16T00:00:00+09:00",
-          "order_deadline": "2026-12-22T23:59:00+09:00",
-          "note": ""
-        },
-        {
-          "store": "プレミアムバンダイ",
-          "url": "https://p-bandai.jp/item/item-1000262943/",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-14T12:00:00+09:00",
-          "entry_deadline": "2026-12-20T23:00:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "1人1個"
-        },
-        {
-          "store": "プレミアムバンダイ（2次）",
-          "url": "https://p-bandai.jp/item/item-1000262943/",
-          "phase": "案内待ち",
-          "entry_open": "2026-12-14T12:00:00+09:00",
-          "entry_deadline": "2026-12-20T23:00:00+09:00",
-          "result_date": "",
-          "order_deadline": "",
-          "note": "過去に購入履歴が無い人のみ"
-        }
-      ],
-      "note": "買取出口は赤字（現金利益−¥760）",
-      "price_info": {
-        "price": 5760,
-        "checked_at": "2026-12-15",
-        "src": "https://p-bandai.jp/item/item-1000262943/",
-        "status": "確認済み",
-        "change": null,
-        "prev": null
-      },
-      "buyback": {
-        "price": 6000,
-        "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
-        "src": "kaitori-watch",
-        "url": "https://kaitori-rudeya.com/product/item/7669",
-        "matched_name": "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2 EB-05 [BOX]",
-        "status": "登録あり"
-      },
-      "profit": {
-        "cash": -760,
-        "card": 58,
-        "total": -702,
         "tier": "対象外",
         "ship": 1000,
         "card_rate": 0.01
@@ -2405,7 +2270,7 @@
       "buyback": {
         "price": 5800,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/7029",
         "matched_name": "ONE PIECEカードゲーム プレミアムカードコレクション-熊本県スペシャル-",
@@ -2512,7 +2377,7 @@
       "buyback": {
         "price": 15000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6318",
         "matched_name": "ポケモンカード S&V ハイクラスパック テラスタルフェスex BOX [SV8a]",
@@ -2660,7 +2525,7 @@
       "buyback": {
         "price": 4000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/7862",
         "matched_name": "REACH THE GOD FB12 [BOX]",
@@ -2727,6 +2592,180 @@
       "store": "ファミマオンライン(メルマガ会員抽選)"
     },
     {
+      "name": "ONE PIECEカード 神の支配 (OP-18) BOX",
+      "brand": "バンダイ",
+      "category": "トレカ",
+      "price": 5760,
+      "jissei": 5100,
+      "premium_rate": 0.89,
+      "premium_level": "低",
+      "profit_max": -1660,
+      "best_route": "ルデヤ買取",
+      "url": "https://dorasuta.membercard.jp/lottery",
+      "store": "ドラゴンスター",
+      "phase": "案内待ち",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "status": "未応募",
+      "routes": [
+        {
+          "store": "ドラゴンスター",
+          "url": "https://dorasuta.membercard.jp/lottery",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-15T22:00:00+09:00",
+          "entry_deadline": "2026-12-18T23:59:00+09:00",
+          "result_date": "2026-12-20T00:00:00+09:00",
+          "order_deadline": "",
+          "note": ""
+        },
+        {
+          "store": "お宝創庫グループ",
+          "url": "https://www.otakarasouko.com/information/114293531/",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-17T12:00:00+09:00",
+          "entry_deadline": "2026-12-20T23:45:00+09:00",
+          "result_date": "2026-12-23T00:00:00+09:00",
+          "order_deadline": "",
+          "note": ""
+        },
+        {
+          "store": "ONE PIECEカードゲーム公式ショップ・デクスタ",
+          "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000062/",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-18T10:00:00+09:00",
+          "entry_deadline": "2026-12-22T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": ""
+        },
+        {
+          "store": "ONE PIECEカードゲーム公式ショップ・デクスタ各店(ナムコパークス)",
+          "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000062/",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-18T10:00:00+09:00",
+          "entry_deadline": "2026-12-22T23:59:00+09:00",
+          "result_date": "",
+          "order_deadline": "2027-01-06T23:59:00+09:00",
+          "note": "購入期間 1/3〜1/6"
+        },
+        {
+          "store": "ドラゴンスター通販（モバイル会員）",
+          "url": "https://dorasuta.membercard.jp/lottery",
+          "phase": "案内待ち",
+          "entry_open": "",
+          "entry_deadline": "2026-12-22T23:59:00+09:00",
+          "result_date": "2026-12-23T00:00:00+09:00",
+          "order_deadline": "",
+          "note": ""
+        }
+      ],
+      "note": "買取¥5,100・現金利益−¥1,660のため応募しない",
+      "price_info": {
+        "price": 5760,
+        "checked_at": "2026-12-23",
+        "src": "https://nyuka-now.com/archives/97393",
+        "status": "確認済み",
+        "change": null,
+        "prev": null
+      },
+      "buyback": {
+        "price": 5100,
+        "shop": "ルデヤ",
+        "at": "2026-12-23T20:25:31+09:00",
+        "src": "kaitori-watch",
+        "url": "https://kaitori-rudeya.com/product/item/7670",
+        "matched_name": "ONE PIECEカードゲーム ブースターパック 神の支配 OP-18 [BOX]",
+        "status": "登録あり"
+      },
+      "profit": {
+        "cash": -1660,
+        "card": 58,
+        "total": -1602,
+        "tier": "対象外",
+        "ship": 1000,
+        "card_rate": 0.01
+      },
+      "mercari": null,
+      "needs_check": [],
+      "add_to_kaitori": false
+    },
+    {
+      "name": "ONE PIECEカード Heroines Edition vol.2 (EB-05) BOX",
+      "brand": "バンダイ",
+      "category": "トレカ",
+      "price": 5760,
+      "jissei": 6000,
+      "premium_rate": 1.04,
+      "premium_level": "低",
+      "profit_max": -760,
+      "best_route": "ルデヤ買取",
+      "url": "https://p-bandai.jp/item/item-1000262943/",
+      "store": "プレミアムバンダイ",
+      "phase": "案内待ち",
+      "deadline": "2026-12-20T23:00:00+09:00",
+      "status": "未応募",
+      "routes": [
+        {
+          "store": "ドラスタ",
+          "url": "https://dorasuta.membercard.jp/lottery",
+          "phase": "終了",
+          "entry_open": "2026-12-13T22:00:00+09:00",
+          "entry_deadline": "2026-12-15T23:59:00+09:00",
+          "result_date": "2026-12-16T00:00:00+09:00",
+          "order_deadline": "2026-12-22T23:59:00+09:00",
+          "note": ""
+        },
+        {
+          "store": "プレミアムバンダイ",
+          "url": "https://p-bandai.jp/item/item-1000262943/",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-14T12:00:00+09:00",
+          "entry_deadline": "2026-12-20T23:00:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "1人1個"
+        },
+        {
+          "store": "プレミアムバンダイ（2次）",
+          "url": "https://p-bandai.jp/item/item-1000262943/",
+          "phase": "案内待ち",
+          "entry_open": "2026-12-14T12:00:00+09:00",
+          "entry_deadline": "2026-12-20T23:00:00+09:00",
+          "result_date": "",
+          "order_deadline": "",
+          "note": "過去に購入履歴が無い人のみ"
+        }
+      ],
+      "note": "買取出口は赤字（現金利益−¥760）",
+      "price_info": {
+        "price": 5760,
+        "checked_at": "2026-12-15",
+        "src": "https://p-bandai.jp/item/item-1000262943/",
+        "status": "確認済み",
+        "change": null,
+        "prev": null
+      },
+      "buyback": {
+        "price": 6000,
+        "shop": "ルデヤ",
+        "at": "2026-12-23T20:25:31+09:00",
+        "src": "kaitori-watch",
+        "url": "https://kaitori-rudeya.com/product/item/7669",
+        "matched_name": "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2 EB-05 [BOX]",
+        "status": "登録あり"
+      },
+      "profit": {
+        "cash": -760,
+        "card": 58,
+        "total": -702,
+        "tier": "対象外",
+        "ship": 1000,
+        "card_rate": 0.01
+      },
+      "mercari": null,
+      "needs_check": [],
+      "add_to_kaitori": false
+    },
+    {
       "name": "RICOH GR IIIx Urban Edition",
       "brand": "RICOH",
       "category": "カメラ",
@@ -2759,7 +2798,7 @@
       "buyback": {
         "price": 189200,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/3661",
         "matched_name": "RICOH(リコー) GR IIIx Urban Edition",
@@ -2784,10 +2823,10 @@
       "brand": "RICOH",
       "category": "カメラ",
       "price": 259800,
-      "jissei": 228000,
-      "premium_rate": 0.88,
+      "jissei": 215000,
+      "premium_rate": 0.83,
       "premium_level": "低",
-      "profit_max": -32800,
+      "profit_max": -45800,
       "best_route": "ルデヤ買取",
       "phase": "終了",
       "deadline": "2026-10-25T23:59:00+09:00",
@@ -2844,18 +2883,18 @@
         "prev": null
       },
       "buyback": {
-        "price": 228000,
+        "price": 215000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/7539",
         "matched_name": "RICOH（リコー） GR IV 30th Anniversary Edition Kit",
         "status": "登録あり"
       },
       "profit": {
-        "cash": -32800,
+        "cash": -45800,
         "card": 2598,
-        "total": -30202,
+        "total": -43202,
         "tier": "対象外",
         "ship": 1000,
         "card_rate": 0.01
@@ -2901,7 +2940,7 @@
       "buyback": {
         "price": 227100,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/4510",
         "matched_name": "RICOH(リコー) GR IIIx HDF",
@@ -2968,7 +3007,7 @@
       "buyback": {
         "price": 12000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6498",
         "matched_name": "ONE PIECEカードゲーム 受け継がれる意志 OP-13 [BOX]",
@@ -3027,7 +3066,7 @@
       "buyback": {
         "price": 6100,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6504",
         "matched_name": "ONE PIECEカードゲーム 蒼海の七傑 OP-14 [BOX]",
@@ -3086,7 +3125,7 @@
       "buyback": {
         "price": 4500,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6826",
         "matched_name": "DUAL EVOLUTION FB09 [BOX]",
@@ -3145,7 +3184,7 @@
       "buyback": {
         "price": 20800,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/2501",
         "matched_name": "ポケモンカードゲーム S&V ハイクラスパック VSTARユニバース BOX [S12a]",
@@ -3204,7 +3243,7 @@
       "buyback": {
         "price": 3800,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/7493",
         "matched_name": "BRIGHTNESS OF HOPE FB11 [BOX]",
@@ -3225,65 +3264,6 @@
       "jan": "4582770066562",
       "url": "https://aeonretail.com/Page/k-lottery_sale_02.aspx",
       "store": "イオンスタイルオンライン(WEB抽選)"
-    },
-    {
-      "name": "ポケカ ハイクラスパック MEGAドリームex BOX",
-      "brand": "Pokemon",
-      "category": "トレカ",
-      "routes": [
-        {
-          "store": "ビックカメラなんば店(店頭7F)",
-          "url": "https://nyuka-now.com/archives/2459",
-          "phase": "終了",
-          "entry_open": "2026-11-27T00:00:00+09:00",
-          "entry_deadline": "2026-11-29T23:59:00+09:00",
-          "result_date": "2026-12-04T00:00:00+09:00",
-          "order_deadline": "",
-          "note": ""
-        }
-      ],
-      "note": "ポイント狙い候補(現金利益¥3,500)・通知しない",
-      "status": "未応募",
-      "phase": "終了",
-      "deadline": "2026-11-29T23:59:00+09:00",
-      "price_info": {
-        "price": 5500,
-        "checked_at": "2026-12-07",
-        "src": "https://www.pokemoncenter-online.com/9900000006808.html",
-        "status": "確認済み",
-        "change": null,
-        "prev": null
-      },
-      "buyback": {
-        "price": 7800,
-        "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
-        "src": "kaitori-watch",
-        "url": "https://kaitori-rudeya.com/product/item/6478",
-        "matched_name": "ポケモンカード S&V ハイクラスパック MEGAドリームex BOX [M2a]",
-        "status": "登録あり"
-      },
-      "profit": {
-        "cash": 1300,
-        "card": 55,
-        "total": 1355,
-        "tier": "ポイント狙い候補",
-        "ship": 1000,
-        "card_rate": 0.01
-      },
-      "mercari": null,
-      "needs_check": [],
-      "add_to_kaitori": false,
-      "price": 5500,
-      "jissei": 7800,
-      "profit_max": 1300,
-      "best_route": "ルデヤ買取",
-      "premium_rate": 1.42,
-      "premium_level": "中",
-      "lookup_text": "定価: ¥5,500（12/7 確認）\n買取: ¥7,800（ルデヤ・12-13 20:25）\n現金利益: ¥1,300（送料・交通費 仮¥1,000）【ポイント狙い候補】\n総合利益: ¥1,355（クレカ 1.0% ¥55 込み）",
-      "jan": "4521329431932",
-      "url": "https://nyuka-now.com/archives/2459",
-      "store": "ビックカメラなんば店(店頭7F)"
     },
     {
       "name": "ポケカ 30th CELEBRATION カードイラストフィギュアコレクション",
@@ -3336,6 +3316,106 @@
       "store": "ポケモンセンターオンライン"
     },
     {
+      "name": "ONE PIECEカード 応答せよ、世界 (OP-19) BOX",
+      "brand": "バンダイ",
+      "category": "トレカ",
+      "price": null,
+      "jissei": null,
+      "premium_rate": null,
+      "premium_level": "",
+      "profit_max": null,
+      "best_route": "",
+      "url": "https://famima-online.family.co.jp/item?itemCode=100164041979699660",
+      "store": "ファミマオンライン",
+      "phase": "終了",
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "status": "未応募",
+      "routes": [
+        {
+          "store": "ファミマオンライン",
+          "url": "https://famima-online.family.co.jp/item?itemCode=100164041979699660",
+          "phase": "終了",
+          "entry_open": "2026-12-08T10:00:00+09:00",
+          "entry_deadline": "2026-12-14T23:59:00+09:00",
+          "result_date": "2026-12-16T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "メルマガ会員限定"
+        }
+      ],
+      "note": "定価・買取とも未登録",
+      "price_info": {
+        "price": null,
+        "status": "未確認"
+      },
+      "buyback": {
+        "status": "未登録"
+      },
+      "profit": {
+        "status": "出せない（定価か買取価格が無い）"
+      },
+      "mercari": null,
+      "needs_check": [
+        "定価 未確認",
+        "買取価格 未登録（買取タスクへの追加候補）",
+        "利益 出せない"
+      ],
+      "add_to_kaitori": true
+    },
+    {
+      "name": "Pokémon × POTR KEY CHARM（ピカチュウ／メタモン）",
+      "brand": "吉田カバン POTR",
+      "category": "アパレル",
+      "price": 3850,
+      "jissei": 9450,
+      "premium_rate": 2.45,
+      "premium_level": "高",
+      "profit_max": 4445,
+      "best_route": "メルカリ",
+      "url": "https://prtimes.com/main/html/rd/p/000003636.000014431.html",
+      "store": "阪急うめだ本店（店頭・入場整理券抽選）",
+      "phase": "終了",
+      "deadline": "2026-12-23T09:15:00+09:00",
+      "status": "未応募",
+      "routes": [
+        {
+          "store": "阪急うめだ本店（店頭・入場整理券抽選）",
+          "url": "https://prtimes.com/main/html/rd/p/000003636.000014431.html",
+          "phase": "終了",
+          "entry_open": "2026-12-23T09:15:00+09:00",
+          "entry_deadline": "2026-12-23T09:15:00+09:00",
+          "result_date": "2026-12-23T00:00:00+09:00",
+          "order_deadline": "",
+          "note": "2階17番出入口横・9:15までに来場。ほかのPORTER STOREの販売方法は未確認"
+        }
+      ],
+      "note": "12/23 店頭発売済み。整理券抽選は終了。相場は12/22時点（発売前）の値段",
+      "price_info": {
+        "price": 3850,
+        "checked_at": "2026-12-22",
+        "src": "https://prtimes.com/main/html/rd/p/000003636.000014431.html",
+        "status": "確認済み",
+        "change": null,
+        "prev": null
+      },
+      "buyback": {
+        "status": "未登録"
+      },
+      "profit": {
+        "status": "出せない（定価か買取価格が無い）"
+      },
+      "mercari": {
+        "median": 9450,
+        "n": 11,
+        "profit": 4445,
+        "ship": 210
+      },
+      "needs_check": [
+        "買取価格 未登録（買取タスクへの追加候補）",
+        "利益 出せない"
+      ],
+      "add_to_kaitori": true
+    },
+    {
       "name": "RICOH GR IIIx",
       "brand": "RICOH",
       "category": "カメラ",
@@ -3368,7 +3448,7 @@
       "buyback": {
         "price": 227100,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/4510",
         "matched_name": "RICOH(リコー) GR IIIx HDF",
@@ -3416,7 +3496,7 @@
       "note": "抽選終了・11月から通常販売 / 🚫大幅赤字。るでや買取¥205,000(2026-11-13検証)。11月より抽選なし通常販売",
       "price_info": {
         "price": 299800,
-        "checked_at": "2026-12-22",
+        "checked_at": "2026-12-23",
         "src": "https://tenbaiquest.com/resale/ricoh-2",
         "status": "確認済み",
         "change": null,
@@ -3425,7 +3505,7 @@
       "buyback": {
         "price": 205000,
         "shop": "ルデヤ",
-        "at": "2026-12-22T20:25:31+09:00",
+        "at": "2026-12-23T20:25:31+09:00",
         "src": "kaitori-watch",
         "url": "https://kaitori-rudeya.com/product/item/6532",
         "matched_name": "RICOH(リコー) GR IV Monochrome",
