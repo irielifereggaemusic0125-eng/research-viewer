@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 04:57",
+ "updated_at": "2026-12-24 04:58",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -1473,6 +1473,7 @@
    "days_to_sell": 12,
    "cond": 3,
    "key": "starbuyers:SB10-81:2026-12-24",
+   "onsale_count": 2,
    "total_cost": 20789,
    "profit": 3891,
    "sale_basis": "同じ型の売切は1点だけ ¥33,000（5日前・12日で売れた・付属品なし）。販売中の同じ型は¥31,800。丸カンが社外品の分を下げた",
@@ -1484,6 +1485,7 @@
    "enc_id": "starbuyers:SB10-81:2026-12-24",
    "ended": false,
    "fast": false,
+   "supply": 2.0,
    "frame": 50000,
    "prio": false
   },
@@ -1511,6 +1513,7 @@
    "days_to_sell": 11,
    "cond": 5,
    "key": "starbuyers:SB10-15:2026-12-24",
+   "onsale_count": 3,
    "total_cost": 4618,
    "profit": 3722,
    "sale_basis": "同じ型の売切 ¥9,800（3日前・袋や箱なし）。袋や箱付きは¥15,800〜16,700。金色のはがれと黒ずみがあるので低い方",
@@ -1522,6 +1525,7 @@
    "enc_id": "starbuyers:SB10-15:2026-12-24",
    "ended": false,
    "fast": false,
+   "supply": 3.0,
    "frame": 50000,
    "prio": false
   },
@@ -1548,6 +1552,8 @@
    "sold_window": "40日",
    "cond": 4,
    "key": "starbuyers:SB10-34:2026-12-24",
+   "days_to_sell": 18,
+   "onsale_count": 0,
    "total_cost": 17057,
    "profit": 3433,
    "sale_basis": "同じ型の売切 2点がどちらも¥25,000（袋付き・やや傷・5日前と29日前）。袋なしの分を下げた",
@@ -1559,6 +1565,7 @@
    "enc_id": "starbuyers:SB10-34:2026-12-24",
    "ended": false,
    "fast": false,
+   "supply": 0.0,
    "frame": 80000,
    "prio": false
   },
@@ -1586,6 +1593,7 @@
    "days_to_sell": 58,
    "cond": 3,
    "key": "starbuyers:SB10-43:2026-12-24",
+   "onsale_count": 0,
    "total_cost": 20789,
    "profit": 3301,
    "sale_basis": "同じ型の売切は1点だけ ¥31,800（72日前・売れるまで58日・刻印52）。回転が遅い分を下げた",
