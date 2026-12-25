@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 07:56",
+ "updated_at": "2026-12-26 07:57",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -1864,8 +1864,17 @@
    "researched_at": "2026-12-24",
    "favorite": null,
    "my_bid": 40000,
-   "hammer": null,
+   "hammer": 48000,
    "source": "outputs/bid_list_daikichi_20261225.md",
+   "result": {
+    "outcome": "lost",
+    "my_bid": 40000,
+    "final": 48000,
+    "verdict": "競り負け",
+    "reason": "入札額がやや低い（市場が20.0%上回る）→入札UP検討（あと¥8,000）",
+    "recorded_at": "2026-12-26 07:57",
+    "note": "¥8,000差で競り負け。入札額は12/24 22:37時点の自動入札額"
+   },
    "url": "https://daikichi-auction.com/auction/detail/2026121400054.html",
    "event": "大吉 12/25 新宿 時計、ジュエリー、ブランド大会 第207回・箱B288-1",
    "genre": "brand",
@@ -1891,13 +1900,6 @@
    "fship": 210,
    "mybid": 40000,
    "top": true,
-   "result": {
-    "outcome": "lost",
-    "my_bid": 40000,
-    "final": 48000,
-    "note": "終了時の価格（大吉の商品ページ・入札5）。落札か保留か、自分の勝敗は未確認（請求書待ち）",
-    "recorded_at": "2026-12-26 07:56"
-   },
    "lot_label": "B288-1",
    "total_cost": 79593,
    "profit": 10197
@@ -7066,8 +7068,17 @@
    "researched_at": "2026-12-24",
    "favorite": null,
    "my_bid": 40000,
-   "hammer": null,
+   "hammer": 48000,
    "source": "outputs/bid_list_daikichi_20261225.md",
+   "result": {
+    "outcome": "lost",
+    "my_bid": 40000,
+    "final": 48000,
+    "verdict": "競り負け",
+    "reason": "入札額がやや低い（市場が20.0%上回る）→入札UP検討（あと¥8,000）",
+    "recorded_at": "2026-12-26 07:57",
+    "note": "¥8,000差で競り負け。入札額は12/24 22:37時点の自動入札額"
+   },
    "url": "https://daikichi-auction.com/auction/detail/2026121400054.html",
    "event": "大吉 12/25 新宿 時計、ジュエリー、ブランド大会 第207回・箱B288-1",
    "genre": "brand",
@@ -7093,13 +7104,6 @@
    "fship": 210,
    "mybid": 40000,
    "top": true,
-   "result": {
-    "outcome": "lost",
-    "my_bid": 40000,
-    "final": 48000,
-    "note": "終了時の価格（大吉の商品ページ・入札5）。落札か保留か、自分の勝敗は未確認（請求書待ち）",
-    "recorded_at": "2026-12-26 07:56"
-   },
    "lot_label": "B288-1",
    "total_cost": 79593,
    "profit": 10197,
