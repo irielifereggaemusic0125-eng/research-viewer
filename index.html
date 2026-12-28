@@ -837,6 +837,7 @@ h1{font-size:16px;font-weight:700;text-align:center;margin-bottom:2px;color:var(
 .lot-pill:active{background:rgba(77,159,255,.35)}
 .lot-cp{margin-left:auto;border:1px solid var(--line);background:var(--surface2);color:var(--muted);font-size:10.5px;font-weight:700;
   padding:4px 9px;border-radius:8px;cursor:pointer;min-height:28px;white-space:nowrap}
+a.lot-cp{text-decoration:none;display:inline-block}
 .lot-cp:active{background:rgba(77,159,255,.2);color:var(--t2)}
 .ins-itemno .no{cursor:pointer}
 .ins-itemno .lot-cp{margin-left:auto}
@@ -1088,8 +1089,8 @@ body{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(sa
 
 <script>
 // ===== 🔢 バージョン管理（画面ver / version.json / ?v= / commit を同番号で揃える） =====
-const APP_VER = 48;
-const APP_VER_DATE = '2026-12-23';
+const APP_VER = 49;
+const APP_VER_DATE = '2026-12-29';
 
 // 全角数字→半角に正規化（金額入力・全角０-９やカンマ／円記号も許容）
 function toHalfWidthNum(s){ return (s||'').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，､、]/g,','); }
@@ -2209,7 +2210,7 @@ function wzItemHTML(cat,item,TGT,pend){
     <div class="wf-btns4">
       <a class="wf-btn4 y" href="https://auctions.yahoo.co.jp/search/search?p=${eW}&store=1"${TGT}>Y<span class="b4-sub">ヤフオク</span></a>
       <a class="wf-btn4 e" href="https://www.ecoauc.com/client/auctions/inspect?q=${eEcoE}&limit=50&tableType=grid&page=1"${TGT}>E<span class="b4-sub">エコオク</span></a>
-      <a class="wf-btn4 m" href="https://jp.mercari.com/search?keyword=${eEco}&status=sold_out"${TGT}>M<span class="b4-sub">メルカリ</span></a>
+      <a class="wf-btn4 m" href="${wzEsc(mercSoldUrl(eco))}"${TGT}>M<span class="b4-sub">メルカリ</span></a>
       <a class="wf-btn4 g" href="https://www.google.com/search?tbm=isch&q=${eEco}"${TGT}>G<span class="b4-sub">画像</span></a>
     </div>
   </div>`;
@@ -2272,7 +2273,7 @@ function renderWords() {
       </div>
       <div class="wz-hint">
         先頭の「1円 」は自動で付きます。追加・削除はこの端末に即反映され、<b>15分以内</b>にMac側へ取り込まれます（それまで「反映待ち」表示）。<br>
-        <b>Y</b>ヤフオク（1円・store）／<b>E</b>エコオク下見／<b>M</b>メルカリSOLD／<b>G</b>画像。E・M・Gは「1円 」を自動除去。
+        <b>Y</b>ヤフオク（1円・store）／<b>E</b>エコオク下見／<b>M</b>メルカリ（売り切れ・個人・新しい順）／<b>G</b>画像。E・M・Gは「1円 」を自動除去。
       </div>
     </div>
     ${body}
@@ -2965,8 +2966,7 @@ function biddingBlock(type,key){
   const dec=((isC?candDecsLoad():insDecsLoad())[key])||{};
   const e=((isC?candEditsLoad():insEditsLoad())[key])||{};
   const saved=dec.server_ok===true?'<span class="bb-ok">✅サーバー記録済</span>':'<span class="bb-q">⏳キュー退避中(Mac起動時に自動送信)</span>';
-  const kw=encodeURIComponent([m.brand,m.model||m.name].filter(Boolean).join(' ').slice(0,60));
-  const url=`https://jp.mercari.com/search?keyword=${kw}&status=sold_out&sort=created_time&order=desc`;
+  const url=mercSoldUrl([m.brand,m.model||m.name].filter(Boolean).join(' ').slice(0,60));
   const end=m.end||m.deadline||'';
   let hrs=null; if(end){const d=new Date(end); if(!isNaN(d))hrs=(d.getTime()-Date.now())/36e5;}
   const needDeep=(!e.jissei_rev2)&&hrs!==null&&hrs>0&&hrs<24;
@@ -3576,9 +3576,19 @@ function bdWord(x){
   const flaw=/歪|キズ|傷|打痕|欠け|付け直し|薄れ|汚れ|くすみ|変色|インボイス|カード|刻印|ポスト|保証|^約?\d+(cm|インチ)$|\//;
   return t.split(' ').filter((w,i,a)=>w&&!drop.test(w)&&!flaw.test(w)&&a.indexOf(w)===i).slice(0,5).join(' ');
 }
+// 2026-12-29 シンバさん「検索ワード押すとメルカリの売り切れ、新しい順、出品者個人に絞り込んで検索できるように」
+// メルカリの検索URL（売り切れ・個人・新しい順）。検索のリンクは全部ここで作る
+function mercSoldUrl(w){
+  return 'https://jp.mercari.com/search?keyword='+encodeURIComponent(String(w||'').trim())+'&status=sold_out&item_types=mercari&sort=created_time&order=desc';
+}
+// リンクはそのまま開かせ（preventDefault しない）、語のコピーも残す
+function bdWordTap(ev,w){
+  ev.stopPropagation();
+  try{ if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(w).catch(()=>{}); }catch(e){}
+}
 function bdWordBtn(x){
   const w=bdWord(x); if(!w) return '';
-  return `<button type="button" class="lot-cp bd-word" data-c="${lotEsc(w)}" onclick="lotCopy(event,this.dataset.c)" title="${lotEsc(w)}">検索ワード</button>`;
+  return `<a class="lot-cp bd-word" data-c="${lotEsc(w)}" href="${lotEsc(mercSoldUrl(w))}" target="_blank" rel="noopener" onclick="bdWordTap(event,this.dataset.c)" title="メルカリ（売り切れ・個人・新しい順）: ${lotEsc(w)}">検索ワード</a>`;
 }
 // 回転と優先の印は bid_board.py（mark_priority）が付ける。回転◎＝個人の売切が40日で3件以上・売れるまで14日以内。優先＝回転◎で、仕入総額が枠の中・今の価格が指値の中
 function bdRot(x){
