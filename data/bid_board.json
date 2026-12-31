@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 20:25",
+ "updated_at": "2026-12-31 21:51",
  "note": "入札対象（指値・想定売値・利益）と入札の結果。入札はシンバさんが手で入れる",
  "rules": {
   "profit_target": 4000,
@@ -412,6 +412,30 @@
    "key": "yahoo:x1257656163:2027-01-01",
    "added_at": "2026-12-31 20:25",
    "updated_at": "2026-12-31 20:25",
+   "reserve": {
+    "amount": 12800,
+    "mode": "auto",
+    "lead_sec": 360,
+    "fire_at": "2027-01-01T22:15:29+09:00",
+    "notify_before_min": [
+     30
+    ],
+    "status": "draft",
+    "code": "",
+    "status_text": "下書き",
+    "dry": true,
+    "login_ok": null,
+    "last_op": "ins932c37b85a04",
+    "updated_at": "2026-12-31T21:51:53+09:00",
+    "tax_rate": null,
+    "enabled_at": null,
+    "ack": {
+     "over_cap": false,
+     "over_50k": false,
+     "no_cap": false
+    },
+    "manual_bid": null
+   },
    "total_cost": 18910,
    "profit": 3070,
    "ended": false,
@@ -15909,6 +15933,6 @@
   ],
   "stop_all": false,
   "stop_file": false,
-  "ledger_updated_at": "2026-12-16 03:54"
+  "ledger_updated_at": "2026-12-31 21:51"
  }
 }
